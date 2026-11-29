@@ -1,0 +1,11 @@
+*.exe
+*.zip
+*.xex
+*.mono
+assets/
+assets-enhanced/
+generated/
+userdata/
+cache/
+work/
+*With-ROM*
