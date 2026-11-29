@@ -1,2 +1,37 @@
-# Frogger-Hyper-Arcade-HD-PC-Port-by-edremix
-Unofficial Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix. Windows x64, HD graphics and ultrawide support. Without-ROM installer; requires your own matching XBLA game data.
+# Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
+
+Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
+
+## Download and install
+
+Download the **Without-ROM installer** from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
+You must supply your own matching, unmodified World XBLA game package (title ID `584111F9`) or extracted original game folder during setup.
+The installer validates the input and integrates the game data locally. It does not download a ROM.
+
+See [Installation and setup](INSTALLATION-WITHOUT-ROM.md) for the complete English guide.
+
+## Features
+
+- Native Windows x64 executable with Direct3D 12 rendering.
+- 16:9, 21:9 and 32:9 display options without stretching.
+- Fast, High and Ultra resolution presets, optional FXAA and enhanced NextGen textures.
+- English launcher, controller and keyboard support, local saves.
+- Fixes for startup, player visibility and returning from audio settings.
+
+## Requirements
+
+Windows 10 or newer, x64, a Direct3D 12 capable GPU, .NET Framework 4.8 and about 2 GB of installation working space. Tested on a Radeon RX 7900 XT; compatibility with every GPU and driver is not verified.
+
+## Distribution scope
+
+This repository publishes only the Without-ROM edition and its documentation.
+No original XBLA package, extracted original game-data tree, complete enhanced data tree, personal saves or With-ROM installer is distributed here.
+The setup includes the compiled native runtime, launcher, import helper and HD delta patches. Original data is required to reconstruct the playable installation.
+This is a release/documentation repository, not a complete rebuildable source distribution.
+
+## Validation and limitations
+
+All eight modes received short gameplay checks; Tile Capture completed a five-minute round. Ultrawide display, visible player frogs and controller B in audio settings were checked. Long playthroughs and every level/style combination remain untested.
+ROM import, hash validation, HD reconstruction and isolated installation/uninstallation were checked. Windows shortcut creation and uninstall registration have not completed an unrestricted end-to-end test.
+
+Frogger and the original game belong to their respective rights holders. This is an unofficial fan project and is not affiliated with or endorsed by Konami. Third-party runtime notices are included in the installer.
