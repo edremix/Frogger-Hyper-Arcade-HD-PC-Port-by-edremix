@@ -18,6 +18,14 @@ See [Installation and setup](INSTALLATION-WITHOUT-ROM.md) for the complete Engli
 - English launcher, controller and keyboard support, local saves.
 - Fixes for startup, player visibility and returning from audio settings.
 
+## HD improvements and screenshots
+
+Read [all HD improvements](HD-IMPROVEMENTS.md) and view the [screenshot gallery](SCREENSHOTS.md).
+
+![Classic NextGen HD in 32:9](classic-nextgen-32x9.png)
+
+![Lady Frog Rescue NextGen HD in 21:9](lady-frog-nextgen-21x9.png)
+
 ## Requirements
 
 Windows 10 or newer, x64, a Direct3D 12 capable GPU, .NET Framework 4.8 and about 2 GB of installation working space. Tested on a Radeon RX 7900 XT; compatibility with every GPU and driver is not verified.
