@@ -2,6 +2,8 @@
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
+<a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ## Download and install
 
 Download the **Without-ROM installer** from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
