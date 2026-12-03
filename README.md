@@ -1,5 +1,7 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
+**Update 1.0.1:** fixes the Xbox-only sign-in-change dialog on startup. Existing installations can use the small ROM-free update ZIP; see [update instructions](UPDATE-1.0.1.md).
+
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
