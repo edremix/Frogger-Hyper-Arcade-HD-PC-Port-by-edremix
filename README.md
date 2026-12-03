@@ -1,6 +1,6 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
-**Update 1.0.1:** fixes the Xbox-only sign-in-change dialog on startup. Existing installations can use the small ROM-free update ZIP; see [update instructions](UPDATE-1.0.1.md).
+**Update 1.0.2:** all current game/launcher builds and installers include the offline sign-in fix. Existing installations can use the small ROM-free update ZIP; see [update instructions](UPDATE-1.0.2.md).
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
