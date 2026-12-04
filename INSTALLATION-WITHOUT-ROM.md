@@ -18,7 +18,7 @@ not a substitute.
 
 ### Install and integrate your ROM
 
-1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.3-Setup-Without-ROM.exe`.
+1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.4-Setup-Without-ROM.exe`.
 2. Choose a writable installation folder; the per-user Programs default is recommended.
 3. Choose **Xbox Live Arcade package file** or **Extracted game folder**.
 4. For a package, browse to the original extensionless LIVE/PIRS/CON file. XBLA
@@ -71,3 +71,9 @@ Contra is unlocked with Up, Up, Down, Down, Left, Right, Left, Right, B, A at it
 password prompt. Castlevania requires completing all Challenges. Neither style
 requires a separate paid DLC for this game build. Long-duration playthroughs and
 a full level/design matrix remain deferred; see `VALIDATION.md`.
+
+### Xbox controller and installation folder
+
+Setup always displays Select Destination Location. Use Browse to choose the game folder, including during a reinstall.
+
+For an Xbox controller over Bluetooth, select **Xbox controller (USB / Bluetooth)** in the launcher before Play. The pad must be paired and switched on in Windows. Automatic detects Xbox-compatible devices already connected at startup; PlayStation / other uses the SDL path. Keyboard remains enabled. Connection diagnostics are in runtime-graphics.log.
