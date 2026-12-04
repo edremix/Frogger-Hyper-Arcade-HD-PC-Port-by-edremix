@@ -18,7 +18,7 @@ not a substitute.
 
 ### Install and integrate your ROM
 
-1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.4-Setup-Without-ROM.exe`.
+1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.5-Setup-Without-ROM.exe`.
 2. Choose a writable installation folder; the per-user Programs default is recommended.
 3. Choose **Xbox Live Arcade package file** or **Extracted game folder**.
 4. For a package, browse to the original extensionless LIVE/PIRS/CON file. XBLA
