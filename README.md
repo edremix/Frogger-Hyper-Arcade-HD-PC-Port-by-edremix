@@ -1,6 +1,6 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
-**Full releases only:** version 1.0.4 adds an Xbox USB/Bluetooth input path, saved controller selection and an always-visible installation folder page. Previous startup fixes are retained. See [release notes](RELEASE-NOTES-1.0.4.md). Back up `userdata/` before reinstalling with the complete Without-ROM setup.
+**Full releases only:** version 1.0.5 fixes Xbox controller assignment when Windows reports multiple controllers. The first controller used now takes player 1. Includes saved controller selection and an always-visible installation folder page. Previous startup fixes are retained. See [release notes](RELEASE-NOTES-1.0.5.md). Back up `userdata/` before reinstalling with the complete Without-ROM setup.
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
