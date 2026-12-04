@@ -16,4 +16,4 @@ Both installer editions always show Select Destination Location, including reins
 
 Only complete Without-ROM installers are published on GitHub. Supply your own matching World XBLA package or extracted game folder (title ID 584111F9). No ROM is distributed or downloaded. Prior startup-reload fixes are retained.
 
-Build, preferences and packaging checks are recorded separately. A physical Bluetooth controller session has not yet been confirmed on this test host; the Windows probe reported no connected XInput device. Long gameplay and unrestricted installation registration tests remain deferred.
+Build, preferences and packaging checks are recorded separately. The Windows Xbox input path reached the title screen, enumerated a device, and received a physical controller Start-button event. Full A/B navigation, gameplay, reconnect and every Bluetooth configuration have not yet been confirmed. Long gameplay and unrestricted installation registration tests remain deferred.
