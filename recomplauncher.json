@@ -1,0 +1,277 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Frogger Hyper Arcade HD Edition",
+  "repo": "edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Your World XBLA package (CON/LIVE/PIRS), or original extracted game folder",
+      "help": "Title ID 584111F9. Pick the extensionless package, or the folder directly containing default.xex and Media.",
+      "formats": [
+        {
+          "type": "file"
+        },
+        {
+          "type": "folder"
+        }
+      ],
+      "check": {
+        "ids": [
+          "584111F9"
+        ]
+      }
+    }
+  ],
+  "start": {
+    "program": [
+      "Frogger-Launcher.exe"
+    ],
+    "args": [
+      "--play"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "Frogger-Launcher.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}"
+    ],
+    "label": "Verify your copy and prepare original and HD game data",
+    "done": [
+      "{data}/game/prepared.txt",
+      "{data}/game/assets/default.xex",
+      "{data}/game/assets-enhanced/graphics-pack.json"
+    ],
+    "keeps_copy": true
+  },
+  "config": [
+    {
+      "id": "graphics",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{data}/userdata/graphics.ini"
+        }
+      ],
+      "new": {
+        "format": "0",
+        "quality": "0",
+        "controller": "0",
+        "fullscreen": "False",
+        "fxaa": "True",
+        "enhanced": "True"
+      }
+    }
+  ],
+  "settings": [
+    {
+      "id": "aspect",
+      "label": "Aspect ratio",
+      "help": "Fits the selected aspect ratio without stretching.",
+      "choices": [
+        {
+          "label": "16:9",
+          "set": {
+            "format": "0"
+          }
+        },
+        {
+          "label": "21:9",
+          "set": {
+            "format": "1"
+          }
+        },
+        {
+          "label": "32:9",
+          "set": {
+            "format": "2"
+          }
+        }
+      ],
+      "defaults": {
+        "format": "0"
+      },
+      "in": "graphics"
+    },
+    {
+      "id": "quality",
+      "label": "Render quality",
+      "help": "Higher internal resolution needs more GPU power.",
+      "choices": [
+        {
+          "label": "Fast (2x)",
+          "set": {
+            "quality": "0"
+          }
+        },
+        {
+          "label": "High (3x)",
+          "set": {
+            "quality": "1"
+          }
+        },
+        {
+          "label": "Ultra (4x)",
+          "set": {
+            "quality": "2"
+          }
+        }
+      ],
+      "defaults": {
+        "quality": "0"
+      },
+      "in": "graphics"
+    },
+    {
+      "id": "controller",
+      "label": "Controller",
+      "help": "Press Start on your preferred Xbox controller to take player 1.",
+      "choices": [
+        {
+          "label": "Automatic",
+          "set": {
+            "controller": "0"
+          }
+        },
+        {
+          "label": "Xbox (USB / Bluetooth)",
+          "set": {
+            "controller": "1"
+          }
+        },
+        {
+          "label": "PlayStation / other",
+          "set": {
+            "controller": "2"
+          }
+        }
+      ],
+      "defaults": {
+        "controller": "0"
+      },
+      "in": "graphics"
+    },
+    {
+      "id": "window",
+      "label": "Window",
+      "help": "Big Picture always starts fullscreen.",
+      "choices": [
+        {
+          "label": "Windowed",
+          "set": {
+            "fullscreen": "False"
+          }
+        },
+        {
+          "label": "Fullscreen",
+          "set": {
+            "fullscreen": "True"
+          }
+        }
+      ],
+      "defaults": {
+        "fullscreen": "False"
+      },
+      "in": "graphics"
+    },
+    {
+      "id": "fxaa",
+      "label": "Anti-aliasing",
+      "help": "Smooths jagged edges with FXAA.",
+      "choices": [
+        {
+          "label": "On",
+          "set": {
+            "fxaa": "True"
+          }
+        },
+        {
+          "label": "Off",
+          "set": {
+            "fxaa": "False"
+          }
+        }
+      ],
+      "defaults": {
+        "fxaa": "True"
+      },
+      "in": "graphics"
+    },
+    {
+      "id": "graphics",
+      "label": "HD textures",
+      "help": "Choose NextGen in the game to see the HD textures.",
+      "choices": [
+        {
+          "label": "HD",
+          "set": {
+            "enhanced": "True"
+          }
+        },
+        {
+          "label": "Original",
+          "set": {
+            "enhanced": "False"
+          }
+        }
+      ],
+      "defaults": {
+        "enhanced": "True"
+      },
+      "in": "graphics"
+    }
+  ],
+  "saves": [
+    "{data}/userdata",
+    "{data}/FroggerRecomp.toml"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/game"
+      }
+    ],
+    "saves": [
+      {
+        "path": "{data}/userdata"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "cache": [
+      {
+        "path": "{data}/cache"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Open Saves Folder",
+      "open": "saves"
+    },
+    {
+      "id": "cache",
+      "label": "Clear Shader Cache",
+      "clear": "cache"
+    }
+  ],
+  "exit_codes": {
+    "2": "Game data is missing or invalid. Run Easy Setup with your original World XBLA copy."
+  },
+  "system": {
+    "windows": {
+      "version": "10",
+      "graphics": {
+        "d3d12": "12_0"
+      }
+    }
+  }
+}
