@@ -23,6 +23,7 @@ See [Installation and setup](INSTALLATION-WITHOUT-ROM.md) for the complete Engli
 - Native Windows x64 executable with Direct3D 12 rendering.
 - 16:9, 21:9 and 32:9 display options without stretching.
 - Fast, High and Ultra resolution presets, optional FXAA and enhanced NextGen textures.
+- Unlocked framerate; 120+ FPS supported depending on hardware, visual style and rendering resolution.
 - English launcher, controller and keyboard support, local saves.
 - Original 12-achievement / 200-point catalog with Recomp Achievements integration.
 - Fixes for startup, player visibility and returning from audio settings.
@@ -34,6 +35,10 @@ Read [all HD improvements](HD-IMPROVEMENTS.md) and view the [screenshot gallery]
 ![Classic NextGen HD in 32:9](classic-nextgen-32x9.png)
 
 ![Lady Frog Rescue NextGen HD in 21:9](lady-frog-nextgen-21x9.png)
+
+## Framerate
+
+Version 1.0.7 supports unlocked framerates and 120+ FPS. Short Radeon RX 7900 XT tests in 32:9 / Fast measured about **190 FPS in Hyper** and **86 FPS in HD NextGen**. Performance varies with visual style and rendering quality; 120+ FPS is not guaranteed in every configuration. See [measured performance and test scope](PERFORMANCE.md).
 
 ## Requirements
 
