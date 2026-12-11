@@ -20,6 +20,10 @@ Big Picture starts fullscreen. Choose NextGen in the game to see HD textures.
 The first Xbox controller used takes player 1. Normal no-argument launches still
 open the original graphics launcher.
 
+## Framerate
+
+The native runtime supports unlocked framerates and 120+ FPS, depending on hardware, visual style and rendering resolution. Fast is the lowest available render-quality preset. In short Radeon RX 7900 XT Classic tests at 32:9 / Fast, Hyper reached about 190 FPS and HD NextGen about 86 FPS. This is not a 120-FPS guarantee for every style or preset. See [PERFORMANCE.md](PERFORMANCE.md).
+
 ## Data and updates
 
 When `RECOMPLAUNCHER_DATA` is set, all runtime data stays under that folder:
