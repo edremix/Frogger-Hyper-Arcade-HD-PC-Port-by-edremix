@@ -87,9 +87,11 @@ and an interrupted swap; it did not kill a live import at every possible point.
   settings are exposed; the runtime's other options are not all represented.
 - Bounded log retention (small): verify/define rotation for explicit runtime
   log paths so long sessions cannot grow diagnostics indefinitely.
-- Recomp Achievements (medium): assess an SDK/library upgrade for achievements,
-  Beaten and Mastered games, and leaderboards. This integration does not add or
-  claim that library. See https://github.com/elripalda/RecompAchievements.
+- Recomp Achievements: added in 1.0.7 using the official SDK. The original
+  12-achievement / 200-point catalog is read from the player's XEX; native
+  unlocks, earlier unlocks, save notifications and toast coordination are
+  connected. Beaten/Mastered and custom leaderboards remain separate work.
+  See ACHIEVEMENTS.md for scope and developer testing.
 
 ## Anything I was not sure about
 
