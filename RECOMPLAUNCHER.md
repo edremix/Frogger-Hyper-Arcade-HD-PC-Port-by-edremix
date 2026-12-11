@@ -70,3 +70,8 @@ documented title ID and import verification uses the existing per-file hashes.
 
 Standards: [Adding support](https://github.com/elripalda/RecompLauncher/blob/main/docs/ADD-SUPPORT.md)
 and [Developer guide](https://github.com/elripalda/RecompLauncher/blob/main/docs/DEVELOPERS.md).
+
+## Original achievements (1.0.7)
+
+The native game integrates the Recomp Achievements SDK for the original 12
+achievements (200 original Gamerscore). See [ACHIEVEMENTS.md](ACHIEVEMENTS.md).
