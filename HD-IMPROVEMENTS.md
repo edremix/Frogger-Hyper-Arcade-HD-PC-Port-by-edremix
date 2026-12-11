@@ -22,6 +22,10 @@ The Xbox 360 executable and 13 Unity/Mono AOT modules were statically recompiled
 
 These are internal rendering sizes, not a promise of native monitor output or sustained frame rate. Ultra has a substantially higher GPU cost.
 
+## Unlocked framerate and 120+ FPS
+
+The existing native runtime supports unlocked framerates, including rates above 120 FPS. Short Classic tests on a Radeon RX 7900 XT measured 189.7 GPU-completed game frames/s in Hyper and 86.5 in HD NextGen at 32:9 / Fast (3840×1080 internal rendering). Frame rate depends on hardware, visual style and rendering quality. See [PERFORMANCE.md](PERFORMANCE.md) for conditions and limitations.
+
 ## Enhanced NextGen artwork
 
 The optional HD pack replaces 27 textures, mainly at 2048×2048. Wide surfaces use 2048×1024 and the lily pad uses 1024×1024.
