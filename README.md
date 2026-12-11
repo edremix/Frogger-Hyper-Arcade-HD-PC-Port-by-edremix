@@ -1,6 +1,8 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
-**Full releases only:** version 1.0.5 fixes Xbox controller assignment when Windows reports multiple controllers. The first controller used now takes player 1. Includes saved controller selection and an always-visible installation folder page. Previous startup fixes are retained. See [release notes](RELEASE-NOTES-1.0.5.md). Back up `userdata/` before reinstalling with the complete Without-ROM setup.
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+**Full releases only:** version 1.0.6 adds RecompLauncher Easy Setup, direct Play, launcher settings and declared save backups. Download the complete Windows-x64-Without-ROM ZIP for RecompLauncher, or use the existing full installer. Previous controller and startup fixes are retained. See [release notes](RELEASE-NOTES-1.0.6.md).
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
@@ -10,7 +12,7 @@ Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
 ## Download and install
 
-Download the **Without-ROM installer** from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
+Download the **complete Without-ROM portable ZIP** for RecompLauncher, or the **Without-ROM installer**, from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
 You must supply your own matching, unmodified World XBLA game package (title ID `584111F9`) or extracted original game folder during setup.
 The installer validates the input and integrates the game data locally. It does not download a ROM.
 
@@ -49,3 +51,7 @@ All eight modes received short gameplay checks; Tile Capture completed a five-mi
 ROM import, hash validation, HD reconstruction and isolated installation/uninstallation were checked. Windows shortcut creation and uninstall registration have not completed an unrestricted end-to-end test.
 
 Frogger and the original game belong to their respective rights holders. This is an unofficial fan project and is not affiliated with or endorsed by Konami. Third-party runtime notices are included in the installer.
+
+## RecompLauncher
+
+Use the complete Windows-x64-Without-ROM ZIP for Easy Setup; setup EXEs are for manual installation. Supply your own World XBLA package or original extracted folder (584111F9). Settings and saves stay under `recompdata/` when launched through RecompLauncher. See [RecompLauncher setup and data paths](RECOMPLAUNCHER.md). Native Linux/macOS builds and Proton/Steam Deck compatibility are untested.
