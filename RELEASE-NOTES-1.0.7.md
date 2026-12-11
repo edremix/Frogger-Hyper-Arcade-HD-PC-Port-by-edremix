@@ -22,3 +22,7 @@ Live points. Beaten/Mastered and custom leaderboards are not configured.
 
 Full Without-ROM installer and full Windows portable ZIP are provided;
 players supply their own original game. No incremental update archive.
+
+## Post-release performance verification — 11 December 2026
+
+The existing 1.0.7 build supports unlocked framerates and 120+ FPS. Short active Classic tests on a Radeon RX 7900 XT at 32:9 / Fast measured 189.7 GPU-completed frames/s in Hyper and 86.5 in HD NextGen. Performance depends on hardware, visual style and rendering quality. See [PERFORMANCE.md](PERFORMANCE.md) for methodology and scope. No frame-pacing/gameplay patch or replacement release download was needed.
