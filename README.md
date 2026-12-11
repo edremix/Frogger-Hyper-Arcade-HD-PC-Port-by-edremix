@@ -2,7 +2,7 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-**Full releases only:** version 1.0.6 adds RecompLauncher Easy Setup, direct Play, launcher settings and declared save backups. Download the complete Windows-x64-Without-ROM ZIP for RecompLauncher, or use the existing full installer. Previous controller and startup fixes are retained. See [release notes](RELEASE-NOTES-1.0.6.md).
+**Full releases only:** version 1.0.7 adds the original 12 achievements (200 original Gamerscore), local unlock storage and Recomp Achievements integration. Download the complete Windows-x64-Without-ROM ZIP for RecompLauncher, or the full installer. Previous RecompLauncher, graphics, controller and startup improvements are retained. See [release notes](RELEASE-NOTES-1.0.7.md) and [achievement support](ACHIEVEMENTS.md).
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
@@ -24,6 +24,7 @@ See [Installation and setup](INSTALLATION-WITHOUT-ROM.md) for the complete Engli
 - 16:9, 21:9 and 32:9 display options without stretching.
 - Fast, High and Ultra resolution presets, optional FXAA and enhanced NextGen textures.
 - English launcher, controller and keyboard support, local saves.
+- Original 12-achievement / 200-point catalog with Recomp Achievements integration.
 - Fixes for startup, player visibility and returning from audio settings.
 
 ## HD improvements and screenshots
