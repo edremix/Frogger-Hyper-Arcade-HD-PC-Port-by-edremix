@@ -1,0 +1,5 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+Upstream: https://github.com/elripalda/RecompAchievements
+Commit: e4646fba61fe46442ccbc87c1690a74dd9b73de5
+RetroAchievements client disabled; native Xbox 360 integration only.
+

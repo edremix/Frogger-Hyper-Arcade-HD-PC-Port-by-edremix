@@ -1,0 +1,4539 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+# Function entry seeds from codegen validation.
+[functions.0x8807D320]
+[functions.0x880C1E90]
+[functions.0x880C2170]
+[functions.0x880D4AA0]
+[functions.0x880D8A30]
+[functions.0x880D93D0]
+[functions.0x880D9B80]
+[functions.0x880D9DF0]
+[functions.0x880DAAF0]
+[functions.0x880EC5D4]
+[functions.0x880EC6C8]
+[functions.0x880ED074]
+[functions.0x880ED168]
+[functions.0x880F6404]
+[functions.0x881243FC]
+[functions.0x88139520]
+
+# Mono method entries verified against decoded PPC prologs.
+[functions.0x88070020]
+[functions.0x88070060]
+[functions.0x880700A0]
+[functions.0x880700E0]
+[functions.0x88070140]
+[functions.0x88070200]
+[functions.0x880706E0]
+[functions.0x88070DC0]
+[functions.0x88071570]
+[functions.0x88071CF0]
+[functions.0x88071DB0]
+[functions.0x88071E00]
+[functions.0x88071E40]
+[functions.0x88071E80]
+[functions.0x88071F00]
+[functions.0x88072110]
+[functions.0x88072210]
+[functions.0x880724D0]
+[functions.0x88072570]
+[functions.0x880725C0]
+[functions.0x88072600]
+[functions.0x88072640]
+[functions.0x88072A00]
+[functions.0x88072A40]
+[functions.0x88072D40]
+[functions.0x88072D80]
+[functions.0x88072ED0]
+[functions.0x880743E0]
+[functions.0x88074440]
+[functions.0x88074540]
+[functions.0x88074640]
+[functions.0x880746A0]
+[functions.0x880748A0]
+[functions.0x88074BA0]
+[functions.0x88074FB0]
+[functions.0x88075120]
+[functions.0x88076430]
+[functions.0x880771A0]
+[functions.0x880780E0]
+[functions.0x880782C0]
+[functions.0x88078930]
+[functions.0x880789F0]
+[functions.0x88078A40]
+[functions.0x88078AD0]
+[functions.0x88078B20]
+[functions.0x88078B70]
+[functions.0x88078C10]
+[functions.0x88078C90]
+[functions.0x88078CE0]
+[functions.0x88078D20]
+[functions.0x88078D60]
+[functions.0x88078E50]
+[functions.0x88078F90]
+[functions.0x88078FF0]
+[functions.0x88079150]
+[functions.0x880793F0]
+[functions.0x88079770]
+[functions.0x88079890]
+[functions.0x88079910]
+[functions.0x88079A20]
+[functions.0x88079FB0]
+[functions.0x88079FF0]
+[functions.0x8807A040]
+[functions.0x8807A160]
+[functions.0x8807A1A0]
+[functions.0x8807A5C0]
+[functions.0x8807A600]
+[functions.0x8807A680]
+[functions.0x8807A700]
+[functions.0x8807A840]
+[functions.0x8807A890]
+[functions.0x8807A930]
+[functions.0x8807A980]
+[functions.0x8807AA00]
+[functions.0x8807AA80]
+[functions.0x8807AB10]
+[functions.0x8807ABB0]
+[functions.0x8807AC10]
+[functions.0x8807AC50]
+[functions.0x8807AC90]
+[functions.0x8807AD90]
+[functions.0x8807ADE0]
+[functions.0x8807AE30]
+[functions.0x8807AF90]
+[functions.0x8807AFE0]
+[functions.0x8807B030]
+[functions.0x8807B130]
+[functions.0x8807B180]
+[functions.0x8807B340]
+[functions.0x8807B520]
+[functions.0x8807B840]
+[functions.0x8807B880]
+[functions.0x8807B910]
+[functions.0x8807B9A0]
+[functions.0x8807B9F0]
+[functions.0x8807BAD0]
+[functions.0x8807BB70]
+[functions.0x8807BC10]
+[functions.0x8807BCB0]
+[functions.0x8807BD50]
+[functions.0x8807BD90]
+[functions.0x8807BF20]
+[functions.0x8807C420]
+[functions.0x8807C470]
+[functions.0x8807C520]
+[functions.0x8807C610]
+[functions.0x8807C660]
+[functions.0x8807C790]
+[functions.0x8807C900]
+[functions.0x8807C960]
+[functions.0x8807CA50]
+[functions.0x8807CA90]
+[functions.0x8807CBA0]
+[functions.0x8807CD50]
+[functions.0x8807CDA0]
+[functions.0x8807CE30]
+[functions.0x8807CEC0]
+[functions.0x8807CFA0]
+[functions.0x8807D040]
+[functions.0x8807D0A0]
+[functions.0x8807D160]
+[functions.0x8807D4C0]
+[functions.0x8807D540]
+[functions.0x8807D580]
+[functions.0x8807D6E0]
+[functions.0x8807D780]
+[functions.0x8807D7C0]
+[functions.0x8807D9C0]
+[functions.0x8807DA10]
+[functions.0x8807DA50]
+[functions.0x8807DAD0]
+[functions.0x8807DB50]
+[functions.0x8807DBA0]
+[functions.0x8807DBE0]
+[functions.0x8807DC20]
+[functions.0x8807DF00]
+[functions.0x8807E230]
+[functions.0x8807E2D0]
+[functions.0x8807E560]
+[functions.0x8807E960]
+[functions.0x8807EA20]
+[functions.0x8807F1B0]
+[functions.0x8807F210]
+[functions.0x8807F260]
+[functions.0x8807F300]
+[functions.0x8807F3A0]
+[functions.0x8807F440]
+[functions.0x8807F540]
+[functions.0x8807F850]
+[functions.0x8807FCD0]
+[functions.0x88080030]
+[functions.0x880803D0]
+[functions.0x88080580]
+[functions.0x88080680]
+[functions.0x88080780]
+[functions.0x88080870]
+[functions.0x88080960]
+[functions.0x880809A0]
+[functions.0x88080A00]
+[functions.0x88080A80]
+[functions.0x88080AD0]
+[functions.0x88080B20]
+[functions.0x88080B70]
+[functions.0x88080BC0]
+[functions.0x88080C80]
+[functions.0x88080D20]
+[functions.0x88080DC0]
+[functions.0x88080E80]
+[functions.0x88080ED0]
+[functions.0x88080F30]
+[functions.0x88080F80]
+[functions.0x88080FC0]
+[functions.0x88081070]
+[functions.0x88081100]
+[functions.0x88081150]
+[functions.0x880812D0]
+[functions.0x88081360]
+[functions.0x88081740]
+[functions.0x88081780]
+[functions.0x880817C0]
+[functions.0x88081800]
+[functions.0x88081840]
+[functions.0x88081880]
+[functions.0x880818C0]
+[functions.0x88082A30]
+[functions.0x88082AD0]
+[functions.0x88082C20]
+[functions.0x88082DC0]
+[functions.0x88082FE0]
+[functions.0x880830B0]
+[functions.0x88083180]
+[functions.0x88083230]
+[functions.0x88083280]
+[functions.0x880832D0]
+[functions.0x88083430]
+[functions.0x88083610]
+[functions.0x880836F0]
+[functions.0x880838C0]
+[functions.0x88083930]
+[functions.0x88083A00]
+[functions.0x88083AA0]
+[functions.0x88083C90]
+[functions.0x88083E60]
+[functions.0x88083EF0]
+[functions.0x88084160]
+[functions.0x88084340]
+[functions.0x88084590]
+[functions.0x88084650]
+[functions.0x880848C0]
+[functions.0x880849C0]
+[functions.0x88084A50]
+[functions.0x88084A90]
+[functions.0x88084AE0]
+[functions.0x88084B40]
+[functions.0x88084C20]
+[functions.0x88084DC0]
+[functions.0x88085090]
+[functions.0x880850E0]
+[functions.0x88085150]
+[functions.0x88085530]
+[functions.0x88085590]
+[functions.0x880855F0]
+[functions.0x88085640]
+[functions.0x880856F0]
+[functions.0x88085740]
+[functions.0x88085780]
+[functions.0x880857D0]
+[functions.0x88085820]
+[functions.0x88085880]
+[functions.0x880858C0]
+[functions.0x88085C30]
+[functions.0x88085CC0]
+[functions.0x88085FB0]
+[functions.0x88086060]
+[functions.0x88086130]
+[functions.0x880862D0]
+[functions.0x880863B0]
+[functions.0x88086430]
+[functions.0x88086480]
+[functions.0x880865A0]
+[functions.0x88086620]
+[functions.0x88086690]
+[functions.0x88086850]
+[functions.0x880868F0]
+[functions.0x88086990]
+[functions.0x88086CC0]
+[functions.0x88086D30]
+[functions.0x88086D70]
+[functions.0x88087090]
+[functions.0x88087210]
+[functions.0x88087290]
+[functions.0x880874B0]
+[functions.0x88087620]
+[functions.0x88087730]
+[functions.0x88087840]
+[functions.0x880878E0]
+[functions.0x88087930]
+[functions.0x880879B0]
+[functions.0x88087AD0]
+[functions.0x88087B30]
+[functions.0x88087D20]
+[functions.0x88087E10]
+[functions.0x88087F30]
+[functions.0x88088070]
+[functions.0x880881B0]
+[functions.0x88088220]
+[functions.0x880882A0]
+[functions.0x880883F0]
+[functions.0x88088460]
+[functions.0x880884D0]
+[functions.0x880885B0]
+[functions.0x88088790]
+[functions.0x880888F0]
+[functions.0x88088B20]
+[functions.0x880898B0]
+[functions.0x88089900]
+[functions.0x88089A10]
+[functions.0x88089AB0]
+[functions.0x88089AF0]
+[functions.0x88089B30]
+[functions.0x88089B90]
+[functions.0x88089BF0]
+[functions.0x8808A270]
+[functions.0x8808A780]
+[functions.0x8808A7D0]
+[functions.0x8808A840]
+[functions.0x8808A890]
+[functions.0x8808A8E0]
+[functions.0x8808A930]
+[functions.0x8808A9A0]
+[functions.0x8808AA80]
+[functions.0x8808ABE0]
+[functions.0x8808AD40]
+[functions.0x8808AF00]
+[functions.0x8808AF50]
+[functions.0x8808B020]
+[functions.0x8808B090]
+[functions.0x8808B100]
+[functions.0x8808B150]
+[functions.0x8808B2D0]
+[functions.0x8808B3A0]
+[functions.0x8808B450]
+[functions.0x8808B500]
+[functions.0x8808B8F0]
+[functions.0x8808BAD0]
+[functions.0x8808BC30]
+[functions.0x8808BCD0]
+[functions.0x8808BDD0]
+[functions.0x8808BE50]
+[functions.0x8808BF20]
+[functions.0x8808C170]
+[functions.0x8808C220]
+[functions.0x8808C310]
+[functions.0x8808C370]
+[functions.0x8808C3D0]
+[functions.0x8808C4A0]
+[functions.0x8808C500]
+[functions.0x8808C560]
+[functions.0x8808C610]
+[functions.0x8808C660]
+[functions.0x8808C6E0]
+[functions.0x8808C9B0]
+[functions.0x8808CA80]
+[functions.0x8808CAC0]
+[functions.0x8808CB90]
+[functions.0x8808CBD0]
+[functions.0x8808CC20]
+[functions.0x8808CC90]
+[functions.0x8808CE10]
+[functions.0x8808CEE0]
+[functions.0x8808CF20]
+[functions.0x8808CF70]
+[functions.0x8808D0B0]
+[functions.0x8808D100]
+[functions.0x8808D200]
+[functions.0x8808D240]
+[functions.0x8808D290]
+[functions.0x8808D2D0]
+[functions.0x8808D310]
+[functions.0x8808D350]
+[functions.0x8808D390]
+[functions.0x8808D3D0]
+[functions.0x8808D410]
+[functions.0x8808D470]
+[functions.0x8808D570]
+[functions.0x8808D670]
+[functions.0x8808D6D0]
+[functions.0x8808D740]
+[functions.0x8808D7B0]
+[functions.0x8808DA70]
+[functions.0x8808DAB0]
+[functions.0x8808DCC0]
+[functions.0x8808DD20]
+[functions.0x8808DD60]
+[functions.0x8808DDD0]
+[functions.0x8808DEA0]
+[functions.0x8808DEE0]
+[functions.0x8808E0D0]
+[functions.0x8808E130]
+[functions.0x8808E170]
+[functions.0x8808E220]
+[functions.0x8808E280]
+[functions.0x8808E2D0]
+[functions.0x8808E430]
+[functions.0x8808E4C0]
+[functions.0x8808E6C0]
+[functions.0x8808EAB0]
+[functions.0x8808EDE0]
+[functions.0x8808F010]
+[functions.0x8808F120]
+[functions.0x8808F170]
+[functions.0x8808F1E0]
+[functions.0x8808F380]
+[functions.0x8808F3F0]
+[functions.0x8808F4C0]
+[functions.0x8808F680]
+[functions.0x8808F6E0]
+[functions.0x8808F810]
+[functions.0x8808F850]
+[functions.0x8808F940]
+[functions.0x8808FBD0]
+[functions.0x8808FC50]
+[functions.0x8808FD80]
+[functions.0x8808FDD0]
+[functions.0x8808FE30]
+[functions.0x8808FEC0]
+[functions.0x8808FFB0]
+[functions.0x8808FFF0]
+[functions.0x880902D0]
+[functions.0x88090350]
+[functions.0x880903B0]
+[functions.0x88090410]
+[functions.0x88090460]
+[functions.0x88090590]
+[functions.0x88090680]
+[functions.0x88090770]
+[functions.0x880907B0]
+[functions.0x880907F0]
+[functions.0x88090870]
+[functions.0x88090A80]
+[functions.0x88090BC0]
+[functions.0x88090E60]
+[functions.0x88091110]
+[functions.0x88091350]
+[functions.0x88091520]
+[functions.0x88091E00]
+[functions.0x88092210]
+[functions.0x88092280]
+[functions.0x88092300]
+[functions.0x880923D0]
+[functions.0x880924F0]
+[functions.0x88092550]
+[functions.0x880927B0]
+[functions.0x88092970]
+[functions.0x88092AB0]
+[functions.0x88092B00]
+[functions.0x88092B50]
+[functions.0x88092BA0]
+[functions.0x88092BF0]
+[functions.0x88092D20]
+[functions.0x88092D70]
+[functions.0x88092EA0]
+[functions.0x88092FA0]
+[functions.0x88093010]
+[functions.0x880930F0]
+[functions.0x88093180]
+[functions.0x880931F0]
+[functions.0x88093250]
+[functions.0x880932B0]
+[functions.0x88093300]
+[functions.0x88093430]
+[functions.0x880938E0]
+[functions.0x88093AA0]
+[functions.0x88093B50]
+[functions.0x88093BF0]
+[functions.0x88093CB0]
+[functions.0x88093D80]
+[functions.0x88093DE0]
+[functions.0x88093E40]
+[functions.0x88093EA0]
+[functions.0x88093EF0]
+[functions.0x88093FE0]
+[functions.0x88094110]
+[functions.0x88094390]
+[functions.0x88094400]
+[functions.0x88094440]
+[functions.0x880945E0]
+[functions.0x88094740]
+[functions.0x88094A50]
+[functions.0x88094B50]
+[functions.0x88094BC0]
+[functions.0x88094C00]
+[functions.0x88094C40]
+[functions.0x88094C80]
+[functions.0x88094EC0]
+[functions.0x88095080]
+[functions.0x88095130]
+[functions.0x880951D0]
+[functions.0x88095290]
+[functions.0x880952E0]
+[functions.0x88095340]
+[functions.0x880953A0]
+[functions.0x880953F0]
+[functions.0x88095520]
+[functions.0x88095720]
+[functions.0x880958E0]
+[functions.0x88095990]
+[functions.0x88095A30]
+[functions.0x88095AC0]
+[functions.0x88095B60]
+[functions.0x88095BD0]
+[functions.0x88095C30]
+[functions.0x88095C80]
+[functions.0x88095CD0]
+[functions.0x88095D40]
+[functions.0x88095DD0]
+[functions.0x88095FE0]
+[functions.0x88096030]
+[functions.0x88096080]
+[functions.0x880960D0]
+[functions.0x88096140]
+[functions.0x880961E0]
+[functions.0x88096270]
+[functions.0x880962E0]
+[functions.0x88096330]
+[functions.0x88096380]
+[functions.0x88096410]
+[functions.0x880964B0]
+[functions.0x88096510]
+[functions.0x880967A0]
+[functions.0x88096820]
+[functions.0x88096870]
+[functions.0x880968C0]
+[functions.0x88096930]
+[functions.0x88096A00]
+[functions.0x88096B40]
+[functions.0x88096C50]
+[functions.0x88096CF0]
+[functions.0x88096D90]
+[functions.0x88096E30]
+[functions.0x88096EB0]
+[functions.0x88096FF0]
+[functions.0x880972A0]
+[functions.0x880973A0]
+[functions.0x88097700]
+[functions.0x88097820]
+[functions.0x88097870]
+[functions.0x880978B0]
+[functions.0x880978F0]
+[functions.0x880979C0]
+[functions.0x88097A80]
+[functions.0x88097B40]
+[functions.0x88097BF0]
+[functions.0x88097CB0]
+[functions.0x88097D60]
+[functions.0x88097E10]
+[functions.0x88097E80]
+[functions.0x88097F80]
+[functions.0x88098000]
+[functions.0x88098050]
+[functions.0x880980D0]
+[functions.0x88098120]
+[functions.0x880981A0]
+[functions.0x880981F0]
+[functions.0x88098240]
+[functions.0x88098330]
+[functions.0x880984D0]
+[functions.0x88098690]
+[functions.0x880986E0]
+[functions.0x88098720]
+[functions.0x88098760]
+[functions.0x880987B0]
+[functions.0x880987F0]
+[functions.0x88098830]
+[functions.0x880988D0]
+[functions.0x88098920]
+[functions.0x88098980]
+[functions.0x880989D0]
+[functions.0x88098A20]
+[functions.0x88098A70]
+[functions.0x88098AC0]
+[functions.0x88098BC0]
+[functions.0x88098E60]
+[functions.0x88098FA0]
+[functions.0x880992B0]
+[functions.0x88099330]
+[functions.0x88099410]
+[functions.0x880995B0]
+[functions.0x88099C80]
+[functions.0x88099CF0]
+[functions.0x88099D50]
+[functions.0x88099DA0]
+[functions.0x88099E20]
+[functions.0x88099E70]
+[functions.0x88099EC0]
+[functions.0x88099F30]
+[functions.0x88099F80]
+[functions.0x88099FD0]
+[functions.0x8809A020]
+[functions.0x8809A070]
+[functions.0x8809A0C0]
+[functions.0x8809A110]
+[functions.0x8809A300]
+[functions.0x8809A400]
+[functions.0x8809A450]
+[functions.0x8809A4C0]
+[functions.0x8809A5A0]
+[functions.0x8809A630]
+[functions.0x8809A680]
+[functions.0x8809A6E0]
+[functions.0x8809A730]
+[functions.0x8809A780]
+[functions.0x8809A7D0]
+[functions.0x8809A820]
+[functions.0x8809A960]
+[functions.0x8809AA60]
+[functions.0x8809AB70]
+[functions.0x8809AE00]
+[functions.0x8809AF90]
+[functions.0x8809B1E0]
+[functions.0x8809B390]
+[functions.0x8809B460]
+[functions.0x8809B4B0]
+[functions.0x8809B510]
+[functions.0x8809B570]
+[functions.0x8809B5C0]
+[functions.0x8809B610]
+[functions.0x8809B660]
+[functions.0x8809B6B0]
+[functions.0x8809B830]
+[functions.0x8809B930]
+[functions.0x8809BA30]
+[functions.0x8809BB00]
+[functions.0x8809BC60]
+[functions.0x8809BF60]
+[functions.0x8809C1A0]
+[functions.0x8809C1F0]
+[functions.0x8809C270]
+[functions.0x8809C300]
+[functions.0x8809C3A0]
+[functions.0x8809C440]
+[functions.0x8809C5E0]
+[functions.0x8809C6C0]
+[functions.0x8809C780]
+[functions.0x8809C7D0]
+[functions.0x8809C9A0]
+[functions.0x8809CAA0]
+[functions.0x8809CB60]
+[functions.0x8809CC10]
+[functions.0x8809CD10]
+[functions.0x8809CD80]
+[functions.0x8809CE20]
+[functions.0x8809CEB0]
+[functions.0x8809CF50]
+[functions.0x8809CFB0]
+[functions.0x8809D0C0]
+[functions.0x8809D170]
+[functions.0x8809D1E0]
+[functions.0x8809D240]
+[functions.0x8809D2E0]
+[functions.0x8809D390]
+[functions.0x8809D480]
+[functions.0x8809D4D0]
+[functions.0x8809D590]
+[functions.0x8809D670]
+[functions.0x8809D720]
+[functions.0x8809D800]
+[functions.0x8809D9F0]
+[functions.0x8809DC20]
+[functions.0x8809DC90]
+[functions.0x8809DCF0]
+[functions.0x8809DE20]
+[functions.0x8809DF50]
+[functions.0x8809E0A0]
+[functions.0x8809E1C0]
+[functions.0x8809E2F0]
+[functions.0x8809E420]
+[functions.0x8809E480]
+[functions.0x8809E4C0]
+[functions.0x8809E530]
+[functions.0x8809E580]
+[functions.0x8809E600]
+[functions.0x8809E690]
+[functions.0x8809E6E0]
+[functions.0x8809E730]
+[functions.0x8809E7F0]
+[functions.0x8809E870]
+[functions.0x8809E8E0]
+[functions.0x8809EAA0]
+[functions.0x8809EED0]
+[functions.0x8809EF90]
+[functions.0x8809F000]
+[functions.0x8809F0F0]
+[functions.0x8809F2C0]
+[functions.0x8809F340]
+[functions.0x8809F3C0]
+[functions.0x8809F560]
+[functions.0x8809F610]
+[functions.0x8809F660]
+[functions.0x8809F7B0]
+[functions.0x8809F8B0]
+[functions.0x8809F910]
+[functions.0x8809F970]
+[functions.0x8809FA30]
+[functions.0x8809FD00]
+[functions.0x8809FFE0]
+[functions.0x880A0050]
+[functions.0x880A0090]
+[functions.0x880A0100]
+[functions.0x880A0150]
+[functions.0x880A0200]
+[functions.0x880A0250]
+[functions.0x880A0290]
+[functions.0x880A02D0]
+[functions.0x880A0320]
+[functions.0x880A03C0]
+[functions.0x880A0420]
+[functions.0x880A0460]
+[functions.0x880A0510]
+[functions.0x880A0560]
+[functions.0x880A05B0]
+[functions.0x880A0640]
+[functions.0x880A0710]
+[functions.0x880A0BE0]
+[functions.0x880A10B0]
+[functions.0x880A11D0]
+[functions.0x880A1970]
+[functions.0x880A1AC0]
+[functions.0x880A1B90]
+[functions.0x880A1C60]
+[functions.0x880A1CB0]
+[functions.0x880A1DE0]
+[functions.0x880A1E70]
+[functions.0x880A1F10]
+[functions.0x880A1FA0]
+[functions.0x880A2000]
+[functions.0x880A2100]
+[functions.0x880A21D0]
+[functions.0x880A22A0]
+[functions.0x880A2370]
+[functions.0x880A2400]
+[functions.0x880A2470]
+[functions.0x880A24E0]
+[functions.0x880A2550]
+[functions.0x880A25C0]
+[functions.0x880A2620]
+[functions.0x880A2680]
+[functions.0x880A26E0]
+[functions.0x880A2760]
+[functions.0x880A2820]
+[functions.0x880A2980]
+[functions.0x880A2A50]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880A2F20
+[functions.0x880A3060]
+[functions.0x880A3210]
+[functions.0x880A3700]
+[functions.0x880A3A60]
+[functions.0x880A3BC0]
+[functions.0x880A3D90]
+[functions.0x880A3F30]
+[functions.0x880A4080]
+[functions.0x880A4430]
+[functions.0x880A4730]
+[functions.0x880A4930]
+[functions.0x880A4A80]
+[functions.0x880A4BD0]
+[functions.0x880A4D40]
+[functions.0x880A4E90]
+[functions.0x880A4FE0]
+[functions.0x880A5060]
+[functions.0x880A50B0]
+[functions.0x880A5180]
+[functions.0x880A55D0]
+[functions.0x880A5660]
+[functions.0x880A5A20]
+[functions.0x880A5DE0]
+[functions.0x880A5FD0]
+[functions.0x880A62C0]
+[functions.0x880A63A0]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880A6674
+[functions.0x880A6B40]
+[functions.0x880A6BF0]
+[functions.0x880A6C70]
+[functions.0x880A6CC0]
+[functions.0x880A7490]
+[functions.0x880A75D0]
+[functions.0x880A7670]
+[functions.0x880A76C0]
+[functions.0x880A7710]
+[functions.0x880A77F0]
+[functions.0x880A78D0]
+[functions.0x880A7A20]
+[functions.0x880A7B00]
+[functions.0x880A7BE0]
+[functions.0x880A7C30]
+[functions.0x880A7C80]
+[functions.0x880A7CD0]
+[functions.0x880A7D40]
+[functions.0x880A7F60]
+[functions.0x880A7FB0]
+[functions.0x880A8110]
+[functions.0x880A8160]
+[functions.0x880A81B0]
+[functions.0x880A8320]
+[functions.0x880A83A0]
+[functions.0x880A83F0]
+[functions.0x880A8440]
+[functions.0x880A84B0]
+[functions.0x880A86B0]
+[functions.0x880A8700]
+[functions.0x880A8750]
+[functions.0x880A87C0]
+[functions.0x880A8810]
+[functions.0x880A8880]
+[functions.0x880A88D0]
+[functions.0x880A8920]
+[functions.0x880A89E0]
+[functions.0x880A8A90]
+[functions.0x880A8AE0]
+[functions.0x880A8B30]
+[functions.0x880A8B90]
+[functions.0x880A8C00]
+[functions.0x880A8C70]
+[functions.0x880A8D30]
+[functions.0x880A8D80]
+[functions.0x880A8EB0]
+[functions.0x880A8F00]
+[functions.0x880A8FC0]
+[functions.0x880A9010]
+[functions.0x880A9160]
+[functions.0x880A91E0]
+[functions.0x880A9230]
+[functions.0x880A92D0]
+[functions.0x880A9350]
+[functions.0x880A93A0]
+[functions.0x880A93F0]
+[functions.0x880A94A0]
+[functions.0x880A94F0]
+[functions.0x880A9570]
+[functions.0x880A95C0]
+[functions.0x880A9700]
+[functions.0x880A97F0]
+[functions.0x880A9940]
+[functions.0x880A99D0]
+[functions.0x880A9CF0]
+[functions.0x880A9D40]
+[functions.0x880A9F30]
+[functions.0x880AA030]
+[functions.0x880AA170]
+[functions.0x880AA310]
+[functions.0x880AA480]
+[functions.0x880AA4D0]
+[functions.0x880AA560]
+[functions.0x880AA5F0]
+[functions.0x880AA640]
+[functions.0x880AA690]
+[functions.0x880AA6E0]
+[functions.0x880AA7C0]
+[functions.0x880AA820]
+[functions.0x880AA870]
+[functions.0x880AA8C0]
+[functions.0x880AA910]
+[functions.0x880AA960]
+[functions.0x880AA9D0]
+[functions.0x880AABF0]
+[functions.0x880AAC50]
+[functions.0x880AAE30]
+[functions.0x880AAF30]
+[functions.0x880AB0F0]
+[functions.0x880AB140]
+[functions.0x880AB260]
+[functions.0x880AB370]
+[functions.0x880AB4B0]
+[functions.0x880AB600]
+[functions.0x880AB7B0]
+[functions.0x880AB8C0]
+[functions.0x880ABA10]
+[functions.0x880ABB50]
+[functions.0x880ABC90]
+[functions.0x880ABCE0]
+[functions.0x880ABF00]
+[functions.0x880ABF50]
+[functions.0x880ABFB0]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880AC244
+[functions.0x880AC2B0]
+[functions.0x880AC300]
+[functions.0x880AC370]
+[functions.0x880AC470]
+[functions.0x880AC4C0]
+[functions.0x880AC5F0]
+[functions.0x880AC680]
+[functions.0x880AC720]
+[functions.0x880AC790]
+[functions.0x880AC7E0]
+[functions.0x880ACBA0]
+[functions.0x880ACBF0]
+[functions.0x880ACD40]
+[functions.0x880ACDA0]
+[functions.0x880ACE00]
+[functions.0x880ACE60]
+[functions.0x880AD110]
+[functions.0x880AD250]
+[functions.0x880AD300]
+[functions.0x880AD370]
+[functions.0x880AD4C0]
+[functions.0x880AD660]
+[functions.0x880AD6C0]
+[functions.0x880AD720]
+[functions.0x880AD790]
+[functions.0x880ADA90]
+[functions.0x880AE030]
+[functions.0x880AE0E0]
+[functions.0x880AE140]
+[functions.0x880AE2E0]
+[functions.0x880AE330]
+[functions.0x880AE370]
+[functions.0x880AE4A0]
+[functions.0x880AE4F0]
+[functions.0x880AE540]
+[functions.0x880AE590]
+[functions.0x880AE5E0]
+[functions.0x880AE6B0]
+[functions.0x880AE730]
+[functions.0x880AE840]
+[functions.0x880AF3F0]
+[functions.0x880AF5E0]
+[functions.0x880AF640]
+[functions.0x880AF700]
+[functions.0x880AF780]
+[functions.0x880AF7E0]
+[functions.0x880AF860]
+[functions.0x880AF910]
+[functions.0x880AFA10]
+[functions.0x880AFAB0]
+[functions.0x880AFAF0]
+[functions.0x880AFC10]
+[functions.0x880AFCD0]
+[functions.0x880AFD40]
+[functions.0x880AFE00]
+[functions.0x880AFEC0]
+[functions.0x880B0080]
+[functions.0x880B00F0]
+[functions.0x880B01B0]
+[functions.0x880B02B0]
+[functions.0x880B0320]
+[functions.0x880B03E0]
+[functions.0x880B0550]
+[functions.0x880B0600]
+[functions.0x880B0830]
+[functions.0x880B08E0]
+[functions.0x880B0A80]
+[functions.0x880B0B00]
+[functions.0x880B0C50]
+[functions.0x880B0D40]
+[functions.0x880B0E60]
+[functions.0x880B0F80]
+[functions.0x880B1000]
+[functions.0x880B1230]
+[functions.0x880B12E0]
+[functions.0x880B1340]
+[functions.0x880B13B0]
+[functions.0x880B1460]
+[functions.0x880B17C0]
+[functions.0x880B18D0]
+[functions.0x880B1920]
+[functions.0x880B19C0]
+[functions.0x880B1A60]
+[functions.0x880B2270]
+[functions.0x880B22D0]
+[functions.0x880B2600]
+[functions.0x880B2910]
+[functions.0x880B2A10]
+[functions.0x880B2AA0]
+[functions.0x880B2B30]
+[functions.0x880B2BE0]
+[functions.0x880B2D00]
+[functions.0x880B2F80]
+[functions.0x880B3630]
+[functions.0x880B37C0]
+[functions.0x880B3B60]
+[functions.0x880B3C40]
+[functions.0x880B3EE0]
+[functions.0x880B3FA0]
+[functions.0x880B4070]
+[functions.0x880B4130]
+[functions.0x880B4230]
+[functions.0x880B4390]
+[functions.0x880B4440]
+[functions.0x880B45F0]
+[functions.0x880B48B0]
+[functions.0x880B4C50]
+[functions.0x880B4CC0]
+[functions.0x880B4D10]
+[functions.0x880B4E50]
+[functions.0x880B4EC0]
+[functions.0x880B4F20]
+[functions.0x880B4FA0]
+[functions.0x880B5050]
+[functions.0x880B5090]
+[functions.0x880B50F0]
+[functions.0x880B5140]
+[functions.0x880B5250]
+[functions.0x880B53A0]
+[functions.0x880B5690]
+[functions.0x880B5750]
+[functions.0x880B57A0]
+[functions.0x880B57E0]
+[functions.0x880B58E0]
+[functions.0x880B5920]
+[functions.0x880B59A0]
+[functions.0x880B59F0]
+[functions.0x880B5A40]
+[functions.0x880B5AB0]
+[functions.0x880B5BA0]
+[functions.0x880B5C90]
+[functions.0x880B5D20]
+[functions.0x880B5E70]
+[functions.0x880B5ED0]
+[functions.0x880B5F30]
+[functions.0x880B5FF0]
+[functions.0x880B6070]
+[functions.0x880B62E0]
+[functions.0x880B6430]
+[functions.0x880B64E0]
+[functions.0x880B6550]
+[functions.0x880B65D0]
+[functions.0x880B66D0]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880B6A7C
+[functions.0x880B6AE0]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880B6D60
+[functions.0x880B6DC0]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880B7040
+[functions.0x880B70A0]
+[functions.0x880B71C0]
+[functions.0x880B73C0]
+[functions.0x880B75E0]
+[functions.0x880B7650]
+[functions.0x880B76B0]
+[functions.0x880B7700]
+[functions.0x880B7770]
+[functions.0x880B77C0]
+[functions.0x880B7810]
+[functions.0x880B7860]
+[functions.0x880B78B0]
+[functions.0x880B7930]
+[functions.0x880B79F0]
+[functions.0x880B7A50]
+[functions.0x880B7B10]
+[functions.0x880B7B60]
+[functions.0x880B7C30]
+[functions.0x880B7D50]
+[functions.0x880B7DD0]
+[functions.0x880B7E20]
+[functions.0x880B7E60]
+[functions.0x880B7F70]
+[functions.0x880B7FF0]
+[functions.0x880B8040]
+[functions.0x880B80E0]
+[functions.0x880B8180]
+[functions.0x880B86B0]
+[functions.0x880B87B0]
+[functions.0x880B88A0]
+[functions.0x880B8A30]
+[functions.0x880B8B70]
+[functions.0x880B8BC0]
+[functions.0x880B8C70]
+[functions.0x880B8CC0]
+[functions.0x880B8D00]
+[functions.0x880B8DC0]
+[functions.0x880B8E10]
+[functions.0x880B8E50]
+[functions.0x880B8E90]
+[functions.0x880B9260]
+[functions.0x880B9630]
+[functions.0x880B9680]
+[functions.0x880B96D0]
+[functions.0x880B9800]
+[functions.0x880B9850]
+[functions.0x880B9990]
+[functions.0x880B99E0]
+[functions.0x880B9B20]
+[functions.0x880B9B70]
+[functions.0x880B9BB0]
+[functions.0x880B9F60]
+[functions.0x880BA000]
+[functions.0x880BA060]
+[functions.0x880BA140]
+[functions.0x880BA190]
+[functions.0x880BA220]
+[functions.0x880BA270]
+[functions.0x880BA340]
+[functions.0x880BA460]
+[functions.0x880BA5E0]
+[functions.0x880BA670]
+[functions.0x880BA740]
+[functions.0x880BA8B0]
+[functions.0x880BA9D0]
+[functions.0x880BAB40]
+[functions.0x880BAB80]
+[functions.0x880BAC90]
+[functions.0x880BACD0]
+[functions.0x880BAD10]
+[functions.0x880BB190]
+[functions.0x880BB1E0]
+[functions.0x880BB2E0]
+[functions.0x880BB450]
+[functions.0x880BB680]
+[functions.0x880BB6E0]
+[functions.0x880BB7B0]
+[functions.0x880BB8D0]
+[functions.0x880BB950]
+[functions.0x880BBAA0]
+[functions.0x880BBAF0]
+[functions.0x880BBB40]
+[functions.0x880BBC10]
+[functions.0x880BBC70]
+[functions.0x880BBD90]
+[functions.0x880BBF40]
+[functions.0x880BBFC0]
+[functions.0x880BC010]
+[functions.0x880BC050]
+[functions.0x880BC090]
+[functions.0x880BC0D0]
+[functions.0x880BC110]
+[functions.0x880BC150]
+[functions.0x880BC190]
+[functions.0x880BC1F0]
+[functions.0x880BC410]
+[functions.0x880BC480]
+[functions.0x880BC4F0]
+[functions.0x880BC5C0]
+[functions.0x880BC610]
+[functions.0x880BC650]
+[functions.0x880BC690]
+[functions.0x880BC6E0]
+[functions.0x880BC8E0]
+[functions.0x880BC930]
+[functions.0x880BC970]
+[functions.0x880BCA00]
+[functions.0x880BCCA0]
+[functions.0x880BCE90]
+[functions.0x880BCF40]
+[functions.0x880BD330]
+[functions.0x880BD3A0]
+[functions.0x880BD480]
+[functions.0x880BDD90]
+[functions.0x880BDE40]
+[functions.0x880BDEB0]
+[functions.0x880BDF30]
+[functions.0x880BDF70]
+[functions.0x880BDFB0]
+[functions.0x880BDFF0]
+[functions.0x880BE030]
+[functions.0x880BE5F0]
+[functions.0x880BE720]
+[functions.0x880BEB20]
+[functions.0x880BECD0]
+[functions.0x880BED20]
+[functions.0x880BED70]
+[functions.0x880BEDC0]
+[functions.0x880BEE50]
+[functions.0x880BEEA0]
+[functions.0x880BEFE0]
+[functions.0x880BF050]
+[functions.0x880BF0D0]
+[functions.0x880BF130]
+[functions.0x880BF1D0]
+[functions.0x880BF2A0]
+[functions.0x880BF2F0]
+[functions.0x880BF340]
+[functions.0x880BF3E0]
+[functions.0x880BF430]
+[functions.0x880BF470]
+[functions.0x880BF4C0]
+[functions.0x880BF540]
+[functions.0x880BF740]
+[functions.0x880BF920]
+[functions.0x880BF960]
+[functions.0x880BFA10]
+[functions.0x880BFA60]
+[functions.0x880BFBA0]
+[functions.0x880BFC10]
+[functions.0x880BFC80]
+[functions.0x880BFD00]
+[functions.0x880BFEC0]
+[functions.0x880C0000]
+[functions.0x880C00D0]
+[functions.0x880C0120]
+[functions.0x880C0180]
+[functions.0x880C01F0]
+[functions.0x880C0240]
+[functions.0x880C0290]
+[functions.0x880C02D0]
+[functions.0x880C0320]
+[functions.0x880C0390]
+[functions.0x880C03E0]
+[functions.0x880C0450]
+[functions.0x880C04A0]
+[functions.0x880C0510]
+[functions.0x880C0560]
+[functions.0x880C05D0]
+[functions.0x880C0640]
+[functions.0x880C0680]
+[functions.0x880C07F0]
+[functions.0x880C09C0]
+[functions.0x880C0A00]
+[functions.0x880C0A70]
+[functions.0x880C0AC0]
+[functions.0x880C0B10]
+[functions.0x880C0B60]
+[functions.0x880C0BC0]
+[functions.0x880C0C20]
+[functions.0x880C0C70]
+[functions.0x880C0EB0]
+[functions.0x880C10A0]
+[functions.0x880C1100]
+[functions.0x880C1180]
+[functions.0x880C11E0]
+[functions.0x880C1250]
+[functions.0x880C13F0]
+[functions.0x880C1480]
+[functions.0x880C1560]
+[functions.0x880C15E0]
+[functions.0x880C1630]
+[functions.0x880C1710]
+[functions.0x880C1780]
+[functions.0x880C1800]
+[functions.0x880C1890]
+[functions.0x880C18F0]
+[functions.0x880C1A20]
+[functions.0x880C1B50]
+[functions.0x880C1BF0]
+[functions.0x880C1F90]
+[functions.0x880C2090]
+[functions.0x880C22B0]
+[functions.0x880C23E0]
+[functions.0x880C24C0]
+[functions.0x880C2590]
+[functions.0x880C25F0]
+[functions.0x880C2870]
+[functions.0x880C28D0]
+[functions.0x880C2B10]
+[functions.0x880C2D00]
+[functions.0x880C2E20]
+[functions.0x880C2F40]
+[functions.0x880C2FF0]
+[functions.0x880C30A0]
+[functions.0x880C3110]
+[functions.0x880C3360]
+[functions.0x880C3400]
+[functions.0x880C3450]
+[functions.0x880C34A0]
+[functions.0x880C3630]
+[functions.0x880C37E0]
+[functions.0x880C3940]
+[functions.0x880C55C0]
+[functions.0x880C5950]
+[functions.0x880C5A60]
+[functions.0x880C5BB0]
+[functions.0x880C5CE0]
+[functions.0x880C5D30]
+[functions.0x880C5D90]
+[functions.0x880C5F00]
+[functions.0x880C6090]
+[functions.0x880C6210]
+[functions.0x880C6390]
+[functions.0x880C6480]
+[functions.0x880C6570]
+[functions.0x880C65C0]
+[functions.0x880C6630]
+[functions.0x880C6680]
+[functions.0x880C66F0]
+[functions.0x880C6AB0]
+[functions.0x880C6B00]
+[functions.0x880C6C20]
+[functions.0x880C6CE0]
+[functions.0x880C6DA0]
+[functions.0x880C6E00]
+[functions.0x880C6E50]
+[functions.0x880C6F60]
+[functions.0x880C7010]
+[functions.0x880C7060]
+[functions.0x880C70C0]
+[functions.0x880C7210]
+[functions.0x880C7260]
+[functions.0x880C7380]
+[functions.0x880C7430]
+[functions.0x880C7490]
+[functions.0x880C75B0]
+[functions.0x880C7610]
+[functions.0x880C7650]
+[functions.0x880C7690]
+[functions.0x880C7720]
+[functions.0x880C77B0]
+[functions.0x880C78A0]
+[functions.0x880C78F0]
+[functions.0x880C79A0]
+[functions.0x880C7A50]
+[functions.0x880C7C70]
+[functions.0x880C7CE0]
+[functions.0x880C7DA0]
+[functions.0x880C7FA0]
+[functions.0x880C8020]
+[functions.0x880C83F0]
+[functions.0x880C84B0]
+[functions.0x880C87E0]
+[functions.0x880C8830]
+[functions.0x880C8880]
+[functions.0x880C88D0]
+[functions.0x880C8910]
+[functions.0x880C8960]
+[functions.0x880C89B0]
+[functions.0x880C8A20]
+[functions.0x880C8A90]
+[functions.0x880C8AE0]
+[functions.0x880C8B30]
+[functions.0x880C8B80]
+[functions.0x880C8C50]
+[functions.0x880C8CA0]
+[functions.0x880C8D10]
+[functions.0x880C8D80]
+[functions.0x880C8DD0]
+[functions.0x880C8E20]
+[functions.0x880C8E70]
+[functions.0x880C8F40]
+[functions.0x880C8F90]
+[functions.0x880C9030]
+[functions.0x880C9270]
+[functions.0x880C9440]
+[functions.0x880C9490]
+[functions.0x880C9500]
+[functions.0x880C9570]
+[functions.0x880C95C0]
+[functions.0x880C9610]
+[functions.0x880C9660]
+[functions.0x880C96E0]
+[functions.0x880C9730]
+[functions.0x880C97A0]
+[functions.0x880C9810]
+[functions.0x880C9860]
+[functions.0x880C98B0]
+[functions.0x880C9900]
+[functions.0x880C99D0]
+[functions.0x880C9A20]
+[functions.0x880C9A60]
+[functions.0x880C9AE0]
+[functions.0x880C9B30]
+[functions.0x880C9C00]
+[functions.0x880C9C70]
+[functions.0x880C9D50]
+[functions.0x880C9DA0]
+[functions.0x880C9E70]
+[functions.0x880CA220]
+[functions.0x880CA270]
+[functions.0x880CA340]
+[functions.0x880CA470]
+[functions.0x880CA4C0]
+[functions.0x880CA530]
+[functions.0x880CA5A0]
+[functions.0x880CA5F0]
+[functions.0x880CA640]
+[functions.0x880CA690]
+[functions.0x880CA760]
+[functions.0x880CA7B0]
+[functions.0x880CA850]
+[functions.0x880CA950]
+[functions.0x880CA9A0]
+[functions.0x880CAB10]
+[functions.0x880CAC20]
+[functions.0x880CAF20]
+[functions.0x880CAF70]
+[functions.0x880CAFB0]
+[functions.0x880CB130]
+[functions.0x880CB180]
+[functions.0x880CB370]
+[functions.0x880CB470]
+[functions.0x880CB6F0]
+[functions.0x880CB750]
+[functions.0x880CB7B0]
+[functions.0x880CB810]
+[functions.0x880CB870]
+[functions.0x880CB8D0]
+[functions.0x880CB930]
+[functions.0x880CB990]
+[functions.0x880CBA00]
+[functions.0x880CBCF0]
+[functions.0x880CC390]
+[functions.0x880CC530]
+[functions.0x880CC5C0]
+[functions.0x880CC650]
+[functions.0x880CC6A0]
+[functions.0x880CC730]
+[functions.0x880CC780]
+[functions.0x880CC800]
+[functions.0x880CC8C0]
+[functions.0x880CC980]
+[functions.0x880CCA30]
+[functions.0x880CCA80]
+[functions.0x880CCAF0]
+[functions.0x880CCB30]
+[functions.0x880CCBA0]
+[functions.0x880CCD90]
+[functions.0x880CCF60]
+[functions.0x880CCFB0]
+[functions.0x880CD000]
+[functions.0x880CD120]
+[functions.0x880CD180]
+[functions.0x880CD2E0]
+[functions.0x880CD440]
+[functions.0x880CD590]
+[functions.0x880CD5E0]
+[functions.0x880CD660]
+[functions.0x880CD8E0]
+[functions.0x880CDAF0]
+[functions.0x880CDB90]
+[functions.0x880CDC00]
+[functions.0x880CDC80]
+[functions.0x880CDD10]
+[functions.0x880CDD90]
+[functions.0x880CDE20]
+[functions.0x880CDE70]
+[functions.0x880CDEE0]
+[functions.0x880CDF30]
+[functions.0x880CDF90]
+[functions.0x880CE170]
+[functions.0x880CE1B0]
+[functions.0x880CE220]
+[functions.0x880CE2D0]
+[functions.0x880CE3A0]
+[functions.0x880CE460]
+[functions.0x880CE4D0]
+[functions.0x880CE540]
+[functions.0x880CE590]
+[functions.0x880CE5E0]
+[functions.0x880CE830]
+[functions.0x880CE8B0]
+[functions.0x880CE940]
+[functions.0x880CEA00]
+[functions.0x880CEB10]
+[functions.0x880CEBA0]
+[functions.0x880CEC30]
+[functions.0x880CEC80]
+[functions.0x880CECE0]
+[functions.0x880CED30]
+[functions.0x880CED90]
+[functions.0x880CEDE0]
+[functions.0x880CEF20]
+[functions.0x880CEF90]
+[functions.0x880CEFF0]
+[functions.0x880CF030]
+[functions.0x880CF150]
+[functions.0x880CF1A0]
+[functions.0x880CF200]
+[functions.0x880CF270]
+[functions.0x880CF2D0]
+[functions.0x880CF330]
+[functions.0x880CF390]
+[functions.0x880CF3F0]
+[functions.0x880CF450]
+[functions.0x880CF4C0]
+[functions.0x880CF510]
+[functions.0x880CF560]
+[functions.0x880CF5F0]
+[functions.0x880CF680]
+[functions.0x880CF6D0]
+[functions.0x880CF830]
+[functions.0x880CF8C0]
+[functions.0x880CF950]
+[functions.0x880CF9E0]
+[functions.0x880CFAC0]
+[functions.0x880CFBA0]
+[functions.0x880CFC40]
+[functions.0x880CFD20]
+[functions.0x880CFD70]
+[functions.0x880CFEB0]
+[functions.0x880CFF20]
+[functions.0x880CFFA0]
+[functions.0x880D0000]
+[functions.0x880D0460]
+[functions.0x880D0650]
+[functions.0x880D0810]
+[functions.0x880D09B0]
+[functions.0x880D0A80]
+[functions.0x880D0C40]
+[functions.0x880D0CA0]
+[functions.0x880D0D00]
+[functions.0x880D0D90]
+[functions.0x880D0E20]
+[functions.0x880D0E70]
+[functions.0x880D0F20]
+[functions.0x880D0F90]
+[functions.0x880D1180]
+[functions.0x880D1360]
+[functions.0x880D1410]
+[functions.0x880D1480]
+[functions.0x880D1540]
+[functions.0x880D1BD0]
+[functions.0x880D1CB0]
+[functions.0x880D1D00]
+[functions.0x880D1DC0]
+[functions.0x880D1EC0]
+[functions.0x880D1F10]
+[functions.0x880D2090]
+[functions.0x880D2210]
+[functions.0x880D2270]
+[functions.0x880D2380]
+[functions.0x880D2670]
+[functions.0x880D26B0]
+[functions.0x880D26F0]
+[functions.0x880D2730]
+[functions.0x880D29E0]
+[functions.0x880D2B20]
+[functions.0x880D2B60]
+[functions.0x880D2C80]
+[functions.0x880D2CE0]
+[functions.0x880D2D50]
+[functions.0x880D2DA0]
+[functions.0x880D2E20]
+[functions.0x880D3040]
+[functions.0x880D3080]
+[functions.0x880D30E0]
+[functions.0x880D3190]
+[functions.0x880D31E0]
+[functions.0x880D32A0]
+[functions.0x880D3470]
+[functions.0x880D3540]
+[functions.0x880D3580]
+[functions.0x880D35D0]
+[functions.0x880D3670]
+[functions.0x880D36D0]
+[functions.0x880D3740]
+[functions.0x880D38E0]
+[functions.0x880D3930]
+[functions.0x880D3970]
+[functions.0x880D39D0]
+[functions.0x880D3A80]
+[functions.0x880D3AD0]
+[functions.0x880D3BF0]
+[functions.0x880D3DA0]
+[functions.0x880D40C0]
+[functions.0x880D4120]
+[functions.0x880D4190]
+[functions.0x880D41E0]
+[functions.0x880D42C0]
+[functions.0x880D4390]
+[functions.0x880D4460]
+[functions.0x880D44C0]
+[functions.0x880D4510]
+[functions.0x880D4560]
+[functions.0x880D4680]
+[functions.0x880D46E0]
+[functions.0x880D4790]
+[functions.0x880D47E0]
+[functions.0x880D4830]
+[functions.0x880D4BA0]
+[functions.0x880D4BF0]
+[functions.0x880D4C30]
+[functions.0x880D4DB0]
+[functions.0x880D4F90]
+[functions.0x880D54D0]
+[functions.0x880D5CF0]
+[functions.0x880D63A0]
+[functions.0x880D6660]
+[functions.0x880D66C0]
+[functions.0x880D67B0]
+[functions.0x880D6810]
+[functions.0x880D6900]
+[functions.0x880D6950]
+[functions.0x880D69E0]
+[functions.0x880D6A50]
+[functions.0x880D6AA0]
+[functions.0x880D6B30]
+[functions.0x880D6B80]
+[functions.0x880D6BD0]
+[functions.0x880D6C10]
+[functions.0x880D6C50]
+[functions.0x880D6CA0]
+[functions.0x880D6CE0]
+[functions.0x880D6DE0]
+[functions.0x880D6E30]
+[functions.0x880D71E0]
+[functions.0x880D7250]
+[functions.0x880D7510]
+[functions.0x880D7560]
+[functions.0x880D7670]
+[functions.0x880D76B0]
+[functions.0x880D76F0]
+[functions.0x880D77B0]
+[functions.0x880D7800]
+[functions.0x880D7850]
+[functions.0x880D78B0]
+[functions.0x880D7910]
+[functions.0x880D7960]
+[functions.0x880D79B0]
+[functions.0x880D7A10]
+[functions.0x880D7A70]
+[functions.0x880D7AD0]
+[functions.0x880D7B60]
+[functions.0x880D8230]
+[functions.0x880D82F0]
+[functions.0x880D8610]
+[functions.0x880D87B0]
+[functions.0x880D8B00]
+[functions.0x880D90F0]
+[functions.0x880D9270]
+[functions.0x880D9520]
+[functions.0x880D9710]
+[functions.0x880D9970]
+[functions.0x880D9C20]
+[functions.0x880D9CC0]
+[functions.0x880D9D10]
+[functions.0x880D9E90]
+[functions.0x880D9FA0]
+[functions.0x880DA000]
+[functions.0x880DA060]
+[functions.0x880DA230]
+[functions.0x880DA2D0]
+[functions.0x880DA360]
+[functions.0x880DA3D0]
+[functions.0x880DA480]
+[functions.0x880DA4D0]
+[functions.0x880DA520]
+[functions.0x880DA560]
+[functions.0x880DA5A0]
+[functions.0x880DAC30]
+[functions.0x880DAEE0]
+[functions.0x880DB000]
+[functions.0x880DB0D0]
+[functions.0x880DB290]
+[functions.0x880DB610]
+[functions.0x880DB8D0]
+[functions.0x880DBC90]
+[functions.0x880DBE00]
+[functions.0x880DBE50]
+[functions.0x880DBE90]
+[functions.0x880DBED0]
+[functions.0x880DBF10]
+[functions.0x880DBF60]
+[functions.0x880DBFA0]
+[functions.0x880DBFE0]
+[functions.0x880DC160]
+[functions.0x880DC320]
+[functions.0x880DC4C0]
+[functions.0x880DC520]
+[functions.0x880DC5E0]
+[functions.0x880DC6F0]
+[functions.0x880DCBE0]
+[functions.0x880DCE10]
+[functions.0x880DCF90]
+[functions.0x880DE090]
+[functions.0x880DE0F0]
+[functions.0x880DE160]
+[functions.0x880DE1B0]
+[functions.0x880DE500]
+[functions.0x880DE5D0]
+[functions.0x880DE660]
+[functions.0x880DE710]
+[functions.0x880DE7D0]
+[functions.0x880DEB30]
+[functions.0x880DEBF0]
+[functions.0x880DEC50]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880DF0A0
+[functions.0x880DF0D0]
+[functions.0x880DF270]
+# Original Mono code_offsets extent for local control flow.
+end = 0x880DF4F4
+[functions.0x880DF530]
+[functions.0x880DF5D0]
+[functions.0x880DF630]
+[functions.0x880DF6A0]
+[functions.0x880DF710]
+# Original code_offsets bounds end at 0x880DFC70; exception thunk starts at
+# 0x880DFC34. Keep the inline floating-point literal islands in one method.
+end = 0x880DFC34
+[functions.0x880DFC70]
+[functions.0x880DFCE0]
+[functions.0x880DFD70]
+[functions.0x880DFE90]
+[functions.0x880DFF00]
+[functions.0x880E0010]
+[functions.0x880E0050]
+[functions.0x880E0090]
+[functions.0x880E00D0]
+[functions.0x880E0210]
+[functions.0x880E0480]
+[functions.0x880E04C0]
+[functions.0x880E0530]
+[functions.0x880E0590]
+[functions.0x880E0600]
+[functions.0x880E0650]
+[functions.0x880E06B0]
+[functions.0x880E0700]
+[functions.0x880E0760]
+[functions.0x880E07B0]
+[functions.0x880E0800]
+[functions.0x880E0850]
+[functions.0x880E08A0]
+[functions.0x880E08E0]
+[functions.0x880E0970]
+[functions.0x880E09B0]
+[functions.0x880E09F0]
+[functions.0x880E0B10]
+[functions.0x880E0D70]
+[functions.0x880E0E20]
+[functions.0x880E0F60]
+[functions.0x880E11E0]
+[functions.0x880E1270]
+[functions.0x880E12C0]
+[functions.0x880E1330]
+[functions.0x880E1380]
+[functions.0x880E13F0]
+[functions.0x880E1450]
+[functions.0x880E14B0]
+[functions.0x880E14F0]
+[functions.0x880E1530]
+[functions.0x880E1D80]
+[functions.0x880E1DC0]
+[functions.0x880E1E00]
+[functions.0x880E1E40]
+[functions.0x880E1E80]
+[functions.0x880E1EF0]
+[functions.0x880E1F40]
+[functions.0x880E2110]
+[functions.0x880E2280]
+[functions.0x880E2480]
+[functions.0x880E2580]
+[functions.0x880E2610]
+[functions.0x880E2650]
+[functions.0x880E2790]
+[functions.0x880E2940]
+[functions.0x880E29C0]
+[functions.0x880E2A20]
+[functions.0x880E2B40]
+[functions.0x880E2D00]
+[functions.0x880E2D80]
+[functions.0x880E2E00]
+[functions.0x880E2EA0]
+[functions.0x880E2F50]
+[functions.0x880E2FC0]
+[functions.0x880E3030]
+[functions.0x880E3080]
+[functions.0x880E32E0]
+[functions.0x880E3330]
+[functions.0x880E33D0]
+[functions.0x880E3460]
+[functions.0x880E3500]
+[functions.0x880E35D0]
+[functions.0x880E3610]
+[functions.0x880E3670]
+[functions.0x880E38B0]
+[functions.0x880E3900]
+[functions.0x880E3950]
+[functions.0x880E3A50]
+[functions.0x880E3B60]
+[functions.0x880E3D50]
+[functions.0x880E3F30]
+[functions.0x880E3F80]
+[functions.0x880E3FC0]
+[functions.0x880E4020]
+[functions.0x880E41D0]
+[functions.0x880E4270]
+[functions.0x880E42D0]
+[functions.0x880E4340]
+[functions.0x880E43B0]
+[functions.0x880E4420]
+[functions.0x880E4490]
+[functions.0x880E45F0]
+[functions.0x880E4720]
+[functions.0x880E4860]
+[functions.0x880E49C0]
+[functions.0x880E4AE0]
+[functions.0x880E4B30]
+[functions.0x880E4B80]
+[functions.0x880E4BD0]
+[functions.0x880E4C20]
+[functions.0x880E4C70]
+[functions.0x880E4CF0]
+[functions.0x880E4E40]
+[functions.0x880E4F30]
+[functions.0x880E4FD0]
+[functions.0x880E50B0]
+[functions.0x880E5180]
+[functions.0x880E52F0]
+[functions.0x880E5460]
+[functions.0x880E54C0]
+[functions.0x880E5520]
+[functions.0x880E5590]
+[functions.0x880E5610]
+[functions.0x880E5680]
+[functions.0x880E5700]
+[functions.0x880E5760]
+[functions.0x880E57D0]
+[functions.0x880E5850]
+[functions.0x880E58D0]
+[functions.0x880E59E0]
+[functions.0x880E5A50]
+[functions.0x880E5AD0]
+[functions.0x880E5DA0]
+[functions.0x880E5EF0]
+[functions.0x880E5F50]
+[functions.0x880E5FD0]
+[functions.0x880E6050]
+[functions.0x880E6160]
+[functions.0x880E6240]
+[functions.0x880E62A0]
+[functions.0x880E6320]
+[functions.0x880E63B0]
+[functions.0x880E64C0]
+[functions.0x880E65D0]
+[functions.0x880E6650]
+[functions.0x880E6710]
+[functions.0x880E6770]
+[functions.0x880E67F0]
+[functions.0x880E68F0]
+[functions.0x880E69B0]
+[functions.0x880E6A40]
+[functions.0x880E6B40]
+[functions.0x880E6BC0]
+[functions.0x880E6DC0]
+[functions.0x880E6E80]
+[functions.0x880E7000]
+[functions.0x880E7070]
+[functions.0x880E70E0]
+[functions.0x880E7280]
+[functions.0x880E7330]
+[functions.0x880E7520]
+[functions.0x880E75E0]
+[functions.0x880E7680]
+[functions.0x880E76F0]
+[functions.0x880E7770]
+[functions.0x880E77E0]
+[functions.0x880E7850]
+[functions.0x880E78F0]
+[functions.0x880E7980]
+[functions.0x880E7A00]
+[functions.0x880E7A50]
+[functions.0x880E7B50]
+[functions.0x880E7BA0]
+[functions.0x880E7C20]
+[functions.0x880E7C70]
+[functions.0x880E7D50]
+[functions.0x880E7E40]
+[functions.0x880E7EA0]
+[functions.0x880E8050]
+[functions.0x880E80F0]
+[functions.0x880E8150]
+[functions.0x880E81C0]
+[functions.0x880E8230]
+[functions.0x880E82A0]
+[functions.0x880E8310]
+[functions.0x880E8460]
+[functions.0x880E8590]
+[functions.0x880E86C0]
+[functions.0x880E8810]
+[functions.0x880E8930]
+[functions.0x880E8980]
+[functions.0x880E89D0]
+[functions.0x880E8A20]
+[functions.0x880E8A70]
+[functions.0x880E8AC0]
+[functions.0x880E8B40]
+[functions.0x880E8C80]
+[functions.0x880E8D70]
+[functions.0x880E8E10]
+[functions.0x880E8EF0]
+[functions.0x880E8FC0]
+[functions.0x880E9130]
+[functions.0x880E92A0]
+[functions.0x880E9300]
+[functions.0x880E9360]
+[functions.0x880E93D0]
+[functions.0x880E9450]
+[functions.0x880E94C0]
+[functions.0x880E9540]
+[functions.0x880E95A0]
+[functions.0x880E9610]
+[functions.0x880E9690]
+[functions.0x880E9710]
+[functions.0x880E9800]
+[functions.0x880E9870]
+[functions.0x880E98F0]
+[functions.0x880E9BB0]
+[functions.0x880E9D00]
+[functions.0x880E9D60]
+[functions.0x880E9DE0]
+[functions.0x880E9E60]
+[functions.0x880E9F70]
+[functions.0x880EA030]
+[functions.0x880EA090]
+[functions.0x880EA110]
+[functions.0x880EA1A0]
+[functions.0x880EA2B0]
+[functions.0x880EA3B0]
+[functions.0x880EA430]
+[functions.0x880EA4F0]
+[functions.0x880EA550]
+[functions.0x880EA5C0]
+[functions.0x880EA6C0]
+[functions.0x880EA780]
+[functions.0x880EA810]
+[functions.0x880EA910]
+[functions.0x880EA990]
+[functions.0x880EAB90]
+[functions.0x880EAC50]
+[functions.0x880EADD0]
+[functions.0x880EAE30]
+[functions.0x880EAEA0]
+[functions.0x880EB040]
+[functions.0x880EB0E0]
+[functions.0x880EB2C0]
+[functions.0x880EB380]
+[functions.0x880EB420]
+[functions.0x880EB490]
+[functions.0x880EB510]
+[functions.0x880EB580]
+[functions.0x880EB5F0]
+[functions.0x880EB690]
+[functions.0x880EB720]
+[functions.0x880EB7A0]
+[functions.0x880EB7F0]
+[functions.0x880EB8F0]
+[functions.0x880EB940]
+[functions.0x880EB9C0]
+[functions.0x880EBA10]
+[functions.0x880EBAF0]
+[functions.0x880EBBE0]
+[functions.0x880EBC50]
+[functions.0x880EBCB0]
+[functions.0x880EBD20]
+[functions.0x880EBD80]
+[functions.0x880EBE40]
+[functions.0x880EBF10]
+[functions.0x880EBF90]
+[functions.0x880EBFE0]
+[functions.0x880EC030]
+[functions.0x880EC090]
+[functions.0x880EC100]
+[functions.0x880EC170]
+[functions.0x880EC2B0]
+[functions.0x880EC480]
+[functions.0x880EC570]
+[functions.0x880EC660]
+[functions.0x880EC770]
+[functions.0x880EC7E0]
+[functions.0x880EC840]
+[functions.0x880EC8B0]
+[functions.0x880EC910]
+[functions.0x880EC9D0]
+[functions.0x880ECAA0]
+[functions.0x880ECB20]
+[functions.0x880ECB90]
+[functions.0x880ECC00]
+[functions.0x880ECD50]
+[functions.0x880ECF20]
+[functions.0x880ED010]
+[functions.0x880ED100]
+[functions.0x880ED200]
+[functions.0x880ED330]
+[functions.0x880ED480]
+[functions.0x880ED5D0]
+[functions.0x880ED720]
+[functions.0x880ED8C0]
+[functions.0x880EDA00]
+[functions.0x880EDB30]
+[functions.0x880EDC70]
+[functions.0x880EDDE0]
+[functions.0x880EDF50]
+[functions.0x880EE0B0]
+[functions.0x880EE220]
+[functions.0x880EE380]
+[functions.0x880EE4C0]
+[functions.0x880EE600]
+[functions.0x880EE760]
+[functions.0x880EE8D0]
+[functions.0x880EEA40]
+[functions.0x880EEB80]
+[functions.0x880EECD0]
+[functions.0x880EEE10]
+[functions.0x880EEF70]
+[functions.0x880EF0C0]
+[functions.0x880EF240]
+[functions.0x880EF3E0]
+[functions.0x880EF530]
+[functions.0x880EF670]
+[functions.0x880EF7C0]
+[functions.0x880EF900]
+[functions.0x880EFA50]
+[functions.0x880EFB90]
+[functions.0x880EFCD0]
+[functions.0x880EFE70]
+[functions.0x880EFFC0]
+[functions.0x880F00F0]
+[functions.0x880F0250]
+[functions.0x880F03A0]
+[functions.0x880F04F0]
+[functions.0x880F0650]
+[functions.0x880F07C0]
+[functions.0x880F0910]
+[functions.0x880F0A70]
+[functions.0x880F0BC0]
+[functions.0x880F0D20]
+[functions.0x880F0E80]
+[functions.0x880F0FF0]
+[functions.0x880F1130]
+[functions.0x880F1270]
+[functions.0x880F13C0]
+[functions.0x880F1530]
+[functions.0x880F16C0]
+[functions.0x880F1830]
+[functions.0x880F1980]
+[functions.0x880F1AD0]
+[functions.0x880F1C30]
+[functions.0x880F1D70]
+[functions.0x880F1EA0]
+[functions.0x880F1FF0]
+[functions.0x880F2150]
+[functions.0x880F22C0]
+[functions.0x880F2440]
+[functions.0x880F25E0]
+[functions.0x880F2740]
+[functions.0x880F28B0]
+[functions.0x880F2A10]
+[functions.0x880F2B70]
+[functions.0x880F2CC0]
+[functions.0x880F2E20]
+[functions.0x880F2F70]
+[functions.0x880F30D0]
+[functions.0x880F3220]
+[functions.0x880F3360]
+[functions.0x880F34D0]
+[functions.0x880F3620]
+[functions.0x880F3790]
+[functions.0x880F38F0]
+[functions.0x880F3A40]
+[functions.0x880F3BA0]
+[functions.0x880F3CF0]
+[functions.0x880F3E40]
+[functions.0x880F3FA0]
+[functions.0x880F4120]
+[functions.0x880F42E0]
+[functions.0x880F4440]
+[functions.0x880F45A0]
+[functions.0x880F46F0]
+[functions.0x880F4840]
+[functions.0x880F49A0]
+[functions.0x880F4B30]
+[functions.0x880F4C80]
+[functions.0x880F4DC0]
+[functions.0x880F4F60]
+[functions.0x880F50E0]
+[functions.0x880F5240]
+[functions.0x880F53A0]
+[functions.0x880F54F0]
+[functions.0x880F5640]
+[functions.0x880F57A0]
+[functions.0x880F5900]
+[functions.0x880F5A70]
+[functions.0x880F5BC0]
+[functions.0x880F5D30]
+[functions.0x880F5E80]
+[functions.0x880F5F60]
+[functions.0x880F6010]
+[functions.0x880F60B0]
+[functions.0x880F61D0]
+[functions.0x880F62A0]
+[functions.0x880F63A0]
+[functions.0x880F6490]
+[functions.0x880F6550]
+[functions.0x880F6650]
+[functions.0x880F6710]
+[functions.0x880F67F0]
+[functions.0x880F68A0]
+[functions.0x880F6950]
+[functions.0x880F69C0]
+[functions.0x880F6A20]
+[functions.0x880F6B60]
+[functions.0x880F6D40]
+[functions.0x880F6DA0]
+[functions.0x880F6E00]
+[functions.0x880F6E70]
+[functions.0x880F6EE0]
+[functions.0x880F6F40]
+[functions.0x880F6FA0]
+[functions.0x880F7040]
+[functions.0x880F7090]
+[functions.0x880F7190]
+[functions.0x880F72A0]
+[functions.0x880F72F0]
+[functions.0x880F7370]
+[functions.0x880F73D0]
+[functions.0x880F7430]
+[functions.0x880F7490]
+[functions.0x880F74F0]
+[functions.0x880F7550]
+[functions.0x880F75B0]
+[functions.0x880F7610]
+[functions.0x880F7660]
+[functions.0x880F77E0]
+[functions.0x880F7850]
+[functions.0x880F78B0]
+[functions.0x880F7910]
+[functions.0x880F7A00]
+[functions.0x880F7AF0]
+[functions.0x880F7B50]
+[functions.0x880F7BB0]
+[functions.0x880F7C10]
+[functions.0x880F7C60]
+[functions.0x880F7CB0]
+[functions.0x880F7D00]
+[functions.0x880F7D50]
+[functions.0x880F7DE0]
+[functions.0x880F7E40]
+[functions.0x880F7EC0]
+[functions.0x880F7F40]
+[functions.0x880F7FB0]
+[functions.0x880F8030]
+[functions.0x880F80A0]
+[functions.0x880F80F0]
+[functions.0x880F8170]
+[functions.0x880F81E0]
+[functions.0x880F8480]
+[functions.0x880F8630]
+[functions.0x880F87F0]
+[functions.0x880F8850]
+[functions.0x880F8980]
+[functions.0x880F8A70]
+[functions.0x880F8AF0]
+[functions.0x880F8B50]
+[functions.0x880F8BB0]
+[functions.0x880F8C50]
+[functions.0x880F8CA0]
+[functions.0x880F8DA0]
+[functions.0x880F8EB0]
+[functions.0x880F8F00]
+[functions.0x880F8F80]
+[functions.0x880F8FE0]
+[functions.0x880F9040]
+[functions.0x880F90A0]
+[functions.0x880F9100]
+[functions.0x880F9160]
+[functions.0x880F91C0]
+[functions.0x880F9220]
+[functions.0x880F9270]
+[functions.0x880F93F0]
+[functions.0x880F9460]
+[functions.0x880F94C0]
+[functions.0x880F9520]
+[functions.0x880F9610]
+[functions.0x880F9700]
+[functions.0x880F9760]
+[functions.0x880F97C0]
+[functions.0x880F9820]
+[functions.0x880F9870]
+[functions.0x880F98C0]
+[functions.0x880F9910]
+[functions.0x880F9960]
+[functions.0x880F99F0]
+[functions.0x880F9A50]
+[functions.0x880F9AC0]
+[functions.0x880F9B40]
+[functions.0x880F9BB0]
+[functions.0x880F9C20]
+[functions.0x880F9C90]
+[functions.0x880F9CE0]
+[functions.0x880F9D50]
+[functions.0x880F9DC0]
+[functions.0x880FA060]
+[functions.0x880FA210]
+[functions.0x880FA3D0]
+[functions.0x880FA430]
+[functions.0x880FA560]
+[functions.0x880FA650]
+[functions.0x880FA6D0]
+[functions.0x880FA780]
+[functions.0x880FA950]
+[functions.0x880FA9F0]
+[functions.0x880FABC0]
+[functions.0x880FACA0]
+[functions.0x880FAD50]
+[functions.0x880FAF00]
+[functions.0x880FAF70]
+[functions.0x880FB0F0]
+[functions.0x880FB160]
+[functions.0x880FB200]
+[functions.0x880FB2F0]
+[functions.0x880FB3E0]
+[functions.0x880FB450]
+[functions.0x880FB4E0]
+[functions.0x880FB530]
+[functions.0x880FB580]
+[functions.0x880FB5D0]
+[functions.0x880FB640]
+[functions.0x880FB6D0]
+[functions.0x880FB740]
+[functions.0x880FB7D0]
+[functions.0x880FB830]
+[functions.0x880FB8A0]
+[functions.0x880FB920]
+[functions.0x880FB9A0]
+[functions.0x880FBA10]
+[functions.0x880FBA90]
+[functions.0x880FBB00]
+[functions.0x880FBB80]
+[functions.0x880FBBD0]
+[functions.0x880FBC70]
+[functions.0x880FBCD0]
+[functions.0x880FBD40]
+[functions.0x880FBDB0]
+[functions.0x880FBE30]
+[functions.0x880FBEA0]
+[functions.0x880FBF20]
+[functions.0x880FC000]
+[functions.0x880FC080]
+[functions.0x880FC1E0]
+[functions.0x880FC340]
+[functions.0x880FC390]
+[functions.0x880FC3D0]
+[functions.0x880FC550]
+[functions.0x880FC740]
+[functions.0x880FC790]
+[functions.0x880FC820]
+[functions.0x880FC870]
+[functions.0x880FC8B0]
+[functions.0x880FCA30]
+[functions.0x880FCB00]
+[functions.0x880FCD10]
+[functions.0x880FD480]
+[functions.0x880FD680]
+[functions.0x880FD780]
+[functions.0x880FD860]
+[functions.0x880FD910]
+[functions.0x880FDAC0]
+[functions.0x880FDB30]
+[functions.0x880FDCB0]
+[functions.0x880FDD20]
+[functions.0x880FDDC0]
+[functions.0x880FDEB0]
+[functions.0x880FDFA0]
+[functions.0x880FE010]
+[functions.0x880FE0A0]
+[functions.0x880FE0F0]
+[functions.0x880FE140]
+[functions.0x880FE190]
+[functions.0x880FE200]
+[functions.0x880FE290]
+[functions.0x880FE300]
+[functions.0x880FE390]
+[functions.0x880FE3F0]
+[functions.0x880FE460]
+[functions.0x880FE4D0]
+[functions.0x880FE550]
+[functions.0x880FE5C0]
+[functions.0x880FE630]
+[functions.0x880FE6A0]
+[functions.0x880FE720]
+[functions.0x880FE770]
+[functions.0x880FE810]
+[functions.0x880FE870]
+[functions.0x880FE8E0]
+[functions.0x880FE950]
+[functions.0x880FE9C0]
+[functions.0x880FEA30]
+[functions.0x880FEAB0]
+[functions.0x880FEB90]
+[functions.0x880FEC10]
+[functions.0x880FED70]
+[functions.0x880FEED0]
+[functions.0x880FEF20]
+[functions.0x880FEF60]
+[functions.0x880FF0E0]
+[functions.0x880FF2C0]
+[functions.0x880FF310]
+[functions.0x880FF350]
+[functions.0x880FF4D0]
+[functions.0x880FF590]
+[functions.0x880FF790]
+[functions.0x880FFF00]
+[functions.0x881000F0]
+[functions.0x881001F0]
+[functions.0x88100240]
+[functions.0x88100750]
+[functions.0x881007A0]
+[functions.0x88100840]
+[functions.0x88100900]
+[functions.0x88100EF0]
+[functions.0x881012E0]
+[functions.0x881014C0]
+[functions.0x881016A0]
+[functions.0x88101890]
+[functions.0x88101A90]
+[functions.0x88101C70]
+[functions.0x88101E50]
+[functions.0x88102040]
+[functions.0x88102260]
+[functions.0x88102470]
+[functions.0x88102650]
+[functions.0x88102820]
+[functions.0x88102A00]
+[functions.0x88102BE0]
+[functions.0x88102D00]
+[functions.0x88102D50]
+[functions.0x88103220]
+[functions.0x88103270]
+[functions.0x88103300]
+[functions.0x881033D0]
+[functions.0x88103990]
+[functions.0x88103D50]
+[functions.0x88103F30]
+[functions.0x88104110]
+[functions.0x88104300]
+[functions.0x88104500]
+[functions.0x881046E0]
+[functions.0x881048C0]
+[functions.0x88104AB0]
+[functions.0x88104CD0]
+[functions.0x88104EE0]
+[functions.0x881050C0]
+[functions.0x88105290]
+[functions.0x88105470]
+[functions.0x88105650]
+[functions.0x88105760]
+[functions.0x88105930]
+[functions.0x88105AF0]
+[functions.0x88105CB0]
+[functions.0x88105E70]
+[functions.0x88106020]
+[functions.0x881061E0]
+[functions.0x881063A0]
+[functions.0x88106590]
+[functions.0x88106780]
+[functions.0x88106940]
+[functions.0x88106AF0]
+[functions.0x88106CB0]
+[functions.0x88106E70]
+[functions.0x88107020]
+[functions.0x881071D0]
+[functions.0x88107380]
+[functions.0x88107530]
+[functions.0x881076F0]
+[functions.0x88107890]
+[functions.0x88107A40]
+[functions.0x88107BF0]
+[functions.0x88107DD0]
+[functions.0x88107FB0]
+[functions.0x88108160]
+[functions.0x88108300]
+[functions.0x881084B0]
+
+# Mono local finally/filter funclets: shared parent registers.
+[functions.0x88086768]
+share_registers = true
+[functions.0x88092708]
+share_registers = true
+[functions.0x8809453C]
+share_registers = true
+[functions.0x88094688]
+share_registers = true
+[functions.0x880949A8]
+share_registers = true
+[functions.0x8809B768]
+share_registers = true
+[functions.0x880A2F20]
+share_registers = true
+[functions.0x880A333C]
+share_registers = true
+[functions.0x880A3434]
+share_registers = true
+[functions.0x880A3524]
+share_registers = true
+[functions.0x880A3884]
+share_registers = true
+[functions.0x880A4C9C]
+share_registers = true
+[functions.0x880A58B8]
+share_registers = true
+[functions.0x880A5B64]
+share_registers = true
+[functions.0x880A5F20]
+share_registers = true
+[functions.0x880A6218]
+share_registers = true
+[functions.0x880A6674]
+share_registers = true
+[functions.0x880A6870]
+share_registers = true
+[functions.0x880A6968]
+share_registers = true
+[functions.0x880A8270]
+share_registers = true
+[functions.0x880AE6EC]
+share_registers = true
+[functions.0x880E5264]
+share_registers = true
+[functions.0x880E6F74]
+share_registers = true
+[functions.0x880E909C]
+share_registers = true
+[functions.0x880EAD3C]
+share_registers = true
+[functions.0x880ED2A0]
+share_registers = true
+[functions.0x880ED2D8]
+share_registers = true
+[functions.0x880ED3E4]
+share_registers = true
+[functions.0x880ED41C]
+share_registers = true
+[functions.0x880ED534]
+share_registers = true
+[functions.0x880ED56C]
+share_registers = true
+[functions.0x880ED690]
+share_registers = true
+[functions.0x880ED6C8]
+share_registers = true
+[functions.0x880ED824]
+share_registers = true
+[functions.0x880ED85C]
+share_registers = true
+[functions.0x880ED96C]
+share_registers = true
+[functions.0x880ED9A4]
+share_registers = true
+[functions.0x880EDA9C]
+share_registers = true
+[functions.0x880EDAD4]
+share_registers = true
+[functions.0x880EDBD8]
+share_registers = true
+[functions.0x880EDC10]
+share_registers = true
+[functions.0x880EDD4C]
+share_registers = true
+[functions.0x880EDD84]
+share_registers = true
+[functions.0x880EDEC0]
+share_registers = true
+[functions.0x880EDEF8]
+share_registers = true
+[functions.0x880EE018]
+share_registers = true
+[functions.0x880EE050]
+share_registers = true
+[functions.0x880EE188]
+share_registers = true
+[functions.0x880EE1C0]
+share_registers = true
+[functions.0x880EE2E8]
+share_registers = true
+[functions.0x880EE320]
+share_registers = true
+[functions.0x880EE430]
+share_registers = true
+[functions.0x880EE468]
+share_registers = true
+[functions.0x880EE568]
+share_registers = true
+[functions.0x880EE5A0]
+share_registers = true
+[functions.0x880EE6CC]
+share_registers = true
+[functions.0x880EE704]
+share_registers = true
+[functions.0x880EE840]
+share_registers = true
+[functions.0x880EE878]
+share_registers = true
+[functions.0x880EE9A8]
+share_registers = true
+[functions.0x880EE9E0]
+share_registers = true
+[functions.0x880EEAE8]
+share_registers = true
+[functions.0x880EEB20]
+share_registers = true
+[functions.0x880EEC38]
+share_registers = true
+[functions.0x880EEC70]
+share_registers = true
+[functions.0x880EED7C]
+share_registers = true
+[functions.0x880EEDB4]
+share_registers = true
+[functions.0x880EEEE0]
+share_registers = true
+[functions.0x880EEF18]
+share_registers = true
+[functions.0x880EF030]
+share_registers = true
+[functions.0x880EF068]
+share_registers = true
+[functions.0x880EF1A8]
+share_registers = true
+[functions.0x880EF1E0]
+share_registers = true
+[functions.0x880EF34C]
+share_registers = true
+[functions.0x880EF384]
+share_registers = true
+[functions.0x880EF498]
+share_registers = true
+[functions.0x880EF4D0]
+share_registers = true
+[functions.0x880EF5D4]
+share_registers = true
+[functions.0x880EF60C]
+share_registers = true
+[functions.0x880EF724]
+share_registers = true
+[functions.0x880EF75C]
+share_registers = true
+[functions.0x880EF868]
+share_registers = true
+[functions.0x880EF8A0]
+share_registers = true
+[functions.0x880EF9B8]
+share_registers = true
+[functions.0x880EF9F0]
+share_registers = true
+[functions.0x880EFAF8]
+share_registers = true
+[functions.0x880EFB30]
+share_registers = true
+[functions.0x880EFC34]
+share_registers = true
+[functions.0x880EFC6C]
+share_registers = true
+[functions.0x880EFDD4]
+share_registers = true
+[functions.0x880EFE0C]
+share_registers = true
+[functions.0x880EFF24]
+share_registers = true
+[functions.0x880EFF5C]
+share_registers = true
+[functions.0x880F0058]
+share_registers = true
+[functions.0x880F0090]
+share_registers = true
+[functions.0x880F01C0]
+share_registers = true
+[functions.0x880F01F8]
+share_registers = true
+[functions.0x880F0308]
+share_registers = true
+[functions.0x880F0340]
+share_registers = true
+[functions.0x880F045C]
+share_registers = true
+[functions.0x880F0494]
+share_registers = true
+[functions.0x880F05B4]
+share_registers = true
+[functions.0x880F05EC]
+share_registers = true
+[functions.0x880F0724]
+share_registers = true
+[functions.0x880F075C]
+share_registers = true
+[functions.0x880F0874]
+share_registers = true
+[functions.0x880F08AC]
+share_registers = true
+[functions.0x880F09D4]
+share_registers = true
+[functions.0x880F0A0C]
+share_registers = true
+[functions.0x880F0B24]
+share_registers = true
+[functions.0x880F0B5C]
+share_registers = true
+[functions.0x880F0C84]
+share_registers = true
+[functions.0x880F0CBC]
+share_registers = true
+[functions.0x880F0DE4]
+share_registers = true
+[functions.0x880F0E1C]
+share_registers = true
+[functions.0x880F0F60]
+share_registers = true
+[functions.0x880F0F98]
+share_registers = true
+[functions.0x880F1098]
+share_registers = true
+[functions.0x880F10D0]
+share_registers = true
+[functions.0x880F11E0]
+share_registers = true
+[functions.0x880F1218]
+share_registers = true
+[functions.0x880F132C]
+share_registers = true
+[functions.0x880F1364]
+share_registers = true
+[functions.0x880F1494]
+share_registers = true
+[functions.0x880F14CC]
+share_registers = true
+[functions.0x880F162C]
+share_registers = true
+[functions.0x880F1664]
+share_registers = true
+[functions.0x880F1798]
+share_registers = true
+[functions.0x880F17D0]
+share_registers = true
+[functions.0x880F18F0]
+share_registers = true
+[functions.0x880F1928]
+share_registers = true
+[functions.0x880F1A3C]
+share_registers = true
+[functions.0x880F1A74]
+share_registers = true
+[functions.0x880F1B90]
+share_registers = true
+[functions.0x880F1BC8]
+share_registers = true
+[functions.0x880F1CE0]
+share_registers = true
+[functions.0x880F1D18]
+share_registers = true
+[functions.0x880F1E0C]
+share_registers = true
+[functions.0x880F1E44]
+share_registers = true
+[functions.0x880F1F5C]
+share_registers = true
+[functions.0x880F1F94]
+share_registers = true
+[functions.0x880F20B4]
+share_registers = true
+[functions.0x880F20EC]
+share_registers = true
+[functions.0x880F2224]
+share_registers = true
+[functions.0x880F225C]
+share_registers = true
+[functions.0x880F23A8]
+share_registers = true
+[functions.0x880F23E0]
+share_registers = true
+[functions.0x880F254C]
+share_registers = true
+[functions.0x880F2584]
+share_registers = true
+[functions.0x880F26A4]
+share_registers = true
+[functions.0x880F26DC]
+share_registers = true
+[functions.0x880F2814]
+share_registers = true
+[functions.0x880F284C]
+share_registers = true
+[functions.0x880F297C]
+share_registers = true
+[functions.0x880F29B4]
+share_registers = true
+[functions.0x880F2AD8]
+share_registers = true
+[functions.0x880F2B10]
+share_registers = true
+[functions.0x880F2C2C]
+share_registers = true
+[functions.0x880F2C64]
+share_registers = true
+[functions.0x880F2D84]
+share_registers = true
+[functions.0x880F2DBC]
+share_registers = true
+[functions.0x880F2ED8]
+share_registers = true
+[functions.0x880F2F10]
+share_registers = true
+[functions.0x880F3040]
+share_registers = true
+[functions.0x880F3078]
+share_registers = true
+[functions.0x880F3184]
+share_registers = true
+[functions.0x880F31BC]
+share_registers = true
+[functions.0x880F32D0]
+share_registers = true
+[functions.0x880F3308]
+share_registers = true
+[functions.0x880F3440]
+share_registers = true
+[functions.0x880F3478]
+share_registers = true
+[functions.0x880F3588]
+share_registers = true
+[functions.0x880F35C0]
+share_registers = true
+[functions.0x880F36FC]
+share_registers = true
+[functions.0x880F3734]
+share_registers = true
+[functions.0x880F3860]
+share_registers = true
+[functions.0x880F3898]
+share_registers = true
+[functions.0x880F39A8]
+share_registers = true
+[functions.0x880F39E0]
+share_registers = true
+[functions.0x880F3B04]
+share_registers = true
+[functions.0x880F3B3C]
+share_registers = true
+[functions.0x880F3C58]
+share_registers = true
+[functions.0x880F3C90]
+share_registers = true
+[functions.0x880F3DA8]
+share_registers = true
+[functions.0x880F3DE0]
+share_registers = true
+[functions.0x880F3F10]
+share_registers = true
+[functions.0x880F3F48]
+share_registers = true
+[functions.0x880F4080]
+share_registers = true
+[functions.0x880F40B8]
+share_registers = true
+[functions.0x880F4240]
+share_registers = true
+[functions.0x880F4278]
+share_registers = true
+[functions.0x880F43A4]
+share_registers = true
+[functions.0x880F43DC]
+share_registers = true
+[functions.0x880F4510]
+share_registers = true
+[functions.0x880F4548]
+share_registers = true
+[functions.0x880F4658]
+share_registers = true
+[functions.0x880F4690]
+share_registers = true
+[functions.0x880F47A4]
+share_registers = true
+[functions.0x880F47DC]
+share_registers = true
+[functions.0x880F4904]
+share_registers = true
+[functions.0x880F493C]
+share_registers = true
+[functions.0x880F4A94]
+share_registers = true
+[functions.0x880F4ACC]
+share_registers = true
+[functions.0x880F4BE4]
+share_registers = true
+[functions.0x880F4C1C]
+share_registers = true
+[functions.0x880F4D24]
+share_registers = true
+[functions.0x880F4D5C]
+share_registers = true
+[functions.0x880F4EC4]
+share_registers = true
+[functions.0x880F4EFC]
+share_registers = true
+[functions.0x880F5048]
+share_registers = true
+[functions.0x880F5080]
+share_registers = true
+[functions.0x880F51A8]
+share_registers = true
+[functions.0x880F51E0]
+share_registers = true
+[functions.0x880F530C]
+share_registers = true
+[functions.0x880F5344]
+share_registers = true
+[functions.0x880F5458]
+share_registers = true
+[functions.0x880F5490]
+share_registers = true
+[functions.0x880F55B0]
+share_registers = true
+[functions.0x880F55E8]
+share_registers = true
+[functions.0x880F5704]
+share_registers = true
+[functions.0x880F573C]
+share_registers = true
+[functions.0x880F5868]
+share_registers = true
+[functions.0x880F58A0]
+share_registers = true
+[functions.0x880F59D8]
+share_registers = true
+[functions.0x880F5A10]
+share_registers = true
+[functions.0x880F5B30]
+share_registers = true
+[functions.0x880F5B68]
+share_registers = true
+[functions.0x880F5C90]
+share_registers = true
+[functions.0x880F5CC8]
+share_registers = true
+[functions.0x880F5DF0]
+share_registers = true
+[functions.0x880F5E28]
+share_registers = true
+[functions.0x880F6850]
+share_registers = true
+[functions.0x880F6900]
+share_registers = true
+
+# Mono method entries verified against decoded PPC prologs.
+
+# Mono local finally/filter funclets: shared parent registers.
+[functions.0x88070674]
+share_registers = true
+[functions.0x880706A4]
+share_registers = true
+[functions.0x88070D84]
+share_registers = true
+[functions.0x8807153C]
+share_registers = true
+[functions.0x88071CC0]
+share_registers = true
+[functions.0x880720DC]
+share_registers = true
+[functions.0x880721E0]
+share_registers = true
+[functions.0x8807249C]
+share_registers = true
+[functions.0x880729CC]
+share_registers = true
+[functions.0x88072CD8]
+share_registers = true
+[functions.0x88072D08]
+share_registers = true
+[functions.0x88074380]
+share_registers = true
+[functions.0x880743B0]
+share_registers = true
+[functions.0x8807450C]
+share_registers = true
+[functions.0x88076400]
+share_registers = true
+[functions.0x88077170]
+share_registers = true
+[functions.0x88078044]
+share_registers = true
+[functions.0x88078074]
+share_registers = true
+[functions.0x880780A4]
+share_registers = true
+[functions.0x8807828C]
+share_registers = true
+[functions.0x88078900]
+share_registers = true
+[functions.0x8807A12C]
+share_registers = true
+[functions.0x8807A58C]
+share_registers = true
+[functions.0x8807B304]
+share_registers = true
+[functions.0x8807B4F0]
+share_registers = true
+[functions.0x8807B810]
+share_registers = true
+[functions.0x8807BEE8]
+share_registers = true
+[functions.0x8807C3E4]
+share_registers = true
+[functions.0x8807C4E4]
+share_registers = true
+[functions.0x8807C5E0]
+share_registers = true
+[functions.0x8807C760]
+share_registers = true
+[functions.0x8807C8C8]
+share_registers = true
+[functions.0x8807CA20]
+share_registers = true
+[functions.0x8807CB70]
+share_registers = true
+[functions.0x8807CD18]
+share_registers = true
+[functions.0x8807D2F0]
+share_registers = true
+[functions.0x8807E1C4]
+share_registers = true
+[functions.0x8807E1F4]
+share_registers = true
+[functions.0x8807E8F4]
+share_registers = true
+[functions.0x8807E924]
+share_registers = true
+[functions.0x8807F178]
+share_registers = true
+[functions.0x8807F7EC]
+share_registers = true
+[functions.0x8807F81C]
+share_registers = true
+[functions.0x8807FC6C]
+share_registers = true
+[functions.0x8807FC9C]
+share_registers = true
+[functions.0x88080000]
+share_registers = true
+[functions.0x88080394]
+share_registers = true
+[functions.0x88080550]
+share_registers = true
+[functions.0x88080644]
+share_registers = true
+[functions.0x880816DC]
+share_registers = true
+[functions.0x8808170C]
+share_registers = true
+[functions.0x880829D0]
+share_registers = true
+[functions.0x88082A00]
+share_registers = true
+[functions.0x88082BF0]
+share_registers = true
+[functions.0x88083400]
+share_registers = true
+[functions.0x880835D4]
+share_registers = true
+[functions.0x8808388C]
+share_registers = true
+[functions.0x880839CC]
+share_registers = true
+[functions.0x88083C60]
+share_registers = true
+[functions.0x88083E24]
+share_registers = true
+[functions.0x88084128]
+share_registers = true
+[functions.0x8808430C]
+share_registers = true
+[functions.0x88084888]
+share_registers = true
+[functions.0x88084BF0]
+share_registers = true
+[functions.0x88084D8C]
+share_registers = true
+[functions.0x88085030]
+share_registers = true
+[functions.0x88085060]
+share_registers = true
+[functions.0x88085500]
+share_registers = true
+[functions.0x88085BCC]
+share_registers = true
+[functions.0x88085BFC]
+share_registers = true
+[functions.0x88085F78]
+share_registers = true
+[functions.0x88086024]
+share_registers = true
+[functions.0x88086294]
+share_registers = true
+[functions.0x8808637C]
+share_registers = true
+[functions.0x88086820]
+share_registers = true
+[functions.0x880871DC]
+share_registers = true
+[functions.0x88087474]
+share_registers = true
+[functions.0x88087DE0]
+share_registers = true
+[functions.0x88087EF8]
+share_registers = true
+[functions.0x88088038]
+share_registers = true
+[functions.0x88088178]
+share_registers = true
+[functions.0x88089874]
+share_registers = true
+[functions.0x8808A74C]
+share_registers = true
+[functions.0x8808B294]
+share_registers = true
+[functions.0x8808B36C]
+share_registers = true
+[functions.0x8808B41C]
+share_registers = true
+[functions.0x8808B8B4]
+share_registers = true
+[functions.0x8808BA94]
+share_registers = true
+[functions.0x8808BBF4]
+share_registers = true
+[functions.0x8808BDA0]
+share_registers = true
+[functions.0x8808BEE8]
+share_registers = true
+[functions.0x8808C108]
+share_registers = true
+[functions.0x8808C138]
+share_registers = true
+[functions.0x8808C1E8]
+share_registers = true
+[functions.0x8808C2D8]
+share_registers = true
+[functions.0x8808C978]
+share_registers = true
+[functions.0x8808CA4C]
+share_registers = true
+[functions.0x8808CDD8]
+share_registers = true
+[functions.0x8808CEAC]
+share_registers = true
+[functions.0x8808D080]
+share_registers = true
+[functions.0x8808D53C]
+share_registers = true
+[functions.0x8808D63C]
+share_registers = true
+[functions.0x8808EA50]
+share_registers = true
+[functions.0x8808EA80]
+share_registers = true
+[functions.0x8808EFE0]
+share_registers = true
+[functions.0x8808F34C]
+share_registers = true
+[functions.0x88090558]
+share_registers = true
+[functions.0x8809064C]
+share_registers = true
+[functions.0x88090738]
+share_registers = true
+[functions.0x88090A18]
+share_registers = true
+[functions.0x88090A48]
+share_registers = true
+[functions.0x88090B90]
+share_registers = true
+[functions.0x88090DFC]
+share_registers = true
+[functions.0x88090E2C]
+share_registers = true
+[functions.0x880910DC]
+share_registers = true
+[functions.0x880914EC]
+share_registers = true
+[functions.0x88091D98]
+share_registers = true
+[functions.0x88091DC8]
+share_registers = true
+[functions.0x880921AC]
+share_registers = true
+[functions.0x880921DC]
+share_registers = true
+[functions.0x88093FA4]
+share_registers = true
+[functions.0x880940D8]
+share_registers = true
+[functions.0x88094358]
+share_registers = true
+[functions.0x88097264]
+share_registers = true
+[functions.0x880982FC]
+share_registers = true
+[functions.0x88098654]
+share_registers = true
+[functions.0x88098B8C]
+share_registers = true
+[functions.0x88098E2C]
+share_registers = true
+[functions.0x88098F70]
+share_registers = true
+[functions.0x88099278]
+share_registers = true
+[functions.0x880993DC]
+share_registers = true
+[functions.0x88099578]
+share_registers = true
+[functions.0x88099C1C]
+share_registers = true
+[functions.0x88099C4C]
+share_registers = true
+[functions.0x8809A29C]
+share_registers = true
+[functions.0x8809A2CC]
+share_registers = true
+[functions.0x8809A3D0]
+share_registers = true
+[functions.0x8809A928]
+share_registers = true
+[functions.0x8809AA24]
+share_registers = true
+[functions.0x8809ADCC]
+share_registers = true
+[functions.0x8809AF24]
+share_registers = true
+[functions.0x8809AF54]
+share_registers = true
+[functions.0x8809B1A8]
+share_registers = true
+[functions.0x8809B354]
+share_registers = true
+[functions.0x8809B8F4]
+share_registers = true
+[functions.0x8809B9F4]
+share_registers = true
+[functions.0x8809BBF4]
+share_registers = true
+[functions.0x8809BC24]
+share_registers = true
+[functions.0x8809BF24]
+share_registers = true
+[functions.0x8809C164]
+share_registers = true
+[functions.0x8809DBE8]
+share_registers = true
+[functions.0x8809DF20]
+share_registers = true
+[functions.0x8809E070]
+share_registers = true
+[functions.0x8809E190]
+share_registers = true
+[functions.0x8809EEA0]
+share_registers = true
+[functions.0x8809F284]
+share_registers = true
+[functions.0x8809F52C]
+share_registers = true
+[functions.0x8809F87C]
+share_registers = true
+[functions.0x8809FCC8]
+share_registers = true
+[functions.0x880A01C8]
+share_registers = true
+[functions.0x880A0BAC]
+share_registers = true
+[functions.0x880A1078]
+share_registers = true
+[functions.0x880A1194]
+share_registers = true
+[functions.0x880A1940]
+share_registers = true
+[functions.0x880A1B5C]
+share_registers = true
+[functions.0x880A1C2C]
+share_registers = true
+[functions.0x880A20C8]
+share_registers = true
+[functions.0x880A2194]
+share_registers = true
+[functions.0x880A2264]
+share_registers = true
+[functions.0x880A2334]
+share_registers = true
+[functions.0x880A2950]
+share_registers = true
+[functions.0x880A302C]
+share_registers = true
+[functions.0x880A31D4]
+share_registers = true
+[functions.0x880A36C4]
+share_registers = true
+[functions.0x880A3A24]
+share_registers = true
+[functions.0x880A3B88]
+share_registers = true
+[functions.0x880A3D60]
+share_registers = true
+[functions.0x880A3EF4]
+share_registers = true
+[functions.0x880A4048]
+share_registers = true
+[functions.0x880A4400]
+share_registers = true
+[functions.0x880A46F4]
+share_registers = true
+[functions.0x880A48FC]
+share_registers = true
+[functions.0x880A4A4C]
+share_registers = true
+[functions.0x880A4B98]
+share_registers = true
+[functions.0x880A4E5C]
+share_registers = true
+[functions.0x880A4FA8]
+share_registers = true
+[functions.0x880A5148]
+share_registers = true
+[functions.0x880A559C]
+share_registers = true
+[functions.0x880A59EC]
+share_registers = true
+[functions.0x880A5DA8]
+share_registers = true
+[functions.0x880A636C]
+share_registers = true
+[functions.0x880A6B04]
+share_registers = true
+[functions.0x880A6BB8]
+share_registers = true
+[functions.0x880A7458]
+share_registers = true
+[functions.0x880A7594]
+share_registers = true
+[functions.0x880A77BC]
+share_registers = true
+[functions.0x880A78A0]
+share_registers = true
+[functions.0x880A79E8]
+share_registers = true
+[functions.0x880A7AD0]
+share_registers = true
+[functions.0x880A7BB0]
+share_registers = true
+[functions.0x880A7F28]
+share_registers = true
+[functions.0x880A80D8]
+share_registers = true
+[functions.0x880A8680]
+share_registers = true
+[functions.0x880A89A4]
+share_registers = true
+[functions.0x880A8A5C]
+share_registers = true
+[functions.0x880A8E80]
+share_registers = true
+[functions.0x880A9124]
+share_registers = true
+[functions.0x880A946C]
+share_registers = true
+[functions.0x880A97B8]
+share_registers = true
+[functions.0x880A9904]
+share_registers = true
+[functions.0x880A9F00]
+share_registers = true
+[functions.0x880A9FF4]
+share_registers = true
+[functions.0x880AA140]
+share_registers = true
+[functions.0x880AA2DC]
+share_registers = true
+[functions.0x880AA448]
+share_registers = true
+[functions.0x880AA790]
+share_registers = true
+[functions.0x880AADC4]
+share_registers = true
+[functions.0x880AADF4]
+share_registers = true
+[functions.0x880AAEF4]
+share_registers = true
+[functions.0x880AB340]
+share_registers = true
+[functions.0x880AB478]
+share_registers = true
+[functions.0x880AB5C4]
+share_registers = true
+[functions.0x880AB780]
+share_registers = true
+[functions.0x880AB88C]
+share_registers = true
+[functions.0x880AB9E0]
+share_registers = true
+[functions.0x880ABB20]
+share_registers = true
+[functions.0x880ABC54]
+share_registers = true
+[functions.0x880ABEA0]
+share_registers = true
+[functions.0x880ABED0]
+share_registers = true
+[functions.0x880AC244]
+share_registers = true
+[functions.0x880AC274]
+share_registers = true
+[functions.0x880AC438]
+share_registers = true
+[functions.0x880AC5BC]
+share_registers = true
+[functions.0x880AC648]
+share_registers = true
+[functions.0x880AD490]
+share_registers = true
+[functions.0x880ADFF4]
+share_registers = true
+[functions.0x880AE468]
+share_registers = true
+[functions.0x880AF388]
+share_registers = true
+[functions.0x880AF3B8]
+share_registers = true
+[functions.0x880AF5A8]
+share_registers = true
+[functions.0x880AF6CC]
+share_registers = true
+[functions.0x880AFDCC]
+share_registers = true
+[functions.0x880B0048]
+share_registers = true
+[functions.0x880B051C]
+share_registers = true
+[functions.0x880B0E28]
+share_registers = true
+[functions.0x880B0F48]
+share_registers = true
+[functions.0x880B1788]
+share_registers = true
+[functions.0x880B2240]
+share_registers = true
+[functions.0x880B25CC]
+share_registers = true
+[functions.0x880B28D8]
+share_registers = true
+[functions.0x880B2F44]
+share_registers = true
+[functions.0x880B35C4]
+share_registers = true
+[functions.0x880B35F4]
+share_registers = true
+[functions.0x880B3B28]
+share_registers = true
+[functions.0x880B3EA4]
+share_registers = true
+[functions.0x880B4100]
+share_registers = true
+[functions.0x880B4880]
+share_registers = true
+[functions.0x880B4E18]
+share_registers = true
+[functions.0x880B5214]
+share_registers = true
+[functions.0x880B5364]
+share_registers = true
+[functions.0x880B571C]
+share_registers = true
+[functions.0x880B5B68]
+share_registers = true
+[functions.0x880B5C58]
+share_registers = true
+[functions.0x880B669C]
+share_registers = true
+[functions.0x880B6A7C]
+share_registers = true
+[functions.0x880B6AAC]
+share_registers = true
+[functions.0x880B6D60]
+share_registers = true
+[functions.0x880B6D90]
+share_registers = true
+[functions.0x880B7040]
+share_registers = true
+[functions.0x880B7070]
+share_registers = true
+[functions.0x880B7F3C]
+share_registers = true
+[functions.0x880B8674]
+share_registers = true
+[functions.0x880B8B3C]
+share_registers = true
+[functions.0x880B9230]
+share_registers = true
+[functions.0x880B9600]
+share_registers = true
+[functions.0x880B97CC]
+share_registers = true
+[functions.0x880B9954]
+share_registers = true
+[functions.0x880B9AE4]
+share_registers = true
+[functions.0x880BA5B0]
+share_registers = true
+[functions.0x880BA878]
+share_registers = true
+[functions.0x880BAB08]
+share_registers = true
+[functions.0x880BAC5C]
+share_registers = true
+[functions.0x880BB128]
+share_registers = true
+[functions.0x880BB158]
+share_registers = true
+[functions.0x880BB420]
+share_registers = true
+[functions.0x880BB644]
+share_registers = true
+[functions.0x880BBA68]
+share_registers = true
+[functions.0x880BBF10]
+share_registers = true
+[functions.0x880BC3D8]
+share_registers = true
+[functions.0x880BC8B0]
+share_registers = true
+[functions.0x880BCE58]
+share_registers = true
+[functions.0x880BDD54]
+share_registers = true
+[functions.0x880BEFA8]
+share_registers = true
+[functions.0x880BF708]
+share_registers = true
+[functions.0x880BF8EC]
+share_registers = true
+[functions.0x880BF9DC]
+share_registers = true
+[functions.0x880BFB68]
+share_registers = true
+[functions.0x880BFE8C]
+share_registers = true
+[functions.0x880BFFC4]
+share_registers = true
+[functions.0x880C07C0]
+share_registers = true
+[functions.0x880C0E7C]
+share_registers = true
+[functions.0x880C1070]
+share_registers = true
+[functions.0x880C16D4]
+share_registers = true
+[functions.0x880C19F0]
+share_registers = true
+[functions.0x880C1B20]
+share_registers = true
+[functions.0x880C1E60]
+share_registers = true
+[functions.0x880C2138]
+share_registers = true
+[functions.0x880C2274]
+share_registers = true
+[functions.0x880C2560]
+share_registers = true
+[functions.0x880C2AE0]
+share_registers = true
+[functions.0x880C2CCC]
+share_registers = true
+[functions.0x880C332C]
+share_registers = true
+[functions.0x880C5590]
+share_registers = true
+[functions.0x880C591C]
+share_registers = true
+[functions.0x880C6A80]
+share_registers = true
+[functions.0x880C7F64]
+share_registers = true
+[functions.0x880C83BC]
+share_registers = true
+[functions.0x880C87A8]
+share_registers = true
+[functions.0x880C9234]
+share_registers = true
+[functions.0x880C9E34]
+share_registers = true
+[functions.0x880CA1EC]
+share_registers = true
+[functions.0x880CA304]
+share_registers = true
+[functions.0x880CAAD8]
+share_registers = true
+[functions.0x880CAEE8]
+share_registers = true
+[functions.0x880CB6C0]
+share_registers = true
+[functions.0x880CC4FC]
+share_registers = true
+[functions.0x880CCD58]
+share_registers = true
+[functions.0x880CE13C]
+share_registers = true
+[functions.0x880CE428]
+share_registers = true
+[functions.0x880CE9CC]
+share_registers = true
+[functions.0x880CEEE8]
+share_registers = true
+[functions.0x880CFE78]
+share_registers = true
+[functions.0x880D0430]
+share_registers = true
+[functions.0x880D0978]
+share_registers = true
+[functions.0x880D0EE4]
+share_registers = true
+[functions.0x880D1330]
+share_registers = true
+[functions.0x880D1BA0]
+share_registers = true
+[functions.0x880D21E0]
+share_registers = true
+[functions.0x880D3434]
+share_registers = true
+[functions.0x880D350C]
+share_registers = true
+[functions.0x880D3640]
+share_registers = true
+[functions.0x880D408C]
+share_registers = true
+[functions.0x880D4A64]
+share_registers = true
+[functions.0x880D4B64]
+share_registers = true
+[functions.0x880D4D74]
+share_registers = true
+[functions.0x880D5494]
+share_registers = true
+[functions.0x880D5C8C]
+share_registers = true
+[functions.0x880D5CBC]
+share_registers = true
+[functions.0x880D6368]
+share_registers = true
+[functions.0x880D6600]
+share_registers = true
+[functions.0x880D6630]
+share_registers = true
+[functions.0x880D71AC]
+share_registers = true
+[functions.0x880D763C]
+share_registers = true
+[functions.0x880D81CC]
+share_registers = true
+[functions.0x880D81FC]
+share_registers = true
+[functions.0x880D85DC]
+share_registers = true
+[functions.0x880D89F4]
+share_registers = true
+[functions.0x880D8AC8]
+share_registers = true
+[functions.0x880D9084]
+share_registers = true
+[functions.0x880D90B4]
+share_registers = true
+[functions.0x880D9238]
+share_registers = true
+[functions.0x880D939C]
+share_registers = true
+[functions.0x880D94EC]
+share_registers = true
+[functions.0x880D9904]
+share_registers = true
+[functions.0x880D9934]
+share_registers = true
+[functions.0x880D9B20]
+share_registers = true
+[functions.0x880D9B50]
+share_registers = true
+[functions.0x880D9DC0]
+share_registers = true
+[functions.0x880DA1F4]
+share_registers = true
+[functions.0x880DAABC]
+share_registers = true
+[functions.0x880DABFC]
+share_registers = true
+[functions.0x880DB260]
+share_registers = true
+[functions.0x880DB5DC]
+share_registers = true
+[functions.0x880DB89C]
+share_registers = true
+[functions.0x880DBC5C]
+share_registers = true
+[functions.0x880DBDCC]
+share_registers = true
+[functions.0x880DCB74]
+share_registers = true
+[functions.0x880DCBA4]
+share_registers = true
+[functions.0x880DCDDC]
+share_registers = true
+[functions.0x880DCF58]
+share_registers = true
+[functions.0x880DE060]
+share_registers = true
+[functions.0x880DE4CC]
+share_registers = true
+[functions.0x880DF0A0]
+share_registers = true
+[functions.0x880DF240]
+share_registers = true
+[functions.0x880DF4F4]
+share_registers = true
+[functions.0x880DFC34]
+share_registers = true
+[functions.0x880DFE54]
+share_registers = true
+[functions.0x880E0D34]
+share_registers = true
+[functions.0x880E0F2C]
+share_registers = true
+[functions.0x880E1D1C]
+share_registers = true
+[functions.0x880E1D4C]
+share_registers = true
+[functions.0x880E20D8]
+share_registers = true
+[functions.0x880E224C]
+share_registers = true
+[functions.0x880E2444]
+share_registers = true
+[functions.0x880E2544]
+share_registers = true
+[functions.0x880E2758]
+share_registers = true
+[functions.0x880E2904]
+share_registers = true
+[functions.0x880E2B0C]
+share_registers = true
+[functions.0x880E2CD0]
+share_registers = true
+[functions.0x880E32A4]
+share_registers = true
+[functions.0x880E3394]
+share_registers = true
+[functions.0x880E342C]
+share_registers = true
+[functions.0x880E387C]
+share_registers = true
+[functions.0x880E3A1C]
+share_registers = true
+[functions.0x880E3B28]
+share_registers = true
+[functions.0x880E3D20]
+share_registers = true
+[functions.0x880E3EFC]
+share_registers = true
+[functions.0x880E45B4]
+share_registers = true
+[functions.0x880E46EC]
+share_registers = true
+[functions.0x880E4824]
+share_registers = true
+[functions.0x880E4984]
+share_registers = true
+[functions.0x880E4AA8]
+share_registers = true
+[functions.0x880E4E04]
+share_registers = true
+[functions.0x880E4EF8]
+share_registers = true
+[functions.0x880E526C]
+share_registers = true
+[functions.0x880E59AC]
+share_registers = true
+[functions.0x880E5D38]
+share_registers = true
+[functions.0x880E5D68]
+share_registers = true
+[functions.0x880E5EBC]
+share_registers = true
+[functions.0x880E6128]
+share_registers = true
+[functions.0x880E648C]
+share_registers = true
+[functions.0x880E6594]
+share_registers = true
+[functions.0x880E6B08]
+share_registers = true
+[functions.0x880E6F7C]
+share_registers = true
+[functions.0x880E74E4]
+share_registers = true
+[functions.0x880E7B18]
+share_registers = true
+[functions.0x880E7D18]
+share_registers = true
+[functions.0x880E7E0C]
+share_registers = true
+[functions.0x880E8430]
+share_registers = true
+[functions.0x880E8558]
+share_registers = true
+[functions.0x880E8690]
+share_registers = true
+[functions.0x880E87E0]
+share_registers = true
+[functions.0x880E88F4]
+share_registers = true
+[functions.0x880E8C50]
+share_registers = true
+[functions.0x880E8D34]
+share_registers = true
+[functions.0x880E90A4]
+share_registers = true
+[functions.0x880E97C8]
+share_registers = true
+[functions.0x880E9B50]
+share_registers = true
+[functions.0x880E9B80]
+share_registers = true
+[functions.0x880E9CC4]
+share_registers = true
+[functions.0x880E9F34]
+share_registers = true
+[functions.0x880EA278]
+share_registers = true
+[functions.0x880EA380]
+share_registers = true
+[functions.0x880EA8D4]
+share_registers = true
+[functions.0x880EAD44]
+share_registers = true
+[functions.0x880EB288]
+share_registers = true
+[functions.0x880EB8B4]
+share_registers = true
+[functions.0x880EBAB4]
+share_registers = true
+[functions.0x880EBBA8]
+share_registers = true
+[functions.0x880ED2A8]
+share_registers = true
+[functions.0x880ED2E0]
+share_registers = true
+[functions.0x880ED3EC]
+share_registers = true
+[functions.0x880ED424]
+share_registers = true
+[functions.0x880ED53C]
+share_registers = true
+[functions.0x880ED574]
+share_registers = true
+[functions.0x880ED698]
+share_registers = true
+[functions.0x880ED6D0]
+share_registers = true
+[functions.0x880ED82C]
+share_registers = true
+[functions.0x880ED864]
+share_registers = true
+[functions.0x880ED974]
+share_registers = true
+[functions.0x880ED9AC]
+share_registers = true
+[functions.0x880EDAA4]
+share_registers = true
+[functions.0x880EDADC]
+share_registers = true
+[functions.0x880EDBE0]
+share_registers = true
+[functions.0x880EDC18]
+share_registers = true
+[functions.0x880EDD54]
+share_registers = true
+[functions.0x880EDD8C]
+share_registers = true
+[functions.0x880EDEC8]
+share_registers = true
+[functions.0x880EDF00]
+share_registers = true
+[functions.0x880EE020]
+share_registers = true
+[functions.0x880EE058]
+share_registers = true
+[functions.0x880EE190]
+share_registers = true
+[functions.0x880EE1C8]
+share_registers = true
+[functions.0x880EE2F0]
+share_registers = true
+[functions.0x880EE328]
+share_registers = true
+[functions.0x880EE438]
+share_registers = true
+[functions.0x880EE470]
+share_registers = true
+[functions.0x880EE570]
+share_registers = true
+[functions.0x880EE5A8]
+share_registers = true
+[functions.0x880EE6D4]
+share_registers = true
+[functions.0x880EE70C]
+share_registers = true
+[functions.0x880EE848]
+share_registers = true
+[functions.0x880EE880]
+share_registers = true
+[functions.0x880EE9B0]
+share_registers = true
+[functions.0x880EE9E8]
+share_registers = true
+[functions.0x880EEAF0]
+share_registers = true
+[functions.0x880EEB28]
+share_registers = true
+[functions.0x880EEC40]
+share_registers = true
+[functions.0x880EEC78]
+share_registers = true
+[functions.0x880EED84]
+share_registers = true
+[functions.0x880EEDBC]
+share_registers = true
+[functions.0x880EEEE8]
+share_registers = true
+[functions.0x880EEF20]
+share_registers = true
+[functions.0x880EF038]
+share_registers = true
+[functions.0x880EF070]
+share_registers = true
+[functions.0x880EF1B0]
+share_registers = true
+[functions.0x880EF1E8]
+share_registers = true
+[functions.0x880EF354]
+share_registers = true
+[functions.0x880EF38C]
+share_registers = true
+[functions.0x880EF4A0]
+share_registers = true
+[functions.0x880EF4D8]
+share_registers = true
+[functions.0x880EF5DC]
+share_registers = true
+[functions.0x880EF614]
+share_registers = true
+[functions.0x880EF72C]
+share_registers = true
+[functions.0x880EF764]
+share_registers = true
+[functions.0x880EF870]
+share_registers = true
+[functions.0x880EF8A8]
+share_registers = true
+[functions.0x880EF9C0]
+share_registers = true
+[functions.0x880EF9F8]
+share_registers = true
+[functions.0x880EFB00]
+share_registers = true
+[functions.0x880EFB38]
+share_registers = true
+[functions.0x880EFC3C]
+share_registers = true
+[functions.0x880EFC74]
+share_registers = true
+[functions.0x880EFDDC]
+share_registers = true
+[functions.0x880EFE14]
+share_registers = true
+[functions.0x880EFF2C]
+share_registers = true
+[functions.0x880EFF64]
+share_registers = true
+[functions.0x880F0060]
+share_registers = true
+[functions.0x880F0098]
+share_registers = true
+[functions.0x880F01C8]
+share_registers = true
+[functions.0x880F0200]
+share_registers = true
+[functions.0x880F0310]
+share_registers = true
+[functions.0x880F0348]
+share_registers = true
+[functions.0x880F0464]
+share_registers = true
+[functions.0x880F049C]
+share_registers = true
+[functions.0x880F05BC]
+share_registers = true
+[functions.0x880F05F4]
+share_registers = true
+[functions.0x880F072C]
+share_registers = true
+[functions.0x880F0764]
+share_registers = true
+[functions.0x880F087C]
+share_registers = true
+[functions.0x880F08B4]
+share_registers = true
+[functions.0x880F09DC]
+share_registers = true
+[functions.0x880F0A14]
+share_registers = true
+[functions.0x880F0B2C]
+share_registers = true
+[functions.0x880F0B64]
+share_registers = true
+[functions.0x880F0C8C]
+share_registers = true
+[functions.0x880F0CC4]
+share_registers = true
+[functions.0x880F0DEC]
+share_registers = true
+[functions.0x880F0E24]
+share_registers = true
+[functions.0x880F0F68]
+share_registers = true
+[functions.0x880F0FA0]
+share_registers = true
+[functions.0x880F10A0]
+share_registers = true
+[functions.0x880F10D8]
+share_registers = true
+[functions.0x880F11E8]
+share_registers = true
+[functions.0x880F1220]
+share_registers = true
+[functions.0x880F1334]
+share_registers = true
+[functions.0x880F136C]
+share_registers = true
+[functions.0x880F149C]
+share_registers = true
+[functions.0x880F14D4]
+share_registers = true
+[functions.0x880F1634]
+share_registers = true
+[functions.0x880F166C]
+share_registers = true
+[functions.0x880F17A0]
+share_registers = true
+[functions.0x880F17D8]
+share_registers = true
+[functions.0x880F18F8]
+share_registers = true
+[functions.0x880F1930]
+share_registers = true
+[functions.0x880F1A44]
+share_registers = true
+[functions.0x880F1A7C]
+share_registers = true
+[functions.0x880F1B98]
+share_registers = true
+[functions.0x880F1BD0]
+share_registers = true
+[functions.0x880F1CE8]
+share_registers = true
+[functions.0x880F1D20]
+share_registers = true
+[functions.0x880F1E14]
+share_registers = true
+[functions.0x880F1E4C]
+share_registers = true
+[functions.0x880F1F64]
+share_registers = true
+[functions.0x880F1F9C]
+share_registers = true
+[functions.0x880F20BC]
+share_registers = true
+[functions.0x880F20F4]
+share_registers = true
+[functions.0x880F222C]
+share_registers = true
+[functions.0x880F2264]
+share_registers = true
+[functions.0x880F23B0]
+share_registers = true
+[functions.0x880F23E8]
+share_registers = true
+[functions.0x880F2554]
+share_registers = true
+[functions.0x880F258C]
+share_registers = true
+[functions.0x880F26AC]
+share_registers = true
+[functions.0x880F26E4]
+share_registers = true
+[functions.0x880F281C]
+share_registers = true
+[functions.0x880F2854]
+share_registers = true
+[functions.0x880F2984]
+share_registers = true
+[functions.0x880F29BC]
+share_registers = true
+[functions.0x880F2AE0]
+share_registers = true
+[functions.0x880F2B18]
+share_registers = true
+[functions.0x880F2C34]
+share_registers = true
+[functions.0x880F2C6C]
+share_registers = true
+[functions.0x880F2D8C]
+share_registers = true
+[functions.0x880F2DC4]
+share_registers = true
+[functions.0x880F2EE0]
+share_registers = true
+[functions.0x880F2F18]
+share_registers = true
+[functions.0x880F3048]
+share_registers = true
+[functions.0x880F3080]
+share_registers = true
+[functions.0x880F318C]
+share_registers = true
+[functions.0x880F31C4]
+share_registers = true
+[functions.0x880F32D8]
+share_registers = true
+[functions.0x880F3310]
+share_registers = true
+[functions.0x880F3448]
+share_registers = true
+[functions.0x880F3480]
+share_registers = true
+[functions.0x880F3590]
+share_registers = true
+[functions.0x880F35C8]
+share_registers = true
+[functions.0x880F3704]
+share_registers = true
+[functions.0x880F373C]
+share_registers = true
+[functions.0x880F3868]
+share_registers = true
+[functions.0x880F38A0]
+share_registers = true
+[functions.0x880F39B0]
+share_registers = true
+[functions.0x880F39E8]
+share_registers = true
+[functions.0x880F3B0C]
+share_registers = true
+[functions.0x880F3B44]
+share_registers = true
+[functions.0x880F3C60]
+share_registers = true
+[functions.0x880F3C98]
+share_registers = true
+[functions.0x880F3DB0]
+share_registers = true
+[functions.0x880F3DE8]
+share_registers = true
+[functions.0x880F3F18]
+share_registers = true
+[functions.0x880F3F50]
+share_registers = true
+[functions.0x880F4088]
+share_registers = true
+[functions.0x880F40C0]
+share_registers = true
+[functions.0x880F4248]
+share_registers = true
+[functions.0x880F4280]
+share_registers = true
+[functions.0x880F43AC]
+share_registers = true
+[functions.0x880F43E4]
+share_registers = true
+[functions.0x880F4518]
+share_registers = true
+[functions.0x880F4550]
+share_registers = true
+[functions.0x880F4660]
+share_registers = true
+[functions.0x880F4698]
+share_registers = true
+[functions.0x880F47AC]
+share_registers = true
+[functions.0x880F47E4]
+share_registers = true
+[functions.0x880F490C]
+share_registers = true
+[functions.0x880F4944]
+share_registers = true
+[functions.0x880F4A9C]
+share_registers = true
+[functions.0x880F4AD4]
+share_registers = true
+[functions.0x880F4BEC]
+share_registers = true
+[functions.0x880F4C24]
+share_registers = true
+[functions.0x880F4D2C]
+share_registers = true
+[functions.0x880F4D64]
+share_registers = true
+[functions.0x880F4ECC]
+share_registers = true
+[functions.0x880F4F04]
+share_registers = true
+[functions.0x880F5050]
+share_registers = true
+[functions.0x880F5088]
+share_registers = true
+[functions.0x880F51B0]
+share_registers = true
+[functions.0x880F51E8]
+share_registers = true
+[functions.0x880F5314]
+share_registers = true
+[functions.0x880F534C]
+share_registers = true
+[functions.0x880F5460]
+share_registers = true
+[functions.0x880F5498]
+share_registers = true
+[functions.0x880F55B8]
+share_registers = true
+[functions.0x880F55F0]
+share_registers = true
+[functions.0x880F570C]
+share_registers = true
+[functions.0x880F5744]
+share_registers = true
+[functions.0x880F5870]
+share_registers = true
+[functions.0x880F58A8]
+share_registers = true
+[functions.0x880F59E0]
+share_registers = true
+[functions.0x880F5A18]
+share_registers = true
+[functions.0x880F5B38]
+share_registers = true
+[functions.0x880F5B70]
+share_registers = true
+[functions.0x880F5C98]
+share_registers = true
+[functions.0x880F5CD0]
+share_registers = true
+[functions.0x880F5DF8]
+share_registers = true
+[functions.0x880F5E30]
+share_registers = true
+[functions.0x880F6370]
+share_registers = true
+[functions.0x880F6858]
+share_registers = true
+[functions.0x880F6908]
+share_registers = true
+[functions.0x880F6D04]
+share_registers = true
+[functions.0x880F7264]
+share_registers = true
+[functions.0x880F77A8]
+share_registers = true
+[functions.0x880F79CC]
+share_registers = true
+[functions.0x880F7AC0]
+share_registers = true
+[functions.0x880F844C]
+share_registers = true
+[functions.0x880F85F4]
+share_registers = true
+[functions.0x880F87C0]
+share_registers = true
+[functions.0x880F8E70]
+share_registers = true
+[functions.0x880F93B8]
+share_registers = true
+[functions.0x880F95D8]
+share_registers = true
+[functions.0x880F96CC]
+share_registers = true
+[functions.0x880FA02C]
+share_registers = true
+[functions.0x880FA1D4]
+share_registers = true
+[functions.0x880FA3A0]
+share_registers = true
+[functions.0x880FB0B8]
+share_registers = true
+[functions.0x880FB2BC]
+share_registers = true
+[functions.0x880FB3B0]
+share_registers = true
+[functions.0x880FBFD0]
+share_registers = true
+[functions.0x880FC518]
+share_registers = true
+[functions.0x880FC708]
+share_registers = true
+[functions.0x880FC9F8]
+share_registers = true
+[functions.0x880FCAC4]
+share_registers = true
+[functions.0x880FCCD8]
+share_registers = true
+[functions.0x880FD644]
+share_registers = true
+[functions.0x880FDC78]
+share_registers = true
+[functions.0x880FDE78]
+share_registers = true
+[functions.0x880FDF6C]
+share_registers = true
+[functions.0x880FEB5C]
+share_registers = true
+[functions.0x880FF0A8]
+share_registers = true
+[functions.0x880FF290]
+share_registers = true
+[functions.0x880FF498]
+share_registers = true
+[functions.0x880FF560]
+share_registers = true
+[functions.0x880FF760]
+share_registers = true
+[functions.0x881000B4]
+share_registers = true
+[functions.0x88100718]
+share_registers = true
+[functions.0x88100EC0]
+share_registers = true
+[functions.0x881012A4]
+share_registers = true
+[functions.0x88101484]
+share_registers = true
+[functions.0x88101664]
+share_registers = true
+[functions.0x88101854]
+share_registers = true
+[functions.0x88101A58]
+share_registers = true
+[functions.0x88101C34]
+share_registers = true
+[functions.0x88101E14]
+share_registers = true
+[functions.0x88102010]
+share_registers = true
+[functions.0x88102228]
+share_registers = true
+[functions.0x88102440]
+share_registers = true
+[functions.0x88102614]
+share_registers = true
+[functions.0x881027E8]
+share_registers = true
+[functions.0x881029C4]
+share_registers = true
+[functions.0x88102BA4]
+share_registers = true
+[functions.0x88102CCC]
+share_registers = true
+[functions.0x881031E4]
+share_registers = true
+[functions.0x8810395C]
+share_registers = true
+[functions.0x88103D20]
+share_registers = true
+[functions.0x88103EF4]
+share_registers = true
+[functions.0x881040D4]
+share_registers = true
+[functions.0x881042C4]
+share_registers = true
+[functions.0x881044C8]
+share_registers = true
+[functions.0x881046A4]
+share_registers = true
+[functions.0x88104884]
+share_registers = true
+[functions.0x88104A80]
+share_registers = true
+[functions.0x88104C98]
+share_registers = true
+[functions.0x88104EB0]
+share_registers = true
+[functions.0x88105084]
+share_registers = true
+[functions.0x88105258]
+share_registers = true
+[functions.0x88105434]
+share_registers = true
+[functions.0x88105614]
+share_registers = true
+[functions.0x88105728]
+share_registers = true
+[functions.0x881058FC]
+share_registers = true
+[functions.0x88105AB8]
+share_registers = true
+[functions.0x88105C78]
+share_registers = true
+[functions.0x88105E38]
+share_registers = true
+[functions.0x88105FF0]
+share_registers = true
+[functions.0x881061A8]
+share_registers = true
+[functions.0x88106370]
+share_registers = true
+[functions.0x88106558]
+share_registers = true
+[functions.0x88106748]
+share_registers = true
+[functions.0x88106908]
+share_registers = true
+[functions.0x88106AB8]
+share_registers = true
+[functions.0x88106C78]
+share_registers = true
+[functions.0x88106E38]
+share_registers = true
+[functions.0x88106FE4]
+share_registers = true
+[functions.0x88107194]
+share_registers = true
+[functions.0x88107344]
+share_registers = true
+[functions.0x881074F4]
+share_registers = true
+[functions.0x881076B8]
+share_registers = true
+[functions.0x8810785C]
+share_registers = true
+[functions.0x88107A04]
+share_registers = true
+[functions.0x88107BBC]
+share_registers = true
+[functions.0x88107D94]
+share_registers = true
+[functions.0x88107F74]
+share_registers = true
+[functions.0x88108124]
+share_registers = true
+[functions.0x881082C4]
+share_registers = true
+[functions.0x88108474]
+share_registers = true
+[functions.0x88108624]
+share_registers = true
+
+# Original XEX export ut_e_1981 @2
+[functions.0x880EBC3C]
+share_registers = true
+
+# Original XEX export ut_e_1982 @3
+[functions.0x880EBCA0]
+share_registers = true
+
+# Original XEX export ut_e_1983 @4
+[functions.0x880EBD18]
+share_registers = true
+
+# Original XEX export ut_e_1984 @5
+[functions.0x880EBD70]
+share_registers = true
+
+# Original XEX export ut_e_1985 @6
+[functions.0x880EBE34]
+share_registers = true
+
+# Original XEX export ut_e_2020 @7
+[functions.0x880EC7CC]
+share_registers = true
+
+# Original XEX export ut_e_2021 @8
+[functions.0x880EC830]
+share_registers = true
+
+# Original XEX export ut_e_2022 @9
+[functions.0x880EC8A4]
+share_registers = true
+
+# Original XEX export ut_e_2023 @10
+[functions.0x880EC900]
+share_registers = true
+
+# Original XEX export ut_e_2024 @11
+[functions.0x880EC9C4]
+share_registers = true
+
+# Original XEX export ut_e_2179 @12
+[functions.0x880F6F38]
+share_registers = true
+
+# Original XEX export ut_e_2180 @13
+[functions.0x880F6F94]
+share_registers = true
+
+# Original XEX export ut_e_2181 @14
+[functions.0x880F7034]
+share_registers = true
+
+# Original XEX export ut_e_2183 @15
+[functions.0x880F7184]
+share_registers = true
+
+# Original XEX export ut_e_2184 @16
+[functions.0x880F7294]
+share_registers = true
+
+# Original XEX export ut_e_2225 @17
+[functions.0x880F8B48]
+share_registers = true
+
+# Original XEX export ut_e_2226 @18
+[functions.0x880F8BA4]
+share_registers = true
+
+# Original XEX export ut_e_2227 @19
+[functions.0x880F8C40]
+share_registers = true
+
+# Original XEX export ut_e_2229 @20
+[functions.0x880F8D94]
+share_registers = true
+
+# Original XEX export ut_e_2230 @21
+[functions.0x880F8EA0]
+share_registers = true
+ # Original Mono GOT jump table captured at bctr; see runtime-switch-probe.log.
+[[switch_tables]]
+address = 0x880D1094
+register = 28
+labels = [0x880D10AC, 0x880D1098, 0x880D1098, 0x880D1098, 0x880D10C4, 0x880D10B8]
+
+# Original menu-loading GOT switch; captured in runtime-loading-probe.log.
+[[switch_tables]]
+address = 0x880CB1E0
+register = 27
+labels = [0x880CB1E4, 0x880CB220, 0x880CB25C, 0x880CB298, 0x880CB2D4, 0x880CB310]
+
+# Play-menu GOT switch captured in runtime-play-probe.log.
+[[switch_tables]]
+address = 0x880CD6C0
+register = 27
+labels = [0x880CD6C4, 0x880CD6FC, 0x880CD734, 0x880CD76C, 0x880CD7A4, 0x880CD7DC, 0x880CD814, 0x880CD84C, 0x880CD884]
+
+
+# Original bounded GOT table captured in runtime-switch-diagnostics.log.
+[[switch_tables]]
+address = 0x880A9668
+register = 26
+labels = [0x880A96AC, 0x880A967C, 0x880A96CC, 0x880A968C, 0x880A96BC, 0x880A966C, 0x880A969C]
+
+# Original bounded GOT table captured in runtime-internal-input.log.
+[[switch_tables]]
+address = 0x880CBE68
+register = 28
+labels = [0x880CBE6C, 0x880CBE98, 0x880CBEC4, 0x880CBEF0, 0x880CBF1C, 0x880CBF5C, 0x880CBF9C, 0x880CBFDC, 0x880CC01C, 0x880CC068, 0x880CC0B4, 0x880CC100, 0x880CC14C, 0x880CC18C, 0x880CC1CC, 0x880CC20C, 0x880CC24C, 0x880CC298, 0x880CC2E4, 0x880CC330]
+
+# Original Mono AOT patch metadata, GOT byte offset 0xC08.
+[[switch_tables]]
+address = 0x8808F538
+register = 26
+labels = [0x8808F53C, 0x8808F594, 0x8808F604]
+
+# Original Mono AOT patch metadata, GOT byte offset 0xC10.
+[[switch_tables]]
+address = 0x8808FA10
+register = 26
+labels = [0x8808FA14, 0x8808FA84, 0x8808FAF4]
+
+# Original Mono AOT patch metadata, GOT byte offset 0xEF4.
+[[switch_tables]]
+address = 0x8809ACA4
+register = 24
+labels = [0x8809ACE0, 0x8809ACA8, 0x8809AD18]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x13A8.
+[[switch_tables]]
+address = 0x880ADBF4
+register = 25
+labels = [0x880ADBF8, 0x880ADC28, 0x880ADC58]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x1448.
+[[switch_tables]]
+address = 0x880AF244
+register = 25
+labels = [0x880AF28C, 0x880AF320, 0x880AF2DC, 0x880AF264, 0x880AF2B4, 0x880AF248, 0x880AF2F8]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x1FEC.
+[[switch_tables]]
+address = 0x880D58FC
+register = 24
+labels = [0x880D5900, 0x880D590C, 0x880D5918, 0x880D5924]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x20B8.
+[[switch_tables]]
+address = 0x880D8E9C
+register = 26
+labels = [0x880D8EA0, 0x880D8EF0, 0x880D8EC8]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x20BC.
+[[switch_tables]]
+address = 0x880D95C8
+register = 26
+labels = [0x880D95CC, 0x880D95F4, 0x880D961C]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x20E0.
+[[switch_tables]]
+address = 0x880DA290
+register = 27
+labels = [0x880DA294, 0x880DA29C, 0x880DA2A4]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x210C.
+[[switch_tables]]
+address = 0x880DCAB8
+register = 24
+labels = [0x880DCABC, 0x880DCAE0, 0x880DCB04, 0x880DCB28]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x2110.
+[[switch_tables]]
+address = 0x880DD0B0
+register = 23
+labels = [0x880DD0B4, 0x880DD0DC, 0x880DD104, 0x880DD12C]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x22B8.
+[[switch_tables]]
+address = 0x880E3730
+register = 22
+labels = [0x880E37EC, 0x880E3798, 0x880E3734]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x23F8.
+[[switch_tables]]
+address = 0x880FCDD4
+register = 26
+labels = [0x880FCF1C, 0x880FD138, 0x880FCEB0, 0x880FD0CC, 0x880FD210, 0x880FCDD8, 0x880FD27C, 0x880FCE44, 0x880FD2E8, 0x880FD1A4, 0x880FD060, 0x880FCFF4, 0x880FCF88]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x247C.
+[[switch_tables]]
+address = 0x880FF854
+register = 26
+labels = [0x880FF99C, 0x880FFBB8, 0x880FF930, 0x880FFB4C, 0x880FFC90, 0x880FF858, 0x880FFCFC, 0x880FF8C4, 0x880FFD68, 0x880FFC24, 0x880FFAE0, 0x880FFA74, 0x880FFA08]
+
+# Continuation after original callable finally body.
+[functions.0x880A2F9C]
+parent = 0x880A2A50
+end = 0x880A302C
+share_registers = true
+
+# Continuation after original callable finally body.
+[functions.0x880A66F0]
+parent = 0x880A63A0
+end = 0x880A6870
+share_registers = true
+
+# Continuation after original callable finally body.
+[functions.0x880A68EC]
+parent = 0x880A63A0
+end = 0x880A6968
+share_registers = true
+
+# Continuation after original callable finally body.
+[functions.0x880A69E4]
+parent = 0x880A63A0
+end = 0x880A6B04
+share_registers = true
+
+# Original Mono AOT patch metadata, GOT byte offset 0x1610.
+[[switch_tables]]
+address = 0x880B493C
+register = 3
+labels = [0x880B4A34, 0x880B4940, 0x880B4B28]
+

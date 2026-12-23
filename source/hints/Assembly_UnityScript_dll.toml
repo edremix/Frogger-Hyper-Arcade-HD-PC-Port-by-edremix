@@ -1,0 +1,203 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+# Function entry seeds from codegen validation.
+[functions.0x881D4150]
+[functions.0x881DCDEC]
+
+# Mono method entries verified against decoded PPC prologs.
+[functions.0x881D0020]
+[functions.0x881D00C0]
+[functions.0x881D0150]
+[functions.0x881D01A0]
+[functions.0x881D0210]
+[functions.0x881D0270]
+[functions.0x881D0440]
+[functions.0x881D0560]
+[functions.0x881D0A10]
+[functions.0x881D0A70]
+[functions.0x881D0B00]
+[functions.0x881D0B90]
+[functions.0x881D0C50]
+[functions.0x881D0CB0]
+[functions.0x881D0D40]
+[functions.0x881D0E20]
+[functions.0x881D0EC0]
+[functions.0x881D0F10]
+[functions.0x881D0F70]
+[functions.0x881D1000]
+[functions.0x881D10F0]
+[functions.0x881D1130]
+[functions.0x881D1180]
+[functions.0x881D11C0]
+[functions.0x881D1290]
+[functions.0x881D12D0]
+[functions.0x881D1340]
+[functions.0x881D13F0]
+[functions.0x881D1430]
+[functions.0x881D1480]
+[functions.0x881D14C0]
+[functions.0x881D1590]
+[functions.0x881D15D0]
+[functions.0x881D1620]
+[functions.0x881D16A0]
+[functions.0x881D16E0]
+[functions.0x881D1760]
+[functions.0x881D1820]
+[functions.0x881D1860]
+[functions.0x881D18E0]
+[functions.0x881D19A0]
+[functions.0x881D19E0]
+[functions.0x881D1A30]
+[functions.0x881D1AE0]
+[functions.0x881D1B20]
+[functions.0x881D1B70]
+[functions.0x881D1BE0]
+[functions.0x881D1C80]
+[functions.0x881D1D00]
+[functions.0x881D1D40]
+[functions.0x881D1D90]
+[functions.0x881D1E00]
+[functions.0x881D1F10]
+[functions.0x881D1FF0]
+[functions.0x881D2030]
+[functions.0x881D2080]
+[functions.0x881D20F0]
+[functions.0x881D2190]
+[functions.0x881D2210]
+[functions.0x881D2250]
+[functions.0x881D22A0]
+[functions.0x881D2310]
+[functions.0x881D23B0]
+[functions.0x881D24B0]
+[functions.0x881D24F0]
+[functions.0x881D2540]
+[functions.0x881D25D0]
+[functions.0x881D2610]
+[functions.0x881D2660]
+[functions.0x881D26D0]
+[functions.0x881D2730]
+[functions.0x881D2AC0]
+[functions.0x881D2BB0]
+[functions.0x881D2C60]
+[functions.0x881D2D30]
+[functions.0x881D2D70]
+[functions.0x881D2E30]
+[functions.0x881D2F00]
+[functions.0x881D2F40]
+[functions.0x881D2FE0]
+[functions.0x881D3070]
+[functions.0x881D30C0]
+[functions.0x881D3130]
+[functions.0x881D3190]
+[functions.0x881D32E0]
+[functions.0x881D33B0]
+[functions.0x881D3410]
+[functions.0x881D3540]
+[functions.0x881D3670]
+[functions.0x881D37B0]
+[functions.0x881D3900]
+[functions.0x881D3A60]
+[functions.0x881D3BB0]
+[functions.0x881D3CF0]
+[functions.0x881D3E30]
+[functions.0x881D3F30]
+[functions.0x881D3FF0]
+[functions.0x881D40F0]
+[functions.0x881D41D0]
+[functions.0x881D4280]
+
+# Mono local finally/filter funclets: shared parent registers.
+[functions.0x881D34B0]
+share_registers = true
+[functions.0x881D34E8]
+share_registers = true
+[functions.0x881D35DC]
+share_registers = true
+[functions.0x881D3614]
+share_registers = true
+[functions.0x881D3718]
+share_registers = true
+[functions.0x881D3750]
+share_registers = true
+[functions.0x881D3868]
+share_registers = true
+[functions.0x881D38A0]
+share_registers = true
+[functions.0x881D39CC]
+share_registers = true
+[functions.0x881D3A04]
+share_registers = true
+[functions.0x881D3B1C]
+share_registers = true
+[functions.0x881D3B54]
+share_registers = true
+[functions.0x881D3C60]
+share_registers = true
+[functions.0x881D3C98]
+share_registers = true
+[functions.0x881D3D94]
+share_registers = true
+[functions.0x881D3DCC]
+share_registers = true
+
+# Mono method entries verified against decoded PPC prologs.
+
+# Mono local finally/filter funclets: shared parent registers.
+[functions.0x881D09DC]
+share_registers = true
+[functions.0x881D2A90]
+share_registers = true
+[functions.0x881D3374]
+share_registers = true
+[functions.0x881D34B8]
+share_registers = true
+[functions.0x881D34F0]
+share_registers = true
+[functions.0x881D35E4]
+share_registers = true
+[functions.0x881D361C]
+share_registers = true
+[functions.0x881D3720]
+share_registers = true
+[functions.0x881D3758]
+share_registers = true
+[functions.0x881D3870]
+share_registers = true
+[functions.0x881D38A8]
+share_registers = true
+[functions.0x881D39D4]
+share_registers = true
+[functions.0x881D3A0C]
+share_registers = true
+[functions.0x881D3B24]
+share_registers = true
+[functions.0x881D3B5C]
+share_registers = true
+[functions.0x881D3C68]
+share_registers = true
+[functions.0x881D3CA0]
+share_registers = true
+[functions.0x881D3D9C]
+share_registers = true
+[functions.0x881D3DD4]
+share_registers = true
+[functions.0x881D40C0]
+share_registers = true
+
+# Original Mono AOT patch metadata, GOT byte offset 0x18.
+[[switch_tables]]
+address = 0x881D02D0
+register = 27
+labels = [0x881D0418, 0x881D041C, 0x881D0398, 0x881D0418]
+
+# Original Mono AOT patch metadata, GOT byte offset 0xF8.
+[[switch_tables]]
+address = 0x881D2790
+register = 27
+labels = [0x881D2A68, 0x881D2A6C, 0x881D27BC]
+
+# Original Mono AOT patch metadata, GOT byte offset 0x164.
+[[switch_tables]]
+address = 0x881D31F0
+register = 27
+labels = [0x881D32B8, 0x881D32BC, 0x881D32B8]
+

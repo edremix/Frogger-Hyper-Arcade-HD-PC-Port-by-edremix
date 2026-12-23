@@ -1,3 +1,4 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
@@ -49,7 +50,7 @@ Windows 10 or newer, x64, a Direct3D 12 capable GPU, .NET Framework 4.8 and abou
 This repository publishes only the Without-ROM edition and its documentation.
 No original XBLA package, extracted original game-data tree, complete enhanced data tree, personal saves or With-ROM installer is distributed here.
 The setup includes the compiled native runtime, launcher, import helper and HD delta patches. Original data is required to reconstruct the playable installation.
-This is a release/documentation repository, not a complete rebuildable source distribution.
+The publishable port source and build notes are in [SOURCE-README.md](SOURCE-README.md) and [BUILDING-FROM-SOURCE.md](BUILDING-FROM-SOURCE.md). RecompGlue-generated game code, original assets and private analysis outputs remain excluded.
 
 ## Validation and limitations
 
@@ -61,3 +62,5 @@ Frogger and the original game belong to their respective rights holders. This is
 ## RecompLauncher
 
 Use the complete Windows-x64-Without-ROM ZIP for Easy Setup; setup EXEs are for manual installation. Supply your own World XBLA package or original extracted folder (584111F9). Settings and saves stay under `recompdata/` when launched through RecompLauncher. See [RecompLauncher setup and data paths](RECOMPLAUNCHER.md). Native Linux/macOS builds and Proton/Steam Deck compatibility are untested.
+
+
