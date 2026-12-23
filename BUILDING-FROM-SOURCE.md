@@ -57,3 +57,9 @@ The maintained Windows x64 Release build completed successfully with ReXGlue 0.1
 
 Original project-specific source is licensed under `source/LICENSE`. RecompAchievements and its included dependencies retain their respective notices under `source/licenses/`. The Xbox 360 game, all game assets and ReXGlue SDK remain subject to their own rights and licenses.
 
+## Launcher and installer source
+
+Windows launcher source is under `source/launcher/`; `build.cmd` compiles it with the .NET Framework 4.x C# compiler included with Visual Studio Build Tools. The optional banner resource and all branded icon files are intentionally omitted from the source publication.
+
+The ROM-free installer source and its integration helper are under `source/installer/`. Building an installer also requires a locally built native runtime, launcher, installer payload staging and Inno Setup 6. The Inno script refers to branding and game payload paths that are not in Git; supply your own legally usable assets and locally generated payload. Build the public no-ROM edition with the `NoROM` preprocessor define. Do not stage or publish game data or a with-ROM package.
+
