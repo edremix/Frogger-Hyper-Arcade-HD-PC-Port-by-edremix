@@ -1,8 +1,10 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
-## Installation and setup â€” Without ROM edition
+## Installation and setup — Without ROM edition
 
-Version 1.0 Â· Windows x64
+Version 1.0.8 · Windows x64 — standalone installer
+
+For the current portable ZIP and RecompLauncher route, see [RecompLauncher setup](RECOMPLAUNCHER.md). Both packages are in [release 1.0.8](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/tag/v1.0.8).
 
 ### Before you start
 
@@ -12,13 +14,13 @@ files; shader caches may grow later. Close any running copy before installing
 or updating. Back up an existing `userdata/` folder if you want to keep progress.
 
 This installer does not contain the original game-data files. You need the
-unmodified **Frogger â€“ Hyper Arcade Edition (World), Xbox Live Arcade** game data
+unmodified **Frogger – Hyper Arcade Edition (World), Xbox Live Arcade** game data
 (title ID `584111F9`). An ISO, ZIP archive, save file or another Frogger game is
 not a substitute.
 
 ### Install and integrate your ROM
 
-1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.7-Setup-Without-ROM.exe`.
+1. Run `Frogger-Hyper-Arcade-HD-Edition-1.0.8-Setup-Without-ROM.exe`.
 2. Choose a writable installation folder; the per-user Programs default is recommended.
 3. Choose **Xbox Live Arcade package file** or **Extracted game folder**.
 4. For a package, browse to the original extensionless LIVE/PIRS/CON file. XBLA
@@ -65,7 +67,7 @@ user-created saves/cache are kept. Your source ROM is not modified or deleted.
 If the game fails to start, inspect `runtime-graphics.log`. Try Fast, disable FXAA
 or disable the graphics pack to compare original textures. Update/reconnect tests
 and compatibility with every GPU/driver have not been completed. The tested
-system uses a Radeon RX 7900 XT and a 5120Ã—1440 monitor.
+system uses a Radeon RX 7900 XT and a 5120×1440 monitor.
 
 Contra is unlocked with Up, Up, Down, Down, Left, Right, Left, Right, B, A at its
 password prompt. Castlevania requires completing all Challenges. Neither style

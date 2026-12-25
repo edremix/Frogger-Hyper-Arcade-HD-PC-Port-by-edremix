@@ -1,8 +1,8 @@
 # Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix
 
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<a href="https://recomplauncher.com/game/frogger-hyper-arcade-hd-pc-port-by-edremix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-**Full releases only:** version 1.0.7 adds the original 12 achievements (200 original Gamerscore), local unlock storage and Recomp Achievements integration. Download the complete Windows-x64-Without-ROM ZIP for RecompLauncher, or the full installer. Previous RecompLauncher, graphics, controller and startup improvements are retained. See [release notes](RELEASE-NOTES-1.0.7.md) and [achievement support](ACHIEVEMENTS.md).
+**Current release: [1.0.8](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/tag/v1.0.8)** updates the Windows launcher banner and palette. Version 1.0.7 added the original 12 achievements (200 original Gamerscore), local unlock storage and Recomp Achievements integration. Download the complete Windows-x64-Without-ROM ZIP for RecompLauncher, or the full installer. Previous RecompLauncher, graphics, controller and startup improvements are retained. See [1.0.8 release notes](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/tag/v1.0.8), [1.0.7 release notes](RELEASE-NOTES-1.0.7.md) and [achievement support](ACHIEVEMENTS.md).
 
 Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
@@ -12,7 +12,7 @@ Unofficial native Windows x64 PC port of Frogger – Hyper Arcade Edition.
 
 ## Download and install
 
-Download the **complete Without-ROM portable ZIP** for RecompLauncher, or the **Without-ROM installer**, from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
+Download **`Frogger-Hyper-Arcade-HD-Edition-1.0.8-Windows-x64-Without-ROM.zip`** for RecompLauncher, or **`Frogger-Hyper-Arcade-HD-Edition-1.0.8-Setup-Without-ROM.exe`**, from [Releases](https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix/releases/latest).
 You must supply your own matching, unmodified World XBLA game package (title ID `584111F9`) or extracted original game folder during setup.
 The installer validates the input and integrates the game data locally. It does not download a ROM.
 
@@ -30,11 +30,7 @@ See [Installation and setup](INSTALLATION-WITHOUT-ROM.md) for the complete Engli
 
 ## HD improvements and screenshots
 
-Read [all HD improvements](HD-IMPROVEMENTS.md) and view the [screenshot gallery](SCREENSHOTS.md).
-
-![Classic NextGen HD in 32:9](classic-nextgen-32x9.png)
-
-![Lady Frog Rescue NextGen HD in 21:9](lady-frog-nextgen-21x9.png)
+Read [all HD improvements](HD-IMPROVEMENTS.md). See the [screenshot distribution note](SCREENSHOTS.md); game screenshots are not distributed from this source repository.
 
 ## Framerate
 
@@ -46,7 +42,7 @@ Windows 10 or newer, x64, a Direct3D 12 capable GPU, .NET Framework 4.8 and abou
 
 ## Distribution scope
 
-This repository publishes only the Without-ROM edition and its documentation.
+This repository publishes the Without-ROM edition, documentation, and the publishable port source.
 No original XBLA package, extracted original game-data tree, complete enhanced data tree, personal saves or With-ROM installer is distributed here.
 The setup includes the compiled native runtime, launcher, import helper and HD delta patches. Original data is required to reconstruct the playable installation.
 The publishable port source and build notes are in [SOURCE-README.md](SOURCE-README.md) and [BUILDING-FROM-SOURCE.md](BUILDING-FROM-SOURCE.md). RecompGlue-generated game code, original assets and private analysis outputs remain excluded.
