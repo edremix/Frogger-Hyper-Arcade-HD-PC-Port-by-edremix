@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_consoles.h"
 
 const char* rc_console_name(uint32_t console_id)
@@ -1265,4 +1264,3 @@ const rc_memory_regions_t* rc_console_memory_regions(uint32_t console_id)
       return &rc_memory_regions_none;
   }
 }
-

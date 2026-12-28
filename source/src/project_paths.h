@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #pragma once
 #include <rex/filesystem.h>
 #include <filesystem>
@@ -17,4 +16,3 @@ inline std::filesystem::path FroggerOriginalAssets() {
   auto data=FroggerLauncherData();
   return data.empty()?rex::filesystem::GetExecutableFolder().parent_path()/"assets":data/"game"/"assets";
 }
-

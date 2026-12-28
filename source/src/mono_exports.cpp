@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Mono AOT consumes metadata and code-region exports as addresses, not calls.
 // ReXGlue's ordinal lookup may wrap an address in a cross-module call thunk
 // when the analyzer has registered a function there (including ASCII data
@@ -97,4 +96,3 @@ REX_EXTERN(sub_827115A0) {
     ctx.r3.u64=raw;
   }
 }
-

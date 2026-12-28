@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_DO_FRAME_H
 #define RC_CLIENT_DO_FRAME_H
 
@@ -125,4 +124,3 @@ void rc_client_validate_addresses(struct rc_client_game_info_t* game, struct rc_
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_DO_FRAME_H */
-

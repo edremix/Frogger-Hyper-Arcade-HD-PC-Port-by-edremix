@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_api_runtime.h"
 
 #include "rc_api_common.h"
@@ -934,4 +933,3 @@ int rc_api_process_submit_lboard_entry_server_response(rc_api_submit_lboard_entr
 void rc_api_destroy_submit_lboard_entry_response(rc_api_submit_lboard_entry_response_t* response) {
   rc_buffer_destroy(&response->response.buffer);
 }
-

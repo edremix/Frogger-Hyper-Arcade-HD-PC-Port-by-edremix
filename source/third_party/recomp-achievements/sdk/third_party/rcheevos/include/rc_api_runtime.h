@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_API_RUNTIME_H
 #define RC_API_RUNTIME_H
 
@@ -422,4 +421,3 @@ RC_EXPORT void RC_CCONV rc_api_destroy_submit_lboard_entry_response(rc_api_submi
 RC_END_C_DECLS
 
 #endif /* RC_API_RUNTIME_H */
-

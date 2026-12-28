@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_VERSION_H
 #define RC_VERSION_H
 
@@ -31,4 +30,3 @@ RC_EXPORT const char* rc_version_string(void);
 RC_END_C_DECLS
 
 #endif /* RC_VERSION_H */
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "gamepad_input.h"
 #include <rex/input/input_system.h>
 #include <rex/input/flags.h>
@@ -143,4 +142,3 @@ void ConfigureGamepadInput(rex::RuntimeConfig& config) {
   };
   REXLOG_INFO("GAMEPAD backend=Windows XInput mode={}; keyboard remains enabled",mode);
 }
-

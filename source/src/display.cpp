@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "generated/default/FroggerRecomp_init.h"
 #include <rex/logging.h>
 #include <cstdlib>
@@ -67,4 +66,3 @@ REX_EXTERN(sub_822ECF48) {
   request.r6.u32=1;request.r7.u32=60;
   __imp__sub_822ECFC0(request,base);
 }
-

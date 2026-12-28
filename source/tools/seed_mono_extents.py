@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Use original AOT method bounds for missing branches within the same method."""
 import bisect,json,pathlib,re,sys,tomllib
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -53,4 +52,3 @@ if '--write' in sys.argv:
     for hint,text in pending.items():hint.write_text(text)
     (root/'analysis/mono-method-extents.json').write_text(json.dumps(report,indent=2))
 print(len(report),'verified extent hints', 'written' if '--write' in sys.argv else '(dry run)')
-

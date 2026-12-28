@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_EXTERNAL_H
 #define RC_CLIENT_EXTERNAL_H
 
@@ -184,4 +183,3 @@ rc_client_leaderboard_list_t* rc_client_external_convert_v1_leaderboard_list(con
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_EXTERNAL_H */
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Native Xbox 360 IDs and conditions remain owned by the original game.
 // Serialize SDK calls: guest unlocks and the UI frame run on different threads.
 #include "achievements.h"
@@ -89,5 +88,4 @@ extern "C" __declspec(dllexport) void FroggerAchievementSaveLoaded() {
   std::lock_guard lock(sdk_mutex);
   if (initialized) rl_ach_save_loaded();
 }
-
 

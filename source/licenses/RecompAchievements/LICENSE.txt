@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 Recomp Achievements License, version 1.0
 
 Copyright (c) 2026 Ripalda (github.com/elripalda). All rights not granted below are reserved.
@@ -64,4 +63,3 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 If you break these terms, your permission under this license ends. It comes back if you fix it
 within 30 days of hearing from us, the first time.
-

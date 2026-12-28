@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_server.h"
 
 #include "rc_client_do_frame.h"
@@ -175,4 +174,3 @@ int rc_client_get_image_url(char buffer[], size_t buffer_size, int image_type, c
   rc_api_destroy_request(&request);
   return result;
 }
-

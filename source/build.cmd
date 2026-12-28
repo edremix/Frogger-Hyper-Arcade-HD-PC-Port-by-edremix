@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 @echo off
 setlocal
 cd /d "%~dp0"
@@ -39,4 +38,3 @@ copy /y out\build\win-amd64-release\FroggerRecomp_*.dll bin\ >nul
 if errorlevel 1 exit /b 1
 if exist "%REXGLUE_SDK_ROOT%\bin\*.dll" copy /y "%REXGLUE_SDK_ROOT%\bin\*.dll" bin\ >nul
 exit /b 0
-

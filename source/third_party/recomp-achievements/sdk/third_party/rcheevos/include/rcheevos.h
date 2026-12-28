@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RCHEEVOS_H
 #define RCHEEVOS_H
 
@@ -6,4 +5,3 @@ Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' 
 #include "rc_consoles.h"
 
 #endif /* RCHEEVOS_H */
-

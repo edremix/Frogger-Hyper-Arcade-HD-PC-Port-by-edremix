@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Recover bounded Mono AOT switches from the original compressed patch metadata.
 
 Format: mono/mono mono-2-10/mono/mini/aot-runtime.c,
@@ -90,4 +89,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Extract an STFS package to a local assets tree and write a local hash manifest."""
 import sys, pathlib, hashlib, json
 if len(sys.argv) not in (3, 4):
@@ -65,4 +64,3 @@ document = {'magic': data[:4].decode(), 'header_size': base, 'files': report}
 if manifest_path:
     manifest_path.write_text(json.dumps(document, indent=2), encoding='utf-8')
 print(json.dumps(document, indent=2))
-

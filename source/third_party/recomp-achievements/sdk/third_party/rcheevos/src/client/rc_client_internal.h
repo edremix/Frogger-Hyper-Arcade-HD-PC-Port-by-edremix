@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_INTERNAL_H
 #define RC_CLIENT_INTERNAL_H
 
@@ -214,4 +213,3 @@ void rc_client_log_message(const rc_client_t* client, const char* message);
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_INTERNAL_H */
-

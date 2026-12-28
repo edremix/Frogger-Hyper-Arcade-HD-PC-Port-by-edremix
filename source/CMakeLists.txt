@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # FroggerRecomp - ReXGlue Recompiled Project
 #
 # SDK boilerplate lives in generated/rexglue.cmake.
@@ -51,7 +50,6 @@ if(WIN32)
         endif()
     endforeach()
 endif()
-
 
 
 

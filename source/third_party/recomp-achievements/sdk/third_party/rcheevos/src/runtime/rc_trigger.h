@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_TRIGGER_H
 #define RC_RUNTIME_TRIGGER_H
 
@@ -109,4 +108,3 @@ void rc_reset_trigger(struct rc_trigger_t* self);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_TRIGGER_H */
-

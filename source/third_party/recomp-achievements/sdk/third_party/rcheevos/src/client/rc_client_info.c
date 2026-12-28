@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_async.h"
 #include "rc_client_internal.h"
 #include "rc_client_server.h"
@@ -581,4 +580,3 @@ void rc_client_destroy_all_user_progress(rc_client_all_user_progress_t* list)
 {
   free(list);
 }
-

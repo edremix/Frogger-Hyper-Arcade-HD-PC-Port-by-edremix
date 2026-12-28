@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_HASH_INTERNAL_H
 #define RC_HASH_INTERNAL_H
 
@@ -118,4 +117,3 @@ int rc_hash_buffered_file(char hash[33], uint32_t console_id, const rc_hash_iter
 RC_END_C_DECLS
 
 #endif /* RC_HASH_INTERNAL_H */
-

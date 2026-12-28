@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_hash_internal.h"
 
 #ifndef RC_HASH_NO_DISC
@@ -872,4 +871,3 @@ void rc_hash_init_default_cdreader(void)
 }
 
 #endif /* RC_HASH_NO_DISC */
-

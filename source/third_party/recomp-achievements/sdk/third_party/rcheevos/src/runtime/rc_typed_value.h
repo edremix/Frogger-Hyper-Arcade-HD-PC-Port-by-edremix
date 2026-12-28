@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_TYPED_VALUE_H
 #define RC_RUNTIME_TYPED_VALUE_H
 
@@ -97,4 +96,3 @@ int rc_typed_value_compare(const struct rc_typed_value_t* value1, const struct r
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_TYPED_VALUE_H */
-

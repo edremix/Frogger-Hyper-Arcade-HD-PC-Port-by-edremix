@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_typed_value.h"
 
 #include "rc_operator.h"
@@ -457,4 +456,3 @@ int rc_typed_value_compare(const rc_typed_value_t* value1, const rc_typed_value_
       return 1;
   }
 }
-

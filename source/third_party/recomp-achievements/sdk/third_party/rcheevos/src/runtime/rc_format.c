@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_format.h"
 
 #include "rc_typed_value.h"
@@ -331,4 +330,3 @@ int rc_format_value(char buffer[], size_t buffer_size, int32_t value, int format
   typed_value.type = RC_VALUE_TYPE_SIGNED;
   return rc_format_typed_value(buffer, buffer_size, &typed_value, format);
 }
-

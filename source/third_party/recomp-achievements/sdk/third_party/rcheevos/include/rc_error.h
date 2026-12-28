@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_ERROR_H
 #define RC_ERROR_H
 
@@ -59,4 +58,3 @@ RC_EXPORT const char* RC_CCONV rc_error_str(int ret);
 RC_END_C_DECLS
 
 #endif /* RC_ERROR_H */
-

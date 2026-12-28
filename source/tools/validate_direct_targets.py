@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Reject a named direct call that disagrees with its original guest operand."""
 import pathlib,re
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -13,4 +12,3 @@ for file in (root/'generated').rglob('*_recomp.*.cpp'):
 for error in errors[:20]:print(*error,sep='\n')
 print(count,'named direct targets checked;',len(errors),'mismatches')
 raise SystemExit(bool(errors))
-

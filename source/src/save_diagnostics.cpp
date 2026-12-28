@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // ZGameSaveManager.CheckBuffer(byte[]) returns void and only prints the bytes
 // with Byte.ToString/String.Concat/Debug.Log. It does not validate or change
 // the save buffer. Avoid that allocation-heavy managed diagnostic during load.
@@ -30,4 +29,3 @@ extern "C" void FroggerSaveDiagnostic(PPCContext& ctx,uint8_t* base) {
   REXLOG_INFO("SAVE_DIAG buffer_size={} diagnostic_hash={:016X}",length,hash);
 }
 REX_EXTERN(sub_880A10B0) {FroggerSaveDiagnostic(ctx,base);}
-

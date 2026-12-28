@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Replace every compiled path through the byte-verified debug-only method."""
 from pathlib import Path
 import hashlib
@@ -27,4 +26,3 @@ def repair(root):
 
 
 if __name__=='__main__':repair(Path(__file__).resolve().parents[1])
-

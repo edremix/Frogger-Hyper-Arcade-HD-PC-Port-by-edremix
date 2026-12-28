@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 {
     "version": 6,
     "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
@@ -207,4 +206,3 @@ Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' 
         { "name": "mac-arm64-relwithdebinfo", "configurePreset": "mac-arm64-relwithdebinfo" }
     ]
 }
-

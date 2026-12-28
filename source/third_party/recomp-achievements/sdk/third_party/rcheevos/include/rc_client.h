@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_H
 #define RC_CLIENT_H
 
@@ -935,4 +934,3 @@ RC_EXPORT int RC_CCONV rc_client_deserialize_progress_sized(rc_client_t* client,
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_H */
-

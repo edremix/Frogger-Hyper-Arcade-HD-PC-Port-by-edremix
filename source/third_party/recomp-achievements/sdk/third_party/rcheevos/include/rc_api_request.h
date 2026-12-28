@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_API_REQUEST_H
 #define RC_API_REQUEST_H
 
@@ -76,4 +75,3 @@ enum {
 RC_END_C_DECLS
 
 #endif /* RC_API_REQUEST_H */
-

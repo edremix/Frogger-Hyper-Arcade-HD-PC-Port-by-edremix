@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Optional developer harness using the SDK's input-driver API. No OS input is
 // injected. Normal launches do not create this device or change focus handling.
 #include "test_input.h"
@@ -290,4 +289,3 @@ void EnableBackgroundTestInput(rex::Runtime* runtime) {
   rex::input::capture_runtime.store(runtime);
   REXLOG_INFO("Internal test controller enabled; OS keyboard/mouse are not injected");
 }
-

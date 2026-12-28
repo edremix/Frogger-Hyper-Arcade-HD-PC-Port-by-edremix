@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 /* Between rl_achievements.c and rl_ra.c. Not part of the public API. */
 #ifndef RL_INTERNAL_H
 #define RL_INTERNAL_H
@@ -18,4 +17,3 @@ void rl__ra_frame(void);
 void rl__ra_shutdown(void);
 
 #endif
-

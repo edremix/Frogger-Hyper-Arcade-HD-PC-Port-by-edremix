@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 /* rl-achievements, SDK format version 1. Recomp Achievements License 1.0, see LICENSE. */
 #include "rl_achievements.h"
 #include "rl_internal.h"
@@ -892,4 +891,3 @@ void rl_ach_shutdown(void) {
   g.ready = 0;
   g.rules = 0;
 }
-

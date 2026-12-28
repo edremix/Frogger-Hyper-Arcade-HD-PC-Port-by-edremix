@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_VALUE_H
 #define RC_RUNTIME_VALUE_H
 
@@ -122,4 +121,3 @@ void rc_update_values(struct rc_value_t* values, struct rc_eval_state_t* eval_st
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_VALUE_H */
-

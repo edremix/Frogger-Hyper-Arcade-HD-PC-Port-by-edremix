@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_util.h"
 
 #include "rc_compat.h"
@@ -210,4 +209,3 @@ const char* rc_error_str(int ret)
     default: return "Unknown error";
   }
 }
-

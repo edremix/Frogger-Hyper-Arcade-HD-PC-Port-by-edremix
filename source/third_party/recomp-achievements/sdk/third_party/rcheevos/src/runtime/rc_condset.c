@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_condset.h"
 
 #include "rc_alloc.h"
@@ -805,4 +804,3 @@ rc_condset_t* rc_alloc_condset(uint32_t num_conditions, rc_parse_state_t* parse)
 
   return (rc_condset_t*)&condset_with_conditions->condset;
 }
-

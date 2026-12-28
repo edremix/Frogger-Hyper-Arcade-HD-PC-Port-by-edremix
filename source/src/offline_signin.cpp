@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Keep Unity's sign-in bookkeeping, but omit the console-only sign-in-change
 // dialog in the offline Windows port. Do not suppress unrelated dialogs.
 #include "generated/default/FroggerRecomp_init.h"
@@ -36,4 +35,3 @@ REX_EXTERN(sub_82407480) {
   }
   __imp__sub_82407480(ctx, base);
 }
-

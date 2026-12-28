@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_HASH_H
 #define RC_HASH_H
 
@@ -199,4 +198,3 @@ RC_EXPORT int RC_CCONV rc_hash_generate_from_file(char hash[33], uint32_t consol
 RC_END_C_DECLS
 
 #endif /* RC_HASH_H */
-

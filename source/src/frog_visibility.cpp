@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Opt-in diagnostics for original managed frog visibility/respawn methods.
 #include "generated/Assembly_CSharp_dll/FroggerRecomp_init.h"
 #include <rex/logging.h>
@@ -209,4 +208,3 @@ REX_EXTERN(sub_8810E844) {
     REXLOG_INFO("FROG_RENDERER lr={:08X} object={:08X} instance={:08X} requested={} actual={}",caller,object,REX_LOAD_U32(object+8),requested,probe.r3.u32);
   }
 }
-

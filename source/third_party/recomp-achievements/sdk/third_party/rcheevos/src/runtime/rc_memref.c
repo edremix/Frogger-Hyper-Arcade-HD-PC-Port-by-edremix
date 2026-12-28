@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_memref.h"
 
 #include "rc_alloc.h"
@@ -895,4 +894,3 @@ void rc_update_memref_values(rc_memrefs_t* memrefs, rc_eval_state_t* eval_state)
     } while (modified_memref_list);
   }
 }
-

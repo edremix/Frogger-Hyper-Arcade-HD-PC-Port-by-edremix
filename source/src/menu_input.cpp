@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "generated/Assembly_CSharp_dll/FroggerRecomp_init.h"
 #include <rex/logging.h>
 #include <cstdlib>
@@ -47,4 +46,3 @@ REX_EXTERN(sub_880D09B0) {
   if(MenuTrace())REXLOG_INFO("SETTINGS_BACK object={:08X} menu={:08X}",ctx.r3.u32,REX_LOAD_U32(ctx.r3.u32+36));
   __imp__sub_880D09B0(ctx,base);
 }
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_external.h"
 
 #include "rc_client_external_versions.h"
@@ -400,4 +399,3 @@ rc_client_leaderboard_list_t* rc_client_external_convert_v1_leaderboard_list(con
 }
 
 #endif /* RC_CLIENT_SUPPORTS_EXTERNAL */
-

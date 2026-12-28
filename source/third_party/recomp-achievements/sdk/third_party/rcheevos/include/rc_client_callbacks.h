@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_CALLBACKS_H
 #define RC_CLIENT_CALLBACKS_H
 
@@ -48,4 +47,3 @@ typedef rc_clock_t(RC_CCONV* rc_get_time_millisecs_func_t)(const struct rc_clien
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_CALLBACKS_H */
-

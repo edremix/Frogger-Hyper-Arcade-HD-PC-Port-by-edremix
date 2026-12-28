@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #if !defined(RC_NO_THREADS) && !defined(_WIN32) && !defined(GEKKO) && !defined(__3DS__) && !defined(_3DS) && !defined(VITA) && !defined(WIIU) && !defined(__SWITCH__) && !defined(__PSL1GHT__) && !defined(__APPLE__) && (!defined(_XOPEN_SOURCE) || (_XOPEN_SOURCE - 0) < 500)
 /* We'll want to use pthread_mutexattr_settype/PTHREAD_MUTEX_RECURSIVE, but glibc only conditionally exposes pthread_mutexattr_settype and PTHREAD_MUTEX_RECURSIVE depending on feature flags
  * Defining _XOPEN_SOURCE must be done at the top of the source file, before including any headers
@@ -354,4 +353,3 @@ void rc_mutex_unlock(rc_mutex_t* mutex)
 
 #endif
 #endif /* RC_NO_THREADS */
-

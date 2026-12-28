@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_lboard.h"
 
 #include "rc_alloc.h"
@@ -327,4 +326,3 @@ void rc_reset_lboard(rc_lboard_t* self) {
 
   rc_reset_value(&self->value);
 }
-

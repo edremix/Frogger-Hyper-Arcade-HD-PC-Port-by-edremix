@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // ReXGlue 0.10.1 places each guest function table immediately after its XEX.
 // Frogger's 13 AOT XEX files are packed more closely than those tables permit.
 // Route table storage into a separate, validated portion of the XEX heap.
@@ -94,4 +93,3 @@ void InstallPackedModuleTableFix() {
   installed=true;
   REXLOG_INFO("Installed ReXGlue 0.10.1 packed-module table compatibility fix");
 }
-

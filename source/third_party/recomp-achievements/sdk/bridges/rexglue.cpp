@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Bridge for ReXGlue SDK (Xbox 360). Draft for a pull request to rexglue/rexglue-sdk.
 // ReXGlue already catches XGIUserWriteAchievements and keeps its own unlock list
 // (AchievementManager, since June 2026). This forwards each new unlock to RecompLauncher
@@ -32,4 +31,3 @@ void KernelState::UnlockAchievement(uint32_t id) {
 //
 // When the game opens its save (xeXamContentCreate on a savegame content type):
 //   rl_ach_save_loaded();
-

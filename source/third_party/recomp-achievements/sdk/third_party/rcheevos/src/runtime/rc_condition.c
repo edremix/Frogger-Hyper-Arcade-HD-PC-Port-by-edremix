@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_condition.h"
 
 #include "rc_alloc.h"
@@ -821,4 +820,3 @@ void rc_evaluate_condition_value(rc_typed_value_t* value, rc_condition_t* self, 
 
   rc_typed_value_combine(value, &amount, self->oper);
 }
-

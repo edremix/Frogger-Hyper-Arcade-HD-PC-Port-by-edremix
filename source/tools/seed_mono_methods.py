@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Recover Mono AOT entries from a decoded image using its actual PPC prolog.
 
 Only accepts mflr r0; std r0,16(r1); stdu r1,-N(r1), with a negative,
@@ -83,4 +82,3 @@ for module in manifest['modules']:
     print(name,len(trampolines),'verified specific trampoline slots added')
     verified[dirname]=[f'{a:08X}' for a in entries]
 (root/'analysis'/'verified-mono-entries.json').write_text(json.dumps(verified,indent=2))
-

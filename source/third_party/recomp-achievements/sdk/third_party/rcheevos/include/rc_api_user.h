@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_API_USER_H
 #define RC_API_USER_H
 
@@ -265,4 +264,3 @@ RC_EXPORT void RC_CCONV rc_api_destroy_fetch_all_user_progress_response(rc_api_f
 RC_END_C_DECLS
 
 #endif /* RC_API_H */
-

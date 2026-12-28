@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_MODIFIED_MEMREFS_H
 #define RC_RUNTIME_MODIFIED_MEMREFS_H
 
@@ -123,4 +122,3 @@ uint32_t rc_memrefs_count_modified_memrefs(const struct rc_memrefs_t* memrefs);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_MODIFIED_MEMREFS_H */
-

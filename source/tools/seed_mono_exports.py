@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Recover original Mono assembler entry addresses from XEX export ordinals."""
 import pathlib,re,json,tomllib
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -43,4 +42,3 @@ for module in manifest['modules']:
     result[dirname]=exports
     print(name,added,'exported assembler entries added')
 (root/'analysis'/'mono-exports.json').write_text(json.dumps(result,indent=2))
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 @echo off
 setlocal
 cd /d "%~dp0.."
@@ -17,4 +16,3 @@ if not exist "assets\Media\Managed\Assembly-CSharp.dll.xex" (
 set "FROGGER_DUMP_MODULES=1"
 "bin\FroggerRecomp.exe"
 exit /b %errorlevel%
-

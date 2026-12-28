@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_H
 #define RC_RUNTIME_H
 
@@ -143,4 +142,3 @@ RC_EXPORT int RC_CCONV rc_runtime_deserialize_progress_sized(rc_runtime_t* runti
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_H */
-

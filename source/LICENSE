@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 MIT License
 
 Copyright (c) 2026 edremix
@@ -24,4 +23,3 @@ SOFTWARE.
 This license applies only to original project-specific source files. It does
 not cover Frogger game code or assets, generated recompilation output, ReXGlue,
 or third-party dependencies, which retain their own rights and licenses.
-

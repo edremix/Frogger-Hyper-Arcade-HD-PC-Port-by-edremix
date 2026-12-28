@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 using System;
 using System.IO;
 using System.Text;
@@ -154,4 +153,3 @@ partial class RomIntegrator {
     }
 #endif
 }
-

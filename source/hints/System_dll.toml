@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Function entry seeds from codegen validation.
 [functions.0x88A46CB0]
 [functions.0x88A4B570]
@@ -26986,4 +26985,3 @@ labels = [0x88C5B848, 0x88C5B828, 0x88C5B850, 0x88C5B858, 0x88C5B870, 0x88C5B8B4
 address = 0x88C65F2C
 register = 3
 labels = [0x88C65F30, 0x88C65F40, 0x88C65F50, 0x88C65F60, 0x88C65F70, 0x88C65F80, 0x88C65F90, 0x88C65FA0, 0x88C65FB0, 0x88C65FC0]
-

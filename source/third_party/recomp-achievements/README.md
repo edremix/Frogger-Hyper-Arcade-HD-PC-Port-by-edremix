@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Recomp Achievements
 
 Achievements for recompiled games. Players earn them as they play in [RecompLauncher](https://recomplauncher.com), master whole games, and climb the leaderboards. It's in alpha right now, with testers: [recomplauncher.com/achievements](https://recomplauncher.com/achievements).
@@ -95,4 +94,3 @@ Ask its developer. It's free, it's a small change for most recomps, and most dev
 Free for any game: use it, change it, ship it, paid or free. Open-source games (GPL and others) can use it under their own license. Launchers and front-ends need our written permission first. If you'd like Recomp Achievements in yours, open an issue or write to info@recompstore.com. The full terms are in [LICENSE](LICENSE). rcheevos (from RetroAchievements) and cJSON are included under their own MIT licenses.
 
 Part of [RecompLauncher](https://recomplauncher.com). See also the [RecompLauncher SDK](https://github.com/elripalda/RecompLauncher-SDK).
-

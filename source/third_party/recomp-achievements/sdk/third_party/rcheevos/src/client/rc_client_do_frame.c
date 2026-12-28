@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_do_frame.h"
 
 #include "rc_client_async.h"
@@ -1905,4 +1904,3 @@ int rc_client_deserialize_progress_sized(rc_client_t* client, const uint8_t* ser
 
   return result;
 }
-

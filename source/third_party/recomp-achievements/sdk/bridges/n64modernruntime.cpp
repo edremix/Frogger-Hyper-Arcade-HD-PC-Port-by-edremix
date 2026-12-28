@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 // Bridge for N64ModernRuntime (N64Recomp). Draft for a pull request.
 // Memory lists use RDRAM offsets (0x000000 to 0x7FFFFF), the same addresses N64
 // emulators and decomp symbol maps use. N64Recomp keeps RDRAM word-swapped:
@@ -34,4 +33,3 @@ static uint32_t read_rdram(uint32_t address, uint8_t* buffer, uint32_t num_bytes
 //   rl_ra_load_game_data(rom.data(), rom.size());     // the player's original ROM, as they gave it
 // Your settings screen calls rl_ra_login(user, password) and rl_ra_logout(), and shows RL_RA_CREDIT.
 // While the game is paused (no VI), call rl_ra_idle() about once a second.
-

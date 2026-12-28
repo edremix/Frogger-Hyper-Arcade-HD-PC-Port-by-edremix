@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Restore omitted Mono PLT bodies only when all six original opcodes match.
 
 These are GOT-based tail dispatches, not no-op methods. No managed target is
@@ -64,4 +63,3 @@ def repair(root):
 
 if __name__ == '__main__':
     repair(Path(__file__).resolve().parents[1])
-

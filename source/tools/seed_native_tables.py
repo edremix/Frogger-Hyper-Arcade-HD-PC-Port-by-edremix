@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Recover native callbacks from contiguous code-pointer tables in PE data.
 
 Only scans .rdata and .data, requires at least three adjacent aligned pointers
@@ -42,4 +41,3 @@ if seeds:
     hint.write_text(text)
 (root/'analysis/native-table-entries.json').write_text(json.dumps(tables,indent=2))
 print(len(seeds),'native callback entries added from',len(tables),'tables')
-

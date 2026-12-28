@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #define Brand "Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix"
 #define WithROM 0
 #define Edition "Without ROM"
@@ -204,6 +203,5 @@ begin
   if RomFolder.Values[0] <> '' then SourceKind.SelectedValueIndex := 1;
 #endif
 end;
-
 
 

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "generated/default/FroggerRecomp_init.h"
 #include <windows.h>
 #include <string>
@@ -101,4 +100,3 @@ REX_EXTERN(sub_82966B68) {
       GuestText(base, ctx.r29.u32 - 556));
   __imp__sub_82966B68(ctx, base);
 }
-

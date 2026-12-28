@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 param([Parameter(Mandatory)][string]$Compiler,[string]$Python='python')
 $ErrorActionPreference='Stop'
 $root=Split-Path (Split-Path $PSScriptRoot)
@@ -23,7 +22,6 @@ try {
  $lines | Set-Content -LiteralPath (Join-Path $output 'SHA256SUMS.txt') -Encoding ascii
  Write-Output ('ROM-free installer built in '+$output)
 } finally {Pop-Location}
-
 
 
 

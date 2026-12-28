@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_EXTERNAL_CONVERSIONS_H
 #define RC_CLIENT_EXTERNAL_CONVERSIONS_H
 
@@ -233,4 +232,3 @@ typedef struct v5_rc_client_user_game_summary_t {
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_EXTERNAL_CONVERSIONS_H */
-

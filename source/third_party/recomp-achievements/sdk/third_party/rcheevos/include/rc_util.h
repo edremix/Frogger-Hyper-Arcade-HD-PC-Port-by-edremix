@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_UTIL_H
 #define RC_UTIL_H
 
@@ -50,4 +49,3 @@ void rc_format_md5(char checksum[33], const uint8_t digest[16]);
 RC_END_C_DECLS
 
 #endif /* RC_UTIL_H */
-

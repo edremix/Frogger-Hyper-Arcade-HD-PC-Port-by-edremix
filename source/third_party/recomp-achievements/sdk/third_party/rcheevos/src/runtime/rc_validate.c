@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_validate.h"
 
 #include "rc_condition.h"
@@ -1434,4 +1433,3 @@ int rc_validate_trigger_for_console(const rc_trigger_t* trigger, char result[], 
 
   return 1;
 }
-

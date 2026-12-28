@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_SERVER_H
 #define RC_CLIENT_SERVER_H
 
@@ -62,4 +61,3 @@ int rc_client_get_image_url(char buffer[], size_t buffer_size, int image_type, c
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_SERVER_H */
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_EVAL_STATE_H
 #define RC_RUNTIME_EVAL_STATE_H
 
@@ -108,4 +107,3 @@ void rc_init_eval_state(struct rc_eval_state_t* eval_state, rc_read_memory_func_
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_EVAL_STATE_H */
-

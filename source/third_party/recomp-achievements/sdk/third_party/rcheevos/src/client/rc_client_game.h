@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_GAME_H
 #define RC_CLIENT_GAME_H
 
@@ -349,4 +348,3 @@ void rc_client_add_game_hash(rc_client_t* client, const char* hash, uint32_t gam
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_GAME_H */
-

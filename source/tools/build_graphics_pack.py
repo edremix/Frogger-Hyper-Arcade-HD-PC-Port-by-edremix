@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Build a separate Xbox/Unity 3.4 asset root; never rewrite original assets.
 
 Dependency: UnityPy 1.25.4 in work/unity-libs. Old v8 files use absolute object
@@ -287,5 +286,4 @@ if __name__ == '__main__':
         if DEST.resolve().parent!=ROOT.resolve() or not DEST.name.startswith('assets-enhanced'):
             raise ValueError('Destination must be a separate directory within the project')
     Pack().build()
-
 

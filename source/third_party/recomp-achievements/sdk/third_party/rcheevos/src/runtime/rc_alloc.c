@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_alloc.h"
 
 #include "rc_error.h"
@@ -424,4 +423,3 @@ void rc_init_eval_state(rc_eval_state_t* eval_state, rc_read_memory_func_t read_
   eval_state->read_memory = read_memory;
   eval_state->read_memory_userdata = ud;
 }
-

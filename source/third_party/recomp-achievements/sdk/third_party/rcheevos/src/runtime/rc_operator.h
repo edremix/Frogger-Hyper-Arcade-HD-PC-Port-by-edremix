@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_OPERATOR_H
 #define RC_RUNTIME_OPERATOR_H
 
@@ -45,4 +44,3 @@ int rc_operator_is_modifying(int oper);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_CONDITION_H */
-

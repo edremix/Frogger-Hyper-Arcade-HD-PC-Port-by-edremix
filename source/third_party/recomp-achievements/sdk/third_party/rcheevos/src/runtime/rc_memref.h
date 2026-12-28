@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_MEMREF_H
 #define RC_RUNTIME_MEMREF_H
 
@@ -139,4 +138,3 @@ void rc_transform_memref_value(struct rc_typed_value_t* value, uint8_t size);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_MEMREF_H */
-

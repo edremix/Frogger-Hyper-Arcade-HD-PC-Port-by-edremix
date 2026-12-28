@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 using System;
 using System.IO;
 using System.Text;
@@ -97,4 +96,3 @@ static class RecompSupport {
         using(var process=Process.Start(start)){process.WaitForExit();return process.ExitCode;}
     }
 }
-

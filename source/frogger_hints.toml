@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 [functions.0x826CFB88]
 [functions.0x826CFB68]
 [functions.0x826CFB90]
@@ -323,5 +322,4 @@ end = 0x8269AD34
 # Reached native Mono callback: mr r3,r5; tail branch to 8297B6A8.
 [functions.0x824F6FB0]
 size = 8
-
 

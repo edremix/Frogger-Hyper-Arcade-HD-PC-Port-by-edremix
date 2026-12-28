@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 @echo off
 setlocal
 cd /d "%~dp0.."
@@ -6,4 +5,3 @@ cd /d "%~dp0.."
 if errorlevel 1 exit /b 1
 copy /y launcher\Frogger-Launcher.exe.config Frogger-Launcher.exe.config >nul
 exit /b %errorlevel%
-

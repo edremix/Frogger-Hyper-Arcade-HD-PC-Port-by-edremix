@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_hash_internal.h"
 
 #ifndef RC_HASH_NO_ROM
@@ -526,4 +525,3 @@ int rc_hash_snes(char hash[33], const rc_hash_iterator_t* iterator)
 }
 
 #endif /* RC_HASH_NO_ROM */
-

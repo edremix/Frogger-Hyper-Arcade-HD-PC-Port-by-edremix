@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_operand.h"
 
 #include "rc_error.h"
@@ -561,4 +560,3 @@ void rc_evaluate_operand(rc_typed_value_t* result, const rc_operand_t* self, rc_
   if (result->type == RC_VALUE_TYPE_UNSIGNED)
     result->value.u32 = rc_transform_operand_value(result->value.u32, self);
 }
-

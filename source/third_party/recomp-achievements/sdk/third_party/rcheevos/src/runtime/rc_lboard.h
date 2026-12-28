@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_LBOARD_H
 #define RC_RUNTIME_LBOARD_H
 
@@ -104,4 +103,3 @@ void rc_reset_lboard(struct rc_lboard_t* lboard);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_LBOARD_H */
-

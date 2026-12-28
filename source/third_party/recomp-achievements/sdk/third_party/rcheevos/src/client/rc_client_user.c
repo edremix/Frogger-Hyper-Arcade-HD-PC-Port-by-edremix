@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_async.h"
 #include "rc_client_load.h"
 #include "rc_client_internal.h"
@@ -272,4 +271,3 @@ int rc_client_user_get_image_url(const rc_client_user_t* user, char buffer[], si
 
   return rc_client_get_image_url(buffer, buffer_size, RC_IMAGE_TYPE_USER, user->display_name);
 }
-

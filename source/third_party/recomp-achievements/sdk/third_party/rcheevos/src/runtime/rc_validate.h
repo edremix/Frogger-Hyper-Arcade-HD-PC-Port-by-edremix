@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_VALIDATE_H
 #define RC_RUNTIME_VALIDATE_H
 
@@ -36,4 +35,3 @@ int rc_validate_memrefs_for_console(const struct rc_memrefs_t* memrefs, char res
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_VALIDATE_H */
-

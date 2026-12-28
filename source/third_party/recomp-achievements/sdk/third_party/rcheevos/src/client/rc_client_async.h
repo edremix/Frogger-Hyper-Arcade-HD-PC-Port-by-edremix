@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_ASYNC_H
 #define RC_CLIENT_ASYNC_H
 
@@ -73,4 +72,3 @@ int rc_client_async_handle_valid(struct rc_client_t* client, struct rc_client_as
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_ASYNC_H */
-

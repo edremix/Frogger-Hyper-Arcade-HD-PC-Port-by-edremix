@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Expose the byte-verified Xbox backbuffer constants to PC display profiles."""
 from pathlib import Path
 import re
@@ -31,4 +30,3 @@ def repair(root):
 
 if __name__ == '__main__':
     repair(Path(__file__).resolve().parents[1])
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Check the relocated tables against the actual generated module layouts."""
 import pathlib,re
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -24,4 +23,3 @@ for a,b in zip(sorted(images),sorted(images)[1:]):
 assert count==14, f'Expected entrypoint plus 13 DLLs, found {count}'
 assert begin+used<=end, 'Function tables exceed reserved pool'
 print(f'{count} module layouts validated; tables end at 0x{begin+used:08X}, pool limit 0x{end:08X}.')
-

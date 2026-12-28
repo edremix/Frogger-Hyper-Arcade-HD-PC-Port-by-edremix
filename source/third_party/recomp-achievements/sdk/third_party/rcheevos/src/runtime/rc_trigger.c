@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_trigger.h"
 
 #include "rc_alloc.h"
@@ -355,4 +354,3 @@ void rc_reset_trigger(rc_trigger_t* self) {
 
   self->has_hits = 0;
 }
-

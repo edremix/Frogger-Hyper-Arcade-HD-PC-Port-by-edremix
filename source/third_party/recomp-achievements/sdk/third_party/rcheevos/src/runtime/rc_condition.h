@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_CONDITION_H
 #define RC_RUNTIME_CONDITION_H
 
@@ -132,4 +131,3 @@ void rc_condition_update_parse_state(struct rc_condition_t* condition, struct rc
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_CONDITION_H */
-

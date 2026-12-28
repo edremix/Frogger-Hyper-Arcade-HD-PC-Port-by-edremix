@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_FORMAT_H
 #define RC_RUNTIME_FORMAT_H
 
@@ -70,4 +69,3 @@ int rc_format_typed_value(char buffer[], size_t buffer_size, const struct rc_typ
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_FORMAT_H */
-

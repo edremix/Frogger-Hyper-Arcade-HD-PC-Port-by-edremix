@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_RICHPRESENCE_H
 #define RC_RUNTIME_RICHPRESENCE_H
 
@@ -160,4 +159,3 @@ void rc_reset_richpresence_triggers(struct rc_richpresence_t* self);
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_TYPES_H */
-

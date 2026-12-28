@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Decode CR-only PowerPC conditional branches (BO ignores CTR).
 
 LK updates LR to PC+4 regardless of the branch condition. See IBM PowerPC
@@ -27,4 +26,3 @@ def direct_branch(data,base,address):
     displacement=word&0x3fffffc
     if displacement&0x2000000:displacement-=0x4000000
     return ((displacement if word&2 else address+displacement)&0xffffffff,bool(word&1))
-

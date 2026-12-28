@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_async.h"
 #include "rc_client_do_frame.h"
 #include "rc_client_game.h"
@@ -621,4 +620,3 @@ size_t rc_client_get_user_agent_clause(rc_client_t* client, char buffer[], size_
   buffer[buffer_size - 1] = '\0';
   return result;
 }
-

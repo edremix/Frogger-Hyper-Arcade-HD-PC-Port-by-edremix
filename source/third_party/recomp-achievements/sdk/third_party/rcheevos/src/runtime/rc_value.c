@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_value.h"
 
 #include "rc_alloc.h"
@@ -543,4 +542,3 @@ void rc_reset_values(rc_value_t* values) {
   for (; value; value = value->next)
     rc_reset_value(value);
 }
-

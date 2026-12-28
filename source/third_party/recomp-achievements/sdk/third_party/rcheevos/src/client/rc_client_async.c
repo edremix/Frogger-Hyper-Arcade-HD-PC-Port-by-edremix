@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_async.h"
 
 #include "rc_client_internal.h"
@@ -90,4 +89,3 @@ int rc_client_async_handle_valid(struct rc_client_t* client, struct rc_client_as
 
   return valid;
 }
-

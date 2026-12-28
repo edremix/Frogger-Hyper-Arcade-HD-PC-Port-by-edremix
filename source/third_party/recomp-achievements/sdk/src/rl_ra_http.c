@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 /* Built-in internet requests for the RetroAchievements part. Recomp Achievements License 1.0, see LICENSE.
  * Windows: WinHTTP (part of Windows). Linux and macOS: the system's libcurl, loaded at run time so
  * the game needs nothing extra to build or start. Each request runs on its own short-lived thread
@@ -311,4 +310,3 @@ void rl__ra_http_builtin(const char* url, const char* post_data, const char* con
 }
 
 #endif /* RL_ACH_WITH_RA */
-

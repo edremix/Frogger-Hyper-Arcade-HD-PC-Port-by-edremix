@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 cmake_minimum_required(VERSION 3.16)
 project(rl_achievements C)
 
@@ -71,4 +70,3 @@ if(RL_ACH_TESTS)
     target_link_libraries(ra_check rl_achievements)
   endif()
 endif()
-

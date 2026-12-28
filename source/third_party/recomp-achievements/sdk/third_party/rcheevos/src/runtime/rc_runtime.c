@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_runtime.h"
 
 #include "rc_alloc.h"
@@ -963,4 +962,3 @@ void rc_runtime_validate_addresses(rc_runtime_t* self, rc_runtime_event_handler_
     }
   }
 }
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_EXPORT_H
 #define RC_EXPORT_H
 
@@ -99,4 +98,3 @@ Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' 
 #endif
 
 #endif /* RC_EXPORT_H */
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Building from source
 
 ## Scope
@@ -76,4 +75,3 @@ For a local portable ZIP, run `python source/tools/package_recomplauncher.py`. T
 ## License boundaries
 
 `source/LICENSE` applies to original project-specific source. RecompAchievements and its dependencies keep their own notices. The Xbox 360 game, assets, ReXGlue SDK and generated game code have separate rights. This repository publishes generators and build logic, never their private game-derived outputs.
-

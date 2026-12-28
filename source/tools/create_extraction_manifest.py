@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Create a local extraction manifest from a user's already extracted game folder."""
 from pathlib import Path
 import hashlib, json, sys
@@ -15,4 +14,3 @@ for path in sorted(root.rglob("*")):
         files.append({"path": path.relative_to(root).as_posix(), "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
 out.write_text(json.dumps({"magic": "LOCAL", "header_size": 0, "files": files}, indent=2), encoding="utf-8")
 print(f"Wrote local metadata for {len(files)} files to {out}; no game bytes were copied by this command.")
-

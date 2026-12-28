@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 from pathlib import Path
 import gzip,hashlib,json,shutil,struct,sys
 ROOT=Path(__file__).resolve().parents[2]
@@ -45,6 +44,5 @@ shutil.copy2(ROOT/'assets-enhanced/graphics-pack.json',OUT/'graphics-pack.json')
 shutil.copy2(WORK/'RomIntegrator.exe',OUT/'RomIntegrator.exe')
 shutil.copy2(ROOT/'installer/RomIntegrator.exe.config',OUT/'RomIntegrator.exe.config')
 print(f'{len(original)} verified original files; {patch_count} HD delta patches; {sum(f.stat().st_size for f in OUT.iterdir())/1024**2:.1f} MiB support payload',flush=True)
-
 
 

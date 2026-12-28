@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Import only actual original table targets recorded by the diagnostic build."""
 import pathlib,re,json,sys,tomllib
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -22,4 +21,3 @@ for log in sys.argv[1:]:
             existing.add(record['address'])
             print(module,f'{record["address"]:08X}',len(addresses),'original targets imported')
         if text!=hint.read_text():hint.write_text(text)
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Verify the pinned Xbox dialog call site used by the offline sign-in hook."""
 from pathlib import Path
 import hashlib
@@ -19,4 +18,3 @@ for site in [0x82405BD0,0x82405C40]:
     assert site+(ins & 0x03FFFFFC)==0x82407480
 assert '__imp__sub_82407480(ctx, base)' in hook
 print('Verified original sign-in handler, dialog call and unrelated-dialog fallback')
-

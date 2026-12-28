@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_COMPAT_H
 #define RC_COMPAT_H
 
@@ -142,4 +141,3 @@ RC_BEGIN_C_DECLS
 RC_END_C_DECLS
 
 #endif /* RC_COMPAT_H */
-

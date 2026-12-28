@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_ALLOC_H
 #define RC_ALLOC_H
 
@@ -93,4 +92,3 @@ const char* rc_alloc_str(struct rc_parse_state_t* parse, const char* text, size_
 RC_END_C_DECLS
 
 #endif /* RC_ALLOC_H */
-

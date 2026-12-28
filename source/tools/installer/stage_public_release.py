@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Stage a local complete ROM-free release. This script does not upload it."""
 from pathlib import Path
 import hashlib, os, shutil
@@ -22,4 +21,3 @@ files = sorted(p for p in stage.iterdir() if p.is_file())
 assert not any("With-ROM" in p.name for p in files)
 (stage / "SHA256SUMS.txt").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+p.name+"\n" for p in files), encoding="ascii")
 print(f"Staged complete local ROM-free release at {stage}; no upload performed.")
-

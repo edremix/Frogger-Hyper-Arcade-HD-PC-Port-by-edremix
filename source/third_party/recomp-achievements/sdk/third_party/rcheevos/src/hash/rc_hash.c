@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_hash.h"
 
 #include "rc_hash_internal.h"
@@ -1449,4 +1448,3 @@ int rc_hash_generate_from_file(char hash[33], uint32_t console_id, const char* p
 
   return result;
 }
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_async.h"
 #include "rc_client_game.h"
 #include "rc_client_internal.h"
@@ -1752,4 +1751,3 @@ void rc_client_get_user_subset_summary(const rc_client_t* client, uint32_t subse
     }
   }
 }
-

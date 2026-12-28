@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Emit overflow-reporting PPC division from the original XO-form word.
 
 Matches the SDK's deterministic zero result for undefined division cases,
@@ -24,4 +23,3 @@ def division(data,base,address,mnemonic):
             f'\tconst bool overflow = {overflow};\n'
             '\tctx.xer.ov = overflow; ctx.xer.so |= overflow;\n'
             f'\tctx.r{target}.u64 = overflow ? 0 : {cast}(dividend / divisor);'+record+'\n\t}')
-

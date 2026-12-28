@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_api_user.h"
 
 #include "rc_api_common.h"
@@ -496,4 +495,3 @@ void rc_api_destroy_fetch_all_user_progress_response(rc_api_fetch_all_user_progr
 {
   rc_buffer_destroy(&response->response.buffer);
 }
-

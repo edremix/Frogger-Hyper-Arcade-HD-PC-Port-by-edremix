@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 /*
  * RetroAchievements for recomps, part of rl-achievements.
  * Recomp Achievements License 1.0 (see LICENSE). Uses rcheevos (MIT) from RetroAchievements.org.
@@ -202,4 +201,3 @@ void rl_ra_shutdown(void);
 #endif
 
 #endif
-

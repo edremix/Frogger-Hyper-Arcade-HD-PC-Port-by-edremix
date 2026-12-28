@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 import pathlib,json
 root=pathlib.Path(__file__).resolve().parents[1]
 records=json.loads((root/'analysis/mono-switch-sites.json').read_text())
@@ -12,4 +11,3 @@ for address,values in expected.items():
     record=by_address[address]
     assert (record['index'],record['count'],record['slot'])==values
 print('7 independently inspected switch sites validated, including copied and repeatedly loaded indices.')
-

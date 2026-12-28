@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Keep VMX pack input immutable when source and destination alias.
 
 ReXGlue 0.10.1 emits sequential half-word writes for FLOAT16_4. Those
@@ -37,4 +36,3 @@ def repair(root):
 if __name__ == '__main__':
     from pathlib import Path
     repair(Path(__file__).resolve().parents[1])
-

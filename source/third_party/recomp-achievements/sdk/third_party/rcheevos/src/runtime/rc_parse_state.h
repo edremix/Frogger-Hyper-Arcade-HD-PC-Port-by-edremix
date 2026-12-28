@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_PARSE_STATE_H
 #define RC_RUNTIME_PARSE_STATE_H
 
@@ -144,4 +143,3 @@ void rc_preparse_copy_memrefs(struct rc_parse_state_t* parse, const struct rc_me
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_PARSE_STATE_H */
-

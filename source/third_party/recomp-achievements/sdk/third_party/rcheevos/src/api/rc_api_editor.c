@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_api_editor.h"
 #include "rc_api_common.h"
 #include "rc_api_runtime.h"
@@ -740,4 +739,3 @@ int rc_api_process_add_game_hash_server_response(rc_api_add_game_hash_response_t
 void rc_api_destroy_add_game_hash_response(rc_api_add_game_hash_response_t* response) {
   rc_buffer_destroy(&response->response.buffer);
 }
-

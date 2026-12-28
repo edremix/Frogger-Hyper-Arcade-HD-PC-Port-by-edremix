@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_RUNTIME_OPERAND_H
 #define RC_RUNTIME_OPERAND_H
 
@@ -121,4 +120,3 @@ int rc_operands_are_equal(const struct rc_operand_t* left, const struct rc_opera
 RC_END_C_DECLS
 
 #endif /* RC_RUNTIME_OPERAND_H */
-

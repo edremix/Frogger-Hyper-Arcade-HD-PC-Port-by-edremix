@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Function entry seeds from codegen validation.
 [functions.0x89312470]
 [functions.0x893125C0]
@@ -537,4 +536,3 @@ share_registers = true
 share_registers = true
 [functions.0x89318BBC]
 share_registers = true
-

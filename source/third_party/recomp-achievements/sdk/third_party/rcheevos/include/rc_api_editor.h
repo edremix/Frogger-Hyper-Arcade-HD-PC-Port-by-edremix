@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_API_EDITOR_H
 #define RC_API_EDITOR_H
 
@@ -346,4 +345,3 @@ RC_EXPORT void RC_CCONV rc_api_destroy_add_game_hash_response(rc_api_add_game_ha
 RC_END_C_DECLS
 
 #endif /* RC_EDITOR_H */
-

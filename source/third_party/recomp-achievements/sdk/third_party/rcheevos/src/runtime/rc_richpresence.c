@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_richpresence.h"
 
 #include "rc_alloc.h"
@@ -1000,4 +999,3 @@ void rc_reset_richpresence(rc_richpresence_t* self) {
   rc_reset_richpresence_triggers(self);
   rc_reset_values(self->values);
 }
-

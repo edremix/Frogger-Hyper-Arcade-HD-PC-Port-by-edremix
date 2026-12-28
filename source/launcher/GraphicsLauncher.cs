@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 using System;
 using System.Diagnostics;
 using System.Drawing;
@@ -150,4 +149,3 @@ class GraphicsLauncher : Form {
         Application.EnableVisualStyles();Application.Run(new GraphicsLauncher());return 0;
     }
 }
-

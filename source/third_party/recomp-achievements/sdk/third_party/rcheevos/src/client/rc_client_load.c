@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_client_load.h"
 
 #include "rc_client_async.h"
@@ -1877,4 +1876,3 @@ rc_client_async_handle_t* rc_client_begin_change_media(rc_client_t* client, cons
   game_hash = rc_client_find_game_hash(client, hash);
   return rc_client_begin_change_media_internal(client, game, game_hash, callback, callback_userdata);
 }
-

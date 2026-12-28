@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_api_common.h"
 #include "rc_api_request.h"
 #include "rc_api_runtime.h"
@@ -1641,4 +1640,3 @@ const char* rc_api_build_avatar_url(rc_buffer_t* buffer, uint32_t image_type, co
 
   return NULL;
 }
-

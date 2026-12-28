@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Build a local complete ROM-free portable ZIP; never includes game data."""
 from pathlib import Path
 import hashlib, json, os, zipfile
@@ -26,4 +25,3 @@ with zipfile.ZipFile(archive) as z:
 digest = hashlib.sha256(archive.read_bytes()).hexdigest()
 archive.with_suffix(".zip.sha256").write_text(digest + "  " + name + "\n", encoding="ascii")
 print(f"ROM-free portable package built locally: {archive}\nSHA256 {digest}", flush=True)
-

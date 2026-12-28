@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_LOAD_H
 #define RC_CLIENT_LOAD_H
 
@@ -98,4 +97,3 @@ void rc_client_load_unknown_game(struct rc_client_t* client, const char* hash);
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_USER_H */
-

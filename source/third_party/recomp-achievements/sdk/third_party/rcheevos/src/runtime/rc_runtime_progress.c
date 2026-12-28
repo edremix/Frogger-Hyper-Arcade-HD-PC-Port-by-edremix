@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #include "rc_runtime.h"
 
 #include "rc_condition.h"
@@ -1146,4 +1145,3 @@ int rc_runtime_deserialize_progress_sized(rc_runtime_t* runtime, const uint8_t* 
 
   return progress.result;
 }
-

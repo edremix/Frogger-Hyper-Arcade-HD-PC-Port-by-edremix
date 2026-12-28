@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_CLIENT_RAINTEGRATION_H
 #define RC_CLIENT_RAINTEGRATION_H
 
@@ -102,4 +101,3 @@ RC_EXPORT int RC_CCONV rc_client_raintegration_get_achievement_state(const struc
 RC_END_C_DECLS
 
 #endif /* RC_CLIENT_RAINTEGRATION_H */
-

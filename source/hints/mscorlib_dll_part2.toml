@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 [functions.0x887CB5C4]
 share_registers = true
 [functions.0x887CB5FC]
@@ -28815,4 +28814,3 @@ labels = [0x88643820, 0x88643830, 0x88643848, 0x88643860, 0x88643878, 0x88643890
 address = 0x88643C58
 register = 3
 labels = [0x88643C60, 0x88643C70, 0x88643CD0, 0x88643C88, 0x88643CA0, 0x88643CB8]
-

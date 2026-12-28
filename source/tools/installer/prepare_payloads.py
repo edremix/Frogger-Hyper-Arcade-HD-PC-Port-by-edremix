@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Prepare only a local ROM-free installer payload. Never copies game assets."""
 from pathlib import Path
 import json, os, shutil
@@ -54,5 +53,4 @@ if sdk_root:
 if any((STAGE / name).exists() for name in ("game-data", "assets", "assets-enhanced")):
     raise SystemExit("Refusing payload staging that contains original game data")
 print(f"Prepared local ROM-free installer payload: {COMMON}", flush=True)
-
 

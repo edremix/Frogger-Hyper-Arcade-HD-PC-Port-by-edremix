@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Repair verified ReXGlue 0.10.1 translation gaps used by this Mono AOT game.
 
 Handles PC capture, validated local labels/calls, CR-linked branches, original
@@ -197,4 +196,3 @@ from fix_display_dimensions import repair as repair_display_dimensions
 repair_display_dimensions(root)
 from fix_save_diagnostic import repair as repair_save_diagnostic
 repair_save_diagnostic(root)
-

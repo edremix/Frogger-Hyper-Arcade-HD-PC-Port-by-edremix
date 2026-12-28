@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Preserve entry aliases lost when ReXGlue merges inline-literal code islands."""
 import re
 from collections import Counter
@@ -78,4 +77,3 @@ def repair(root):
                 text+='\n'+declarations+'\n'
             if header.read_text()!=text:header.write_text(text)
         print(folder.name,len(targets),'byte-verified merged entry aliases restored')
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #ifndef RC_API_COMMON_H
 #define RC_API_COMMON_H
 
@@ -94,4 +93,3 @@ const char* rc_api_build_avatar_url(rc_buffer_t* buffer, uint32_t image_type, co
 RC_END_C_DECLS
 
 #endif /* RC_API_COMMON_H */
-

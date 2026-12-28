@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 /*
  * rl-achievements: Recomp Achievements for RecompLauncher. SDK format version 1.
  * Recomp Achievements License 1.0 (see LICENSE): free for any game. Uses rcheevos (MIT) for memory rules.
@@ -109,4 +108,3 @@ void rl_ach_shutdown(void);
 #endif
 
 #endif
-

@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Use original CTR targets when Mono's dispatcher overwrites the index register."""
 import json,re
 
@@ -27,4 +26,3 @@ def repair(root):
         updated=pattern.sub(fix,original)
         if updated!=original:file.write_text(updated)
     print(changed,'Mono switches repaired using their original CTR target')
-

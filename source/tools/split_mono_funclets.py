@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 """Describe original out-of-line finally bodies separately from their owner."""
 import pathlib,json,re,tomllib
 from ppc_branches import direct_branch
@@ -37,4 +36,3 @@ for record in json.loads((root/'analysis/mono-method-extents.json').read_text())
         text+=f'\n# Continuation after original callable finally body.\n[functions.0x{start:08X}]\nparent = 0x{owner:08X}\nend = 0x{limit:08X}\nshare_registers = true\n'
     hint.write_text(text)
     print(module,f'{owner:08X}',len(chunks),'finally continuations separated')
-

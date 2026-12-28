@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 module rcheevos {
     umbrella header "rcheevos.h"
     
@@ -69,4 +68,3 @@ module rcheevos {
     export *
     module * { export * }
 }
-
