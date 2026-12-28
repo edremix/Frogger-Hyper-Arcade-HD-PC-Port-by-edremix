@@ -1,3 +1,30 @@
+RecompAchievements source provenance
+
 Upstream: https://github.com/elripalda/RecompAchievements
-Commit: e4646fba61fe46442ccbc87c1690a74dd9b73de5
-RetroAchievements client disabled; native Xbox 360 integration only.
+Full upstream commit: e4646fba61fe46442ccbc87c1690a74dd9b73de5
+
+The 98 upstream files included under source/third_party/recomp-achievements
+were compared by Git blob SHA to this commit and are byte-identical. No local
+patches are applied to RecompAchievements files. The following 20 upstream
+files are omitted: .gitattributes, .gitignore, .github/workflows/build.yml,
+docs/SPEC.md, docs/adding-it.md, docs/retroachievements.md,
+examples/events-list.json, examples/memory-list.json, examples/native-list.json,
+samples/events_port.c, samples/memory_recomp.c, sdk/tests/fake_launcher.py,
+sdk/tests/fake_launcher_reconnect.py, sdk/tests/ra_check.c,
+sdk/tests/test_channel.c, sdk/tests/test_ra.c, sdk/tests/test_reconnect.c,
+sdk/tests/test_reconnect_win.c, sdk/tests/test_rules.c,
+sdk/tests/test_testmode.c.
+
+The vendored rcheevos source is pinned to
+https://github.com/RetroAchievements/rcheevos/commit/eea6461f172d37d36b0d56568f13a505e0a9fd86.
+All 83 included upstream files match that commit by Git blob SHA. VERSION is
+local pin metadata. Unused tests, client/API/hash integrations and build files
+are omitted.
+
+cJSON is pinned to 1.7.19 at
+https://github.com/DaveGamble/cJSON/commit/c859b25da02955fef659d658b8f324b5cde87be3.
+cJSON.h and LICENSE match upstream. cJSON.c contains three local defensive
+checks; the exact patch and purpose are documented in PATCHES.md.
+
+The RetroAchievements client option is OFF. The SDK is linked into the game
+runtime only. The separate C# launcher does not compile or call this SDK.
