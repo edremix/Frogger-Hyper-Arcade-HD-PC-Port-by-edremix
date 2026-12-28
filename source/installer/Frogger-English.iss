@@ -1,18 +1,9 @@
 Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 #define Brand "Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix"
-#ifdef NoROM
- #define WithROM 0
-#else
- #define WithROM 1
-#endif
-#if WithROM
- #define Edition "With ROM"
- #define Suffix "With-ROM"
-#else
- #define Edition "Without ROM"
- #define Suffix "Without-ROM"
-#endif
-#define WorkRoot "..\..\work\installer-en"
+#define WithROM 0
+#define Edition "Without ROM"
+#define Suffix "Without-ROM"
+#define WorkRoot "..\work\installer-en"
 
 [Setup]
 AppId={{38BEA371-258C-4E53-994F-584111F91D00}
@@ -29,15 +20,14 @@ PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
-SourceDir=..\..
+SourceDir=..
 #ifdef WorkspaceTest
 CreateUninstallRegKey=no
-OutputDir=..\..\work\installer-en\test-setups
+OutputDir=..\work\installer-en\test-setups
 #else
 OutputDir=..\releases\english-installers
 #endif
 OutputBaseFilename=Frogger-Hyper-Arcade-HD-Edition-1.0.8-Setup-{#Suffix}
-SetupIconFile=branding\frogger-app.ico
 UninstallDisplayIcon={app}\Frogger-Launcher.exe
 VersionInfoVersion=1.0.8.0
 VersionInfoProductName={#Brand}
@@ -74,16 +64,16 @@ Source: "{#WorkRoot}\INSTALLATION-WITH-ROM.txt"; DestDir: "{app}"; DestName: "IN
 #else
 Source: "{tmp}\game-staging\assets\*"; DestDir: "{app}\assets"; Flags: external ignoreversion recursesubdirs createallsubdirs; Check: PreparedDataReady
 Source: "{tmp}\game-staging\assets-enhanced\*"; DestDir: "{app}\assets-enhanced"; Flags: external ignoreversion recursesubdirs createallsubdirs; Check: PreparedDataReady
-Source: "docs\en\INSTALLATION-WITHOUT-ROM.md"; DestDir: "{app}"; DestName: "INSTALLATION-SETUP.md"; Flags: ignoreversion
+Source: "{#WorkRoot}\common\INSTALLATION-WITHOUT-ROM.md"; DestDir: "{app}"; DestName: "INSTALLATION-SETUP.md"; Flags: ignoreversion
 Source: "{#WorkRoot}\INSTALLATION-WITHOUT-ROM.txt"; DestDir: "{app}"; DestName: "INSTALLATION-SETUP.txt"; Flags: ignoreversion
 #endif
 
 #ifndef WorkspaceTest
 [Icons]
-Name: "{group}\Frogger HD Launcher"; Filename: "{app}\Frogger-Launcher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\branding\frogger-app.ico"
+Name: "{group}\Frogger HD Launcher"; Filename: "{app}\Frogger-Launcher.exe"; WorkingDir: "{app}"
 Name: "{group}\Installation and setup"; Filename: "{app}\INSTALLATION-SETUP.txt"
 Name: "{group}\Uninstall Frogger HD Edition"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\Frogger HD Edition"; Filename: "{app}\Frogger-Launcher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\branding\frogger-app.ico"; Tasks: desktopicon
+Name: "{autodesktop}\Frogger HD Edition"; Filename: "{app}\Frogger-Launcher.exe"; WorkingDir: "{app}"; Tasks: desktopicon
 
 #endif
 
@@ -214,4 +204,6 @@ begin
   if RomFolder.Values[0] <> '' then SourceKind.SelectedValueIndex := 1;
 #endif
 end;
+
+
 

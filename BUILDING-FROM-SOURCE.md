@@ -1,65 +1,79 @@
 Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Building from source
 
-## Scope and required local files
+## Scope
 
-This source publication deliberately omits the original Xbox 360 game, extracted files, assets and ReXGlue generated C++ derived from the game executable. It is not a self-contained game build archive. To build the game, use a matching copy that you are entitled to use and keep all extracted data and generated files local.
-
-The project manifest expects these files under `source/assets/`:
-
-- `default.xex`
-- `Media/Managed/Assembly-CSharp-firstpass.dll.xex`
-- `Media/Managed/Assembly-CSharp.dll.xex`
-- `Media/Managed/Assembly-UnityScript-firstpass.dll.xex`
-- `Media/Managed/Assembly-UnityScript.dll.xex`
-- `Media/Managed/Boo.Lang.dll.xex`
-- `Media/Managed/Mono.Security.dll.xex`
-- `Media/Managed/mscorlib.dll.xex`
-- `Media/Managed/System.Configuration.dll.xex`
-- `Media/Managed/System.dll.xex`
-- `Media/Managed/System.Security.dll.xex`
-- `Media/Managed/System.Xml.dll.xex`
-- `Media/Managed/UnityEngine.dll.xex`
-- `Media/Managed/UnityScript.Lang.dll.xex`
-
-Do not commit these files, any generated `source/generated/*_dll/` or `source/generated/default/` output, or personal save/configuration data.
+The repository contains port, launcher, installer and asset-generation source. It does not contain the Xbox 360 game, ROM/container files, extracted assets, game music, generated ReXGlue code, analysis dumps, HD patch outputs, binaries or branded game artwork. Keep those local and use only a game copy you are entitled to use.
 
 ## Windows prerequisites
 
-- Visual Studio 2022 Build Tools with the C++ workload and Windows 10/11 SDK
-- CMake 3.25 or newer and Ninja
-- LLVM/Clang compatible with ReXGlue 0.10.1
-- Python 3.12 for the project maintenance scripts
+- Visual Studio 2022 Build Tools with the C++ workload and Windows SDK
+- CMake 3.25+, Ninja and LLVM/Clang available on `PATH`
 - ReXGlue SDK 0.10.1 for Windows x64, installed locally
+- Python 3.12; install `source/tools/requirements-graphics.txt` in a local virtual environment for graphics generation
+- .NET Framework 4.8 build tools and Inno Setup 6 only if building the launcher or installer
 
-Download the SDK from the official [ReXGlue SDK releases](https://github.com/rexglue/rexglue-sdk/releases) and follow its own license and setup instructions. Do not copy SDK binaries into this repository.
+Set `REXGLUE_SDK_ROOT` to the SDK installation. The official SDK packages and license are at [ReXGlue SDK releases](https://github.com/rexglue/rexglue-sdk/releases).
 
-## Generate and build
+## Prepare a local game copy
 
-Open a Visual Studio 2022 x64 developer prompt, set `REXGLUE_SDK_ROOT` to the local SDK installation, and run from `source/`:
+From the repository root, extract your own STFS package to the ignored `source/assets` folder and write its local manifest:
 
 ```powershell
-cmake --preset win-amd64-release -DCMAKE_PREFIX_PATH="$env:REXGLUE_SDK_ROOT"
-cmake --build --preset win-amd64-release --target FroggerRecomp_codegen
-cmake --preset win-amd64-release -DCMAKE_PREFIX_PATH="$env:REXGLUE_SDK_ROOT"
-cmake --build --preset win-amd64-release --parallel
+python source/tools/extract_stfs.py "D:\path\to\your\Frogger-package" source/assets source/extraction-manifest.json
 ```
 
-The first configure prepares the code-generation target. Reconfiguring after code generation lets CMake pick up generated module targets. The native executable and DLLs are written below `source/out/build/win-amd64-release/`.
+If you already extracted the game yourself, put that tree in `source/assets` and create the manifest:
 
-The maintained project also has code-generation repair and validation steps in `source/tools/`. Some repairs use local intermediate analysis files created from the builder's own game copy. Those outputs are intentionally absent from this public repository; if a generated build reports unresolved instructions or branches, stop and inspect the ReXGlue/code-generation output rather than adding proprietary analysis files to Git.
+```powershell
+python source/tools/create_extraction_manifest.py source/assets source/extraction-manifest.json
+```
 
-## Build check recorded for this publication
+`assets/` and `extraction-manifest.json` are ignored by Git. The manifest contains paths, sizes and hashes only; the extracted files stay on your machine.
 
-The maintained Windows x64 Release build completed successfully with ReXGlue 0.10.1, Visual Studio 2022 and the owner's local game data. That check validates the maintained working tree and its private local inputs. It does not mean this repository contains a redistributable game build or the omitted local intermediate analysis data.
+## Generate `analysis/*.memory.bin` locally
 
-## Licensing
+The source runtime includes an analysis-only export path. It reads the local `source/assets` files and writes the decoded guest images under `source/analysis/`. To bootstrap this step, copy the `bin` folder from your own installed ROM-free release (or a previous local build) into `source/bin`. Keep the copied executable and its runtime DLLs there. The copy is only used locally as the ReXGlue image loader.
 
-Original project-specific source is licensed under `source/LICENSE`. RecompAchievements and its included dependencies retain their respective notices under `source/licenses/`. The Xbox 360 game, all game assets and ReXGlue SDK remain subject to their own rights and licenses.
+Then run:
 
-## Launcher and installer source
+```powershell
+cmd /c source\tools\dump_analysis.cmd
+```
 
-Windows launcher source is under `source/launcher/`; `build.cmd` compiles it with the .NET Framework 4.x C# compiler included with Visual Studio Build Tools. The optional banner resource and all branded icon files are intentionally omitted from the source publication.
+The script sets `FROGGER_DUMP_MODULES=1`. The runtime writes `analysis/default.xex.memory.bin` and one `*.xex.memory.bin` for each managed XEX in your local `assets/Media/Managed/` folder, then exits during startup before gameplay. Do not copy these files into Git; `source/.gitignore` excludes `analysis/`.
 
-The ROM-free installer source and its integration helper are under `source/installer/`. Building an installer also requires a locally built native runtime, launcher, installer payload staging and Inno Setup 6. The Inno script refers to branding and game payload paths that are not in Git; supply your own legally usable assets and locally generated payload. Build the public no-ROM edition with the `NoROM` preprocessor define. Do not stage or publish game data or a with-ROM package.
+## Build the native runtime
+
+Open a Visual Studio 2022 x64 developer prompt. Ensure `REXGLUE_SDK_ROOT`, CMake, Ninja, Clang and Python are available, then run:
+
+```powershell
+cd source
+cmd /c build.cmd
+```
+
+The script runs ReXGlue code generation, applies the project-specific repairs against the local analysis dumps, runs the source validation commands, reconfigures CMake to include generated module targets, then builds the Windows x64 Release runtime. Output binaries go to ignored `source/bin/` and `source/out/` directories.
+
+## Build the HD data and ROM-free installer locally
+
+Install the pinned Python dependencies, then generate the enhanced texture tree from your own extracted assets:
+
+```powershell
+python -m pip install -r source/tools/requirements-graphics.txt
+python source/tools/build_graphics_pack.py
+```
+
+That creates local `source/assets-enhanced/` files. Build the launcher, local import support and only the ROM-free installer with Inno Setup 6:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File source/tools/installer/build_installers.ps1 -Compiler "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" -Python python
+```
+
+The installer script does not build a with-ROM variant. `build_rom_support.py` writes its manifest and delta patches to ignored `source/work/installer-en/support/`; those patch files are generated from the local game and are not for Git. `prepare_payloads.py` refuses a staging tree containing `game-data`, `assets` or `assets-enhanced` directories.
+
+For a local portable ZIP, run `python source/tools/package_recomplauncher.py`. To prepare a local release folder and checksums, run `python source/tools/installer/stage_public_release.py`. Staging is local only; it does not upload or publish anything.
+
+## License boundaries
+
+`source/LICENSE` applies to original project-specific source. RecompAchievements and its dependencies keep their own notices. The Xbox 360 game, assets, ReXGlue SDK and generated game code have separate rights. This repository publishes generators and build logic, never their private game-derived outputs.
 

@@ -1,0 +1,250 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+[
+  {
+    "asset": "sharedassets3.assets",
+    "id": 38,
+    "source": "asphalt-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 41,
+    "source": "ground-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 52,
+    "source": "road-hd.png",
+    "size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 39,
+    "source": "homezone-hd.png",
+    "size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 44,
+    "source": "river-hd.png",
+    "size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 47,
+    "source": "lily-hd.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 48,
+    "source": "sand-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 49,
+    "source": "tunnel-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 356,
+    "source": "snakefly-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 362,
+    "source": "frog-green-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 372,
+    "source": "frog-red-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 377,
+    "source": "frog-gold-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 382,
+    "source": "ladyfrog-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 383,
+    "source": "turtle-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 385,
+    "source": "croc-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 390,
+    "source": "otter-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 407,
+    "source": "truck-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 410,
+    "source": "bulldozer-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 422,
+    "source": "frog-purple-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 427,
+    "source": "log-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 438,
+    "source": "sportscar-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 443,
+    "source": "smallcar-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 444,
+    "source": "crochead-hd.png",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "asset": "resources.assets",
+    "id": 415,
+    "source": "f1-hd.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "format": 12
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 51,
+    "source": "sky-hd.png",
+    "size": [
+      2048,
+      1024
+    ],
+    "format": 12
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 54,
+    "source": "foliage-hd.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "format": 12
+  },
+  {
+    "asset": "sharedassets3.assets",
+    "id": 43,
+    "source": "foam-hd.png",
+    "size": [
+      2048,
+      1024
+    ],
+    "format": 12
+  }
+]

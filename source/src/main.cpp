@@ -5,5 +5,10 @@ Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' 
 
 #include "FroggerRecomp_app.h"
 
+#ifdef _WIN32
+void ApplyFroggerAppIcon(rex::ui::Window*) {}
+#endif
+
 REX_DEFINE_APP(FroggerRecomp, FroggerrecompApp::Create)
+
 

@@ -17,3 +17,7 @@ analysis/
 *.map
 *.log
 
+work/
+releases/
+extraction-manifest.json
+

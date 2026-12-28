@@ -38,9 +38,7 @@ if(WIN32)
     target_link_libraries(FroggerRecomp PRIVATE ole32)
 endif()
 if(TARGET FroggerRecomp_Assembly-CSharp_dll)
-    if(TARGET FroggerRecomp_Assembly-CSharp_dll)
     target_sources(FroggerRecomp_Assembly-CSharp_dll PRIVATE src/frog_visibility.cpp src/menu_input.cpp src/save_diagnostics.cpp)
-endif()
 endif()
 
 if(WIN32)
@@ -53,6 +51,12 @@ if(WIN32)
         endif()
     endforeach()
 endif()
+
+
+
+
+
+
 
 
 
