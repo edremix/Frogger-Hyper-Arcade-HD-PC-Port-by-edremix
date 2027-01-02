@@ -30,7 +30,8 @@
     ],
     "args": [
       "--play"
-    ]
+    ],
+    "opens": "game"
   },
   "prepare": {
     "program": [
